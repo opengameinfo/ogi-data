@@ -1,0 +1,28 @@
+{
+  "id": "invalid-date-2000",
+  "name": "Invalid Date",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2000-02-30",
+      "platforms": ["PC"],
+      "regions": ["US"]
+    }
+  ],
+  "platforms": ["PC"],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": null,
+  "assets": null,
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

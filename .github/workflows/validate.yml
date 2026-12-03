@@ -1,0 +1,13 @@
+name: Validate OGI data
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON syntax
+        run: find games fixtures -name '*.json' -exec python -m json.tool {} > /dev/null \;
+      - name: Validate game records
+        run: python scripts/validate_data.py
+      - name: Check for diff errors
+        run: git diff --check

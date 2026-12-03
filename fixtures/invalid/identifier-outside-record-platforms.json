@@ -1,0 +1,29 @@
+{
+  "id": "invalid-identifier-platform-2000",
+  "name": "Invalid Identifier Platform",
+  "identifiers": [
+    {
+      "system": "exampleStore",
+      "type": "productCode",
+      "value": "EXAMPLE-002",
+      "platforms": ["Dreamcast"]
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [],
+  "platforms": ["PC"],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": null,
+  "assets": null,
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

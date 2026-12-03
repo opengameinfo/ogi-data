@@ -1,0 +1,47 @@
+{
+  "id": "half-life-1998",
+  "name": "Half-Life",
+  "identifiers": [
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "70",
+      "platforms": ["PC"]
+    }
+  ],
+  "developers": ["Valve"],
+  "publishers": ["Sierra Studios"],
+  "releases": [
+    {
+      "date": "1998-11-19",
+      "platforms": ["PC"],
+      "regions": ["US"]
+    }
+  ],
+  "platforms": ["PC"],
+  "genres": ["FPS"],
+  "modes": ["Single-player"],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": ["US"]
+    }
+  ],
+  "description": "Half-Life is a first-person shooter game developed by Valve.",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.half-life.com",
+  "gamesSeries": ["half-life"],
+  "predecessor": null,
+  "successor": null,
+  "tags": ["Action", "Sci-Fi"],
+  "languages": ["English", "French", "German", "Spanish"],
+  "remakes": [],
+  "rereleases": []
+}

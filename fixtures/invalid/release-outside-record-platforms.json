@@ -1,0 +1,28 @@
+{
+  "id": "invalid-release-platform-2000",
+  "name": "Invalid Release Platform",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2000-01-01",
+      "platforms": ["Dreamcast"],
+      "regions": ["US"]
+    }
+  ],
+  "platforms": ["PC"],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": null,
+  "assets": null,
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}
