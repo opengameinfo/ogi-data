@@ -1,0 +1,76 @@
+{
+  "id": "halo-combat-evolved-2001",
+  "name": "Halo: Combat Evolved",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q276217",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Bungie",
+    "Gearbox Software"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2001-11-15",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "Xbox",
+    "PC",
+    "Xbox One",
+    "macOS",
+    "Xbox Series X and Series S"
+  ],
+  "genres": [
+    "first-person shooter"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2001 video game for Xbox",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://halo.bungie.net/projects/Halo/",
+  "gamesSeries": [
+    "halo"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

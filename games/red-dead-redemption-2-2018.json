@@ -1,0 +1,109 @@
+{
+  "id": "red-dead-redemption-2-2018",
+  "name": "Red Dead Redemption 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q27438121",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1174180",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Rockstar San Diego"
+  ],
+  "publishers": [
+    "Rockstar Games"
+  ],
+  "releases": [
+    {
+      "date": "2018-10-26",
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2019-11-05",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2019-12-05",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2019-11-19",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "Xbox One",
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2018 western-themed action-adventure video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.rockstargames.com/reddeadredemption2/",
+  "gamesSeries": [
+    "red-dead"
+  ],
+  "predecessor": "red-dead-redemption-2010",
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,80 @@
+{
+  "id": "ori-and-the-blind-forest-2015",
+  "name": "Ori and the Blind Forest",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q17513672",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "261570",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Moon Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2015-03-11",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox One",
+    "PC",
+    "Nintendo Switch"
+  ],
+  "genres": [
+    "action-adventure game",
+    "platform game",
+    "Metroidvania"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2015 platform-adventure Metroidvania video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.orithegame.com/blind-forest/",
+  "gamesSeries": [
+    "ori"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

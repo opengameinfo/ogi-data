@@ -1,0 +1,100 @@
+{
+  "id": "minecraft-2011",
+  "name": "Minecraft",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q49740",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Mojang Studios",
+    "Microsoft"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2011-11-18",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Xbox 360",
+    "Android",
+    "Linux",
+    "PlayStation 3",
+    "macOS",
+    "Xbox One",
+    "PlayStation 4",
+    "PlayStation Vita",
+    "Windows Phone",
+    "iOS",
+    "ChromeOS",
+    "Ouya",
+    "Kindle Fire HD",
+    "Java virtual machine",
+    "Wii U",
+    "Nintendo Switch",
+    "New Nintendo 3DS",
+    "tvOS",
+    "iPadOS",
+    "Fire OS",
+    "Apple TV",
+    "Nintendo 3DS",
+    "ARM architecture",
+    "PlayStation 5",
+    "Xbox Series X and Series S",
+    "Nintendo Switch 2"
+  ],
+  "genres": [
+    "survival game",
+    "action-adventure game",
+    "sandbox game",
+    "retro-style video game",
+    "construction and management simulation"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2011 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://minecraft.net",
+  "gamesSeries": [
+    "minecraft"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

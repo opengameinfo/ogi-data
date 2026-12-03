@@ -1,0 +1,75 @@
+{
+  "id": "demon-s-souls-2009",
+  "name": "Demon's Souls",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1153708",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "FromSoftware"
+  ],
+  "publishers": [
+    "Sony Group"
+  ],
+  "releases": [
+    {
+      "date": "2009-02-05",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 3"
+  ],
+  "genres": [
+    "action role-playing game",
+    "dark fantasy video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2009 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.jp.playstation.com/scej/title/demons-souls/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

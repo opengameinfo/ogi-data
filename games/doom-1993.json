@@ -1,0 +1,293 @@
+{
+  "id": "doom-1993",
+  "name": "Doom",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q189784",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "2280",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "id Software",
+    "Nerve Software"
+  ],
+  "publishers": [
+    "Atari, Inc.",
+    "Activision",
+    "Atari",
+    "Sega",
+    "WMS Industries",
+    "Ocean Software"
+  ],
+  "releases": [
+    {
+      "date": "1993-12-10",
+      "platforms": [
+        "MS-DOS"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1994-11-14",
+      "platforms": [
+        "Sega 32X"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "1994-11-21",
+      "platforms": [
+        "Sega 32X"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1994-11-28",
+      "platforms": [
+        "Atari Jaguar"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1994-12-03",
+      "platforms": [
+        "Sega 32X"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1995-09-01",
+      "platforms": [
+        "Super Nintendo Entertainment System"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1995-10-26",
+      "platforms": [
+        "Super Nintendo Entertainment System"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "1995-11-16",
+      "platforms": [
+        "PlayStation"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1996-03-01",
+      "platforms": [
+        "Super Nintendo Entertainment System"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1996-04-19",
+      "platforms": [
+        "PlayStation"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1996-04-26",
+      "platforms": [
+        "3DO"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1996-08-20",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1997-03-31",
+      "platforms": [
+        "Sega Saturn"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1997-07-11",
+      "platforms": [
+        "Sega Saturn"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2001-10-28",
+      "platforms": [
+        "Game Boy Advance"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2001-11-16",
+      "platforms": [
+        "Game Boy Advance"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2006-09-27",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America",
+        "Europe"
+      ]
+    },
+    {
+      "date": "2006-09-28",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2012-01-18",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America",
+        "Europe",
+        "Japan"
+      ]
+    },
+    {
+      "date": "1995-04-30",
+      "platforms": [
+        "PC"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Game Boy Advance",
+    "RiscPC",
+    "3DO",
+    "Linux",
+    "Xbox",
+    "PC",
+    "Super Nintendo Entertainment System",
+    "Sega Genesis/Mega Drive",
+    "PlayStation",
+    "Amiga 1200",
+    "DOS",
+    "Xbox 360",
+    "PlayStation 3",
+    "Sega Saturn",
+    "iOS",
+    "Atari Jaguar",
+    "macOS",
+    "IRIX",
+    "Solaris",
+    "Sega 32X",
+    "Nintendo Switch",
+    "Classic Mac OS",
+    "Android",
+    "MS-DOS",
+    "PlayStation 4",
+    "Xbox One",
+    "NEC PC-9800 series",
+    "Acorn Archimedes",
+    "Flipper Zero",
+    "NeXTSTEP",
+    "OS/2"
+  ],
+  "genres": [
+    "first-person shooter",
+    "science fiction video game",
+    "horror video game",
+    "arcade"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1993 first-person shooter video game developed by id Software",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "doom"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

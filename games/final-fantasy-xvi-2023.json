@@ -1,0 +1,79 @@
+{
+  "id": "final-fantasy-xvi-2023",
+  "name": "Final Fantasy XVI",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q99397792",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "2515020",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Square Enix"
+  ],
+  "publishers": [
+    "Square Enix"
+  ],
+  "releases": [
+    {
+      "date": "2023-06-22",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "PC"
+  ],
+  "genres": [
+    "action role-playing game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2023 action role-playing game developed and published by Square Enix",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://na.finalfantasyxvi.com",
+  "gamesSeries": [
+    "final-fantasy"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,90 @@
+{
+  "id": "the-elder-scrolls-v-skyrim-2011",
+  "name": "The Elder Scrolls V: Skyrim",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q323862",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "72850",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Bethesda Game Studios"
+  ],
+  "publishers": [
+    "Bethesda Softworks",
+    "1C Company",
+    "Softclub"
+  ],
+  "releases": [
+    {
+      "date": "2011-11-11",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3",
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 4",
+    "Xbox One",
+    "PlayStation 5",
+    "Xbox Series X and Series S"
+  ],
+  "genres": [
+    "role-playing video game",
+    "action role-playing game",
+    "fantasy video game",
+    "action-adventure game",
+    "video game with LGBT character"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2011 open world action role-playing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://elderscrolls.bethesda.net/en/skyrim",
+  "gamesSeries": [
+    "the-elder-scrolls"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

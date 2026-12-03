@@ -1,0 +1,80 @@
+{
+  "id": "dead-space-2008",
+  "name": "Dead Space",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q729074",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "17470",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Visceral Games"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releases": [
+    {
+      "date": "2008-10-13",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3",
+    "PC"
+  ],
+  "genres": [
+    "third-person shooter",
+    "psychological horror fiction",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2008 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.deadspacegame.com/",
+  "gamesSeries": [
+    "dead-space"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

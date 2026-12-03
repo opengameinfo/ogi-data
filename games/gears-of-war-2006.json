@@ -1,0 +1,73 @@
+{
+  "id": "gears-of-war-2006",
+  "name": "Gears of War",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q636219",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Epic Games"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2006-11-07",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PC",
+    "Xbox One"
+  ],
+  "genres": [
+    "third-person shooter",
+    "post-apocalyptic video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2006 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.gearsofwar.com/",
+  "gamesSeries": [
+    "gears-of-war"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

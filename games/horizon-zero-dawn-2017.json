@@ -1,0 +1,97 @@
+{
+  "id": "horizon-zero-dawn-2017",
+  "name": "Horizon Zero Dawn",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q20155528",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Guerrilla Games",
+    "Sony Interactive Entertainment"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment",
+    "PlayStation PC LLC"
+  ],
+  "releases": [
+    {
+      "date": "2017-02-28",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2017-03-01",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    },
+    {
+      "date": "2020-08-07",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "PC"
+  ],
+  "genres": [
+    "action role-playing game",
+    "science fiction video game",
+    "post-apocalyptic video game",
+    "action game",
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2017 action role-playing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.guerrilla-games.com/play/horizon",
+  "gamesSeries": [
+    "horizon"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

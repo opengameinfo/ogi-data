@@ -1,0 +1,131 @@
+{
+  "id": "resident-evil-2-1998",
+  "name": "Resident Evil 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q733992",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "4249110",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Capcom",
+    "Factor 5",
+    "Rockstar San Diego",
+    "Tiger Electronics"
+  ],
+  "publishers": [
+    "Capcom"
+  ],
+  "releases": [
+    {
+      "date": "1998-01-21",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2000-01-28",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1999-11-16",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2000-02-09",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    },
+    {
+      "date": "2003-01-23",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2003-01-14",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2003-05-30",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64",
+    "PC",
+    "PlayStation",
+    "Nintendo GameCube",
+    "Dreamcast"
+  ],
+  "genres": [
+    "survival horror",
+    "zombie video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "1998 survival horror video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.capcom.co.jp/bio_series/biohazard2.html",
+  "gamesSeries": [
+    "resident-evil"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

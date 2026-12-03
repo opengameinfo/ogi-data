@@ -1,0 +1,146 @@
+{
+  "id": "civilization-vi-2016",
+  "name": "Civilization VI",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q24050047",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "289070",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Firaxis Games"
+  ],
+  "publishers": [
+    "2K",
+    "Aspyr"
+  ],
+  "releases": [
+    {
+      "date": "2016-10-21",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2016-10-24",
+      "platforms": [
+        "macOS"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2017-02-09",
+      "platforms": [
+        "Linux"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2017-12-21",
+      "platforms": [
+        "iPadOS"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2018-10-04",
+      "platforms": [
+        "iOS"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2018-11-16",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2019-11-22",
+      "platforms": [
+        "PlayStation 4",
+        "Xbox One"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS",
+    "Linux",
+    "iOS",
+    "Nintendo Switch",
+    "PlayStation 4",
+    "Xbox One",
+    "Android",
+    "iPadOS"
+  ],
+  "genres": [
+    "turn-based strategy video game",
+    "4X"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "multiplayer online game",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2016 turn-based strategy video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://civilization.com",
+  "gamesSeries": [
+    "civilization"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

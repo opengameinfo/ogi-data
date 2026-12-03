@@ -1,0 +1,133 @@
+{
+  "id": "red-dead-redemption-2010",
+  "name": "Red Dead Redemption",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q548203",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "2668510",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Rockstar San Diego"
+  ],
+  "publishers": [
+    "Rockstar Games"
+  ],
+  "releases": [
+    {
+      "date": "2010-05-18",
+      "platforms": [
+        "PlayStation 3",
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2010-05-21",
+      "platforms": [
+        "PlayStation 3",
+        "Xbox 360"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    },
+    {
+      "date": "2023-08-17",
+      "platforms": [
+        "Nintendo Switch",
+        "PlayStation 4"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2024-10-29",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2025-12-02",
+      "platforms": [
+        "Nintendo Switch 2",
+        "PlayStation 5",
+        "Xbox Series X and Series S",
+        "iOS",
+        "Android"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3",
+    "PlayStation 4",
+    "Nintendo Switch",
+    "PC",
+    "iOS",
+    "Android",
+    "PlayStation 5",
+    "Xbox Series X and Series S",
+    "Nintendo Switch 2"
+  ],
+  "genres": [
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2010 action-adventure video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.rockstargames.com/reddeadredemption",
+  "gamesSeries": [
+    "red-dead"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,95 @@
+{
+  "id": "resident-evil-village-2021",
+  "name": "Resident Evil Village",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q96216515",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1196590",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Capcom"
+  ],
+  "publishers": [
+    "Capcom"
+  ],
+  "releases": [
+    {
+      "date": "2021-05-07",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2023-10-30",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "Xbox Series X and Series S",
+    "PC",
+    "PlayStation 4",
+    "Xbox One",
+    "iOS",
+    "iPadOS"
+  ],
+  "genres": [
+    "survival horror",
+    "first-person shooter",
+    "action game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2021 survival horror video game developed by Capcom",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.residentevil.com/village",
+  "gamesSeries": [
+    "resident-evil"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

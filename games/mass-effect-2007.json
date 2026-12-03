@@ -1,0 +1,91 @@
+{
+  "id": "mass-effect-2007",
+  "name": "Mass Effect",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q275960",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "17460",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Bioware",
+    "Edge of Reality",
+    "Demiurge Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios",
+    "Electronic Arts",
+    "CD Projekt",
+    "Square Enix"
+  ],
+  "releases": [
+    {
+      "date": "2007-11-20",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PC",
+    "PlayStation 3",
+    "PlayStation 4",
+    "Xbox One"
+  ],
+  "genres": [
+    "action role-playing game",
+    "third-person shooter",
+    "role-playing video game",
+    "LGBT-themed video game",
+    "video game with LGBT character",
+    "science fiction video game",
+    "space opera video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2007 sci-fi role-playing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://masseffect.bioware.com/me1",
+  "gamesSeries": [
+    "mass-effect"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

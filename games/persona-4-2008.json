@@ -1,0 +1,144 @@
+{
+  "id": "persona-4-2008",
+  "name": "Persona 4",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q568609",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Atlus"
+  ],
+  "publishers": [
+    "Atlus",
+    "Square Enix",
+    "Nippon Ichi Software"
+  ],
+  "releases": [
+    {
+      "date": "2008-07-10",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2008-12-09",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2009-03-13",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2012-06-14",
+      "platforms": [
+        "PlayStation Vita"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2012-11-20",
+      "platforms": [
+        "PlayStation Vita"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2013-02-22",
+      "platforms": [
+        "PlayStation Vita"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2022-10-10",
+      "platforms": [
+        "Xbox One"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2022-10-10",
+      "platforms": [
+        "Xbox Series X and Series S"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 2",
+    "PlayStation Vita",
+    "PlayStation 3",
+    "PC",
+    "Xbox One",
+    "Xbox Series X and Series S"
+  ],
+  "genres": [
+    "role-playing video game",
+    "LGBT-themed video game",
+    "video game with LGBT character"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2008 role-playing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.atlus.com/persona4",
+  "gamesSeries": [
+    "persona"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

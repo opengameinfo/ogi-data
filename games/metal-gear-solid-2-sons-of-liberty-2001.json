@@ -1,0 +1,78 @@
+{
+  "id": "metal-gear-solid-2-sons-of-liberty-2001",
+  "name": "Metal Gear Solid 2: Sons of Liberty",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q907226",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Konami"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": "2001-11-13",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "Xbox",
+    "PlayStation 2",
+    "PlayStation Vita",
+    "PlayStation 3",
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game",
+    "LGBT-themed video game",
+    "video game with LGBT character",
+    "cyberpunk video game",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2001 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.konami.jp/gs/game/mgs2/",
+  "gamesSeries": [
+    "metal-gear",
+    "metal-gear-solid"
+  ],
+  "predecessor": "metal-gear-solid-1998",
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

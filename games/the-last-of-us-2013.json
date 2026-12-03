@@ -1,0 +1,104 @@
+{
+  "id": "the-last-of-us-2013",
+  "name": "The Last of Us",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1986744",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Naughty Dog"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2013-06-14",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2014-07-29",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2014-07-30",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    },
+    {
+      "date": "2014-08-01",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "United Kingdom"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 3",
+    "PlayStation 4"
+  ],
+  "genres": [
+    "action-adventure game",
+    "survival horror",
+    "stealth game",
+    "post-apocalyptic video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2013 action-adventure video game developed by Naughty Dog",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://thelastofus.com",
+  "gamesSeries": [
+    "the-last-of-us"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

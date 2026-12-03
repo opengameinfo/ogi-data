@@ -1,0 +1,66 @@
+{
+  "id": "dota-2-2013",
+  "name": "Dota 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q771541",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "570",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Valve Corporation"
+  ],
+  "publishers": [
+    "Valve Corporation",
+    "Perfect World"
+  ],
+  "releases": [
+    {
+      "date": "2013-07-09",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS",
+    "Linux"
+  ],
+  "genres": [
+    "real-time strategy",
+    "action game",
+    "multiplayer online battle arena"
+  ],
+  "modes": [
+    "Multiplayer"
+  ],
+  "ratings": [],
+  "description": "2013 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.dota2.com",
+  "gamesSeries": [
+    "dota"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

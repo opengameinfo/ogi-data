@@ -1,0 +1,136 @@
+{
+  "id": "okami-2006",
+  "name": "Ōkami",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q385184",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Clover Studio"
+  ],
+  "publishers": [
+    "Capcom"
+  ],
+  "releases": [
+    {
+      "date": "2006-04-20",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2006-09-19",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2007-02-09",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2007-02-14",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": [
+        "Australia"
+      ]
+    },
+    {
+      "date": "2008-04-15",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2008-06-12",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Australia"
+      ]
+    },
+    {
+      "date": "2008-06-13",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2009-10-15",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Wii",
+    "PlayStation 2"
+  ],
+  "genres": [
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2006 action-adventure video game published by Capcom",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.okami-game.com/",
+  "gamesSeries": [
+    "okami"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

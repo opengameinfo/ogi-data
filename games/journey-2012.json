@@ -1,0 +1,130 @@
+{
+  "id": "journey-2012",
+  "name": "Journey",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q677274",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "638230",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "thatgamecompany"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment",
+    "Annapurna Interactive"
+  ],
+  "releases": [
+    {
+      "date": "2012-03-13",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2012-03-14",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2012-03-15",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2015-07-21",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2015-07-21",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2015-07-23",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 3",
+    "PlayStation 4",
+    "iOS",
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game",
+    "art game",
+    "walking simulator"
+  ],
+  "modes": [
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2012 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://thatgamecompany.com/journey/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

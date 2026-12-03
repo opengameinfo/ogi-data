@@ -1,0 +1,71 @@
+{
+  "id": "metal-gear-solid-4-guns-of-the-patriots-2008",
+  "name": "Metal Gear Solid 4: Guns of the Patriots",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q846167",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Kojima Productions"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": "2008-06-12",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 3"
+  ],
+  "genres": [
+    "action-adventure game",
+    "stealth game",
+    "third-person shooter",
+    "cyberpunk video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2008 action-adventure stealth video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.konami.jp/mgs4/global/index.html",
+  "gamesSeries": [
+    "metal-gear"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

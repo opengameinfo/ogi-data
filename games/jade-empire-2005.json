@@ -1,0 +1,144 @@
+{
+  "id": "jade-empire-2005",
+  "name": "Jade Empire",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1143738",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "7110",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Bioware"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2007-02-26",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2008-08-18",
+      "platforms": [
+        "Mac operating system"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2005-04-12",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2005-04-22",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": [
+        "European Union"
+      ]
+    },
+    {
+      "date": "2005-06-30",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": [
+        "Australia"
+      ]
+    },
+    {
+      "date": "2007-02-27",
+      "platforms": [
+        "PC"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2007-03-02",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "European Union",
+        "Australia"
+      ]
+    },
+    {
+      "date": "2008-07-21",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox",
+    "PC",
+    "Xbox 360",
+    "Mac operating system",
+    "macOS",
+    "iOS",
+    "Android"
+  ],
+  "genres": [
+    "action role-playing game",
+    "LGBT-themed video game",
+    "video game with LGBT character"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2005 action role-playing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.bioware.com/en/games/#game-jade-empire",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

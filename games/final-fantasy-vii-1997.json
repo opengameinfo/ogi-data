@@ -1,0 +1,164 @@
+{
+  "id": "final-fantasy-vii-1997",
+  "name": "Final Fantasy VII",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q214232",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "39140",
+      "platforms": [
+        "PC"
+      ]
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "3837340",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Square"
+  ],
+  "publishers": [
+    "Square",
+    "Square Enix"
+  ],
+  "releases": [
+    {
+      "date": "1997-01-31",
+      "platforms": [
+        "PlayStation"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1997-09-07",
+      "platforms": [
+        "PlayStation"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1997-11-14",
+      "platforms": [
+        "PlayStation"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    },
+    {
+      "date": "1998-06-25",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "North America",
+        "Europe"
+      ]
+    },
+    {
+      "date": "2013-05-16",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2015-08-19",
+      "platforms": [
+        "iOS"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2015-12-05",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2016-07-07",
+      "platforms": [
+        "Android"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2019-03-26",
+      "platforms": [
+        "Xbox One",
+        "Nintendo Switch"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PC",
+    "PlayStation",
+    "PlayStation 4",
+    "iOS",
+    "Android",
+    "Nintendo Switch",
+    "Xbox One"
+  ],
+  "genres": [
+    "role-playing video game",
+    "cyberpunk video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1997 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://finalfantasyviipc.square-enix-games.com/en",
+  "gamesSeries": [
+    "final-fantasy"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,124 @@
+{
+  "id": "the-sims-2000",
+  "name": "The Sims",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q184816",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "3314060",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Maxis"
+  ],
+  "publishers": [
+    "Electronic Arts",
+    "Aspyr",
+    "Findev"
+  ],
+  "releases": [
+    {
+      "date": "2000-02-04",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2000-02-11",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2000-07-18",
+      "platforms": [
+        "macOS"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2000-04-07",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "People's Republic of China"
+      ]
+    },
+    {
+      "date": "2003-03-12",
+      "platforms": [
+        "Linux"
+      ],
+      "regions": [
+        "North America"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox",
+    "PlayStation 2",
+    "PC",
+    "macOS",
+    "Classic Mac OS",
+    "Linux"
+  ],
+  "genres": [
+    "life simulation game",
+    "video game with LGBT character"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2000 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.thesims.com",
+  "gamesSeries": [
+    "the-sims"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

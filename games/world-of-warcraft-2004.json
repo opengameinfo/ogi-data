@@ -1,0 +1,112 @@
+{
+  "id": "world-of-warcraft-2004",
+  "name": "World of Warcraft",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q131007",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Blizzard Entertainment"
+  ],
+  "publishers": [
+    "Blizzard Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2004-11-23",
+      "platforms": [],
+      "regions": [
+        "North America",
+        "Australia"
+      ]
+    },
+    {
+      "date": "2005-02-11",
+      "platforms": [],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2005-06-07",
+      "platforms": [],
+      "regions": [
+        "People's Republic of China"
+      ]
+    },
+    {
+      "date": "2005-07-21",
+      "platforms": [],
+      "regions": [
+        "Singapore"
+      ]
+    },
+    {
+      "date": "2005-11-08",
+      "platforms": [],
+      "regions": [
+        "Taiwan",
+        "Hong Kong"
+      ]
+    },
+    {
+      "date": "2008-08-06",
+      "platforms": [],
+      "regions": [
+        "Russia"
+      ]
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS"
+  ],
+  "genres": [
+    "massively multiplayer online role-playing game",
+    "high fantasy",
+    "fantasy video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "player versus player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2004 video game by Blizzard Entertainment",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://worldofwarcraft.com/",
+  "gamesSeries": [
+    "warcraft"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

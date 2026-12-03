@@ -1,0 +1,93 @@
+{
+  "id": "god-of-war-2018",
+  "name": "God of War",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q18345138",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1593500",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Santa Monica Studio",
+    "Jetpack Interactive"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment",
+    "PlayStation PC LLC"
+  ],
+  "releases": [
+    {
+      "date": "2018-04-20",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2022-01-14",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "PC",
+    "PlayStation 5"
+  ],
+  "genres": [
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2018 action-adventure hack and slash video game developed by Santa Monica Studio",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://godofwar.playstation.com",
+  "gamesSeries": [
+    "god-of-war"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

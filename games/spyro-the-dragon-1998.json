@@ -1,0 +1,69 @@
+{
+  "id": "spyro-the-dragon-1998",
+  "name": "Spyro the Dragon",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q858391",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Insomniac Games"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "1998-09-10",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation",
+    "PlayStation 3"
+  ],
+  "genres": [
+    "platform game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1998 video game developed by Insomniac Games",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.spyro1.com/",
+  "gamesSeries": [
+    "spyro"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

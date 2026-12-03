@@ -1,0 +1,160 @@
+{
+  "id": "resident-evil-4-2005",
+  "name": "Resident Evil 4",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q275950",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "254700",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Capcom"
+  ],
+  "publishers": [
+    "Capcom"
+  ],
+  "releases": [
+    {
+      "date": "2005-01-11",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2005-10-25",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2014-02-28",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2007-05-31",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2007-06-19",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2007-07-05",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Australia"
+      ]
+    },
+    {
+      "date": "2007-06-29",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2005-01-27",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2005-03-18",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "Wii",
+    "Xbox 360",
+    "PlayStation 2",
+    "PlayStation 3",
+    "PC",
+    "PlayStation Portable",
+    "Nintendo GameCube",
+    "iOS",
+    "PlayStation 4",
+    "Android",
+    "Zeebo",
+    "Xbox One",
+    "Nintendo Switch"
+  ],
+  "genres": [
+    "action-adventure game",
+    "third-person shooter",
+    "survival horror"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2005 survival horror video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.capcom.co.jp/bio4/english.html",
+  "gamesSeries": [
+    "resident-evil"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

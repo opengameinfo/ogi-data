@@ -1,0 +1,77 @@
+{
+  "id": "spider-man-2-2023",
+  "name": "Spider-Man 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q108479502",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "2651280",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Insomniac Games",
+    "Nixxes Software"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment",
+    "PlayStation PC LLC"
+  ],
+  "releases": [
+    {
+      "date": "2023-10-20",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2025-01-30",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2023 video game developed by Insomniac Games",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://insomniac.games/game/marvels-spider-man-2",
+  "gamesSeries": [
+    "spider-man"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

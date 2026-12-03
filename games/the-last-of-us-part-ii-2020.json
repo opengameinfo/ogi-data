@@ -1,0 +1,74 @@
+{
+  "id": "the-last-of-us-part-ii-2020",
+  "name": "The Last of Us Part II",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q27950674",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Naughty Dog"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2020-06-19",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4"
+  ],
+  "genres": [
+    "action-adventure game",
+    "survival horror",
+    "stealth game",
+    "action game",
+    "post-apocalyptic video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2020 action-adventure video game developed by Naughty Dog",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.thelastofus.playstation.com",
+  "gamesSeries": [
+    "the-last-of-us"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

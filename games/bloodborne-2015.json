@@ -1,0 +1,88 @@
+{
+  "id": "bloodborne-2015",
+  "name": "Bloodborne",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q17154554",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "FromSoftware",
+    "Japan Studio"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2015-03-24",
+      "platforms": [],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2015-03-25",
+      "platforms": [],
+      "regions": [
+        "Europe",
+        "Australia"
+      ]
+    },
+    {
+      "date": "2015-03-26",
+      "platforms": [],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2015-03-27",
+      "platforms": [],
+      "regions": [
+        "United Kingdom"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4"
+  ],
+  "genres": [
+    "action role-playing game",
+    "soulslike",
+    "survival horror",
+    "dark fantasy video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2015 action role-playing video game developed by FromSoftware",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.playstation.com/en-us/games/bloodborne/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

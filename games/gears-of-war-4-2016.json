@@ -1,0 +1,66 @@
+{
+  "id": "gears-of-war-4-2016",
+  "name": "Gears of War 4",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q20125373",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "The Coalition",
+    "Splash Damage"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2016-10-11",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Xbox One"
+  ],
+  "genres": [
+    "third-person shooter",
+    "post-apocalyptic video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2016 third-person shooter video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://gearsofwar.com/",
+  "gamesSeries": [
+    "gears-of-war"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

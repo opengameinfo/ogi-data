@@ -1,0 +1,97 @@
+{
+  "id": "halo-3-2007",
+  "name": "Halo 3",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q137802",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1064271",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Bungie"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2007-09-25",
+      "platforms": [],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2007-09-26",
+      "platforms": [],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2007-09-27",
+      "platforms": [],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "Xbox One",
+    "PC"
+  ],
+  "genres": [
+    "first-person shooter",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2007 video game for Xbox 360",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://halo.bungie.net/projects/halo3/default.aspx",
+  "gamesSeries": [
+    "halo"
+  ],
+  "predecessor": "halo-2-2004",
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

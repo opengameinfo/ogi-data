@@ -1,0 +1,113 @@
+{
+  "id": "persona-5-royal-2019",
+  "name": "Persona 5 Royal",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q63385672",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1687950",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Atlus"
+  ],
+  "publishers": [
+    "Atlus",
+    "Sega"
+  ],
+  "releases": [
+    {
+      "date": "2019-10-31",
+      "platforms": [],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2020-03-31",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "United States",
+        "Europe"
+      ]
+    },
+    {
+      "date": "2022-10-21",
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X and Series S",
+        "PC",
+        "Nintendo Switch",
+        "PlayStation 5"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2022-10-20",
+      "platforms": [
+        "PC"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "Xbox One",
+    "Xbox Series X and Series S",
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 5"
+  ],
+  "genres": [
+    "role-playing video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2020 video game, enhanced version of Persona 5",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://p-ch.jp/remaster/p5r/",
+  "gamesSeries": [
+    "persona",
+    "persona-5"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

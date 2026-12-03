@@ -1,0 +1,91 @@
+{
+  "id": "factorio-2016",
+  "name": "Factorio",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q16972008",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "427520",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Wube software"
+  ],
+  "publishers": [
+    "Wube software"
+  ],
+  "releases": [
+    {
+      "date": "2016-02-25",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2020-08-14",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2022-10-28",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Linux",
+    "macOS",
+    "Nintendo Switch",
+    "Nintendo Switch 2"
+  ],
+  "genres": [
+    "survival game",
+    "real-time strategy",
+    "action game",
+    "science fiction video game",
+    "construction and management simulation",
+    "sandbox game",
+    "factory simulation game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2020 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.factorio.com/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

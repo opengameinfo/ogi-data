@@ -1,0 +1,99 @@
+{
+  "id": "cuphead-2017",
+  "name": "Cuphead",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q18149495",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "268910",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Studio MDHR"
+  ],
+  "publishers": [
+    "Studio MDHR"
+  ],
+  "releases": [
+    {
+      "date": "2017-09-29",
+      "platforms": [
+        "PC",
+        "Xbox One"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2018-10-19",
+      "platforms": [
+        "macOS"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2019-04-18",
+      "platforms": [
+        "Nintendo Switch"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox One",
+    "PC",
+    "Nintendo Switch",
+    "macOS",
+    "PlayStation 4"
+  ],
+  "genres": [
+    "platform game",
+    "run and gun"
+  ],
+  "modes": [
+    "two-player video game",
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2017 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://cupheadgame.com",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

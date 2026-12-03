@@ -1,0 +1,73 @@
+{
+  "id": "titanfall-2-2016",
+  "name": "Titanfall 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q24044813",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1237970",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Respawn Entertainment"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releases": [
+    {
+      "date": "2016-10-28",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Xbox One",
+    "PlayStation 4"
+  ],
+  "genres": [
+    "first-person shooter",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2016 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.ea.com/games/titanfall/titanfall-2",
+  "gamesSeries": [
+    "titanfall"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

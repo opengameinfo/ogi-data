@@ -1,0 +1,70 @@
+{
+  "id": "forza-motorsport-5-2013",
+  "name": "Forza Motorsport 5",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q13361633",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Turn 10 Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2013-11-22",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox One"
+  ],
+  "genres": [
+    "racing video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2013 racing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://forzamotorsport.net/en-us/games/fm5",
+  "gamesSeries": [
+    "forza",
+    "forza-motorsport"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

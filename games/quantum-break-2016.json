@@ -1,0 +1,87 @@
+{
+  "id": "quantum-break-2016",
+  "name": "Quantum Break",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q13361589",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "474960",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Remedy Entertainment"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2016-04-05",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2016-09-04",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2016-09-29",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox One",
+    "PC"
+  ],
+  "genres": [
+    "third-person shooter",
+    "action-adventure game",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2016 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.quantumbreak.com/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,128 @@
+{
+  "id": "the-elder-scrolls-iii-morrowind-2002",
+  "name": "The Elder Scrolls III: Morrowind",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q718448",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "22320",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Bethesda Game Studios"
+  ],
+  "publishers": [
+    "Bethesda Softworks",
+    "Softclub",
+    "Ubisoft",
+    "1C Company"
+  ],
+  "releases": [
+    {
+      "date": "2002-05-01",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2002-05-02",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2002-10-04",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "Russia"
+      ]
+    },
+    {
+      "date": "2002-06-06",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2002-11-22",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2009-06-16",
+      "platforms": [
+        "PC"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox",
+    "PC"
+  ],
+  "genres": [
+    "action role-playing game",
+    "role-playing video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2002 fantasy action role-playing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://elderscrolls.bethesda.net/morrowind/",
+  "gamesSeries": [
+    "the-elder-scrolls"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

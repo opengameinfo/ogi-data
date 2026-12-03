@@ -1,0 +1,75 @@
+{
+  "id": "diablo-ii-2000",
+  "name": "Diablo II",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q244033",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Blizzard North"
+  ],
+  "publishers": [
+    "Blizzard Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2000-06-28",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS",
+    "Classic Mac OS"
+  ],
+  "genres": [
+    "action role-playing game",
+    "role-playing video game",
+    "hack and slash",
+    "dark fantasy video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2000 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://diablo2.blizzard.com/",
+  "gamesSeries": [
+    "diablo"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

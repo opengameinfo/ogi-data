@@ -1,0 +1,114 @@
+{
+  "id": "half-life-2-2004",
+  "name": "Half-Life 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q193581",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "220",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Valve Corporation"
+  ],
+  "publishers": [
+    "Valve Corporation"
+  ],
+  "releases": [
+    {
+      "date": "2004-11-16",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2005-11-15",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2005-11-18",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": [
+        "European Union"
+      ]
+    },
+    {
+      "date": "2010-05-26",
+      "platforms": [
+        "macOS"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Xbox",
+    "Xbox 360",
+    "PlayStation 3",
+    "macOS",
+    "Linux",
+    "Android"
+  ],
+  "genres": [
+    "first-person shooter",
+    "science fiction video game",
+    "post-apocalyptic video game",
+    "science fiction horror"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2004 first-person shooter video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.half-life.com/en/halflife2",
+  "gamesSeries": [
+    "half-life"
+  ],
+  "predecessor": "half-life-1998",
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

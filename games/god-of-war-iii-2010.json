@@ -1,0 +1,101 @@
+{
+  "id": "god-of-war-iii-2010",
+  "name": "God of War III",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1129452",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Santa Monica Studio"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2010-03-16",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2010-03-18",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "Australia"
+      ]
+    },
+    {
+      "date": "2010-03-19",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "European Union"
+      ]
+    },
+    {
+      "date": "2010-03-25",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 3",
+    "PlayStation 4"
+  ],
+  "genres": [
+    "action-adventure game",
+    "hack and slash"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2010 action-adventure game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.godofwar.com/fr_FR/index.htm#Home",
+  "gamesSeries": [
+    "god-of-war"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

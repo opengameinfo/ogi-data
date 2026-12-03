@@ -1,0 +1,70 @@
+{
+  "id": "forza-motorsport-2005",
+  "name": "Forza Motorsport",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1439326",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Turn 10 Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2005-05-03",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox"
+  ],
+  "genres": [
+    "sim racing"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2005 racing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.forzamotorsport.net",
+  "gamesSeries": [
+    "forza",
+    "forza-motorsport"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

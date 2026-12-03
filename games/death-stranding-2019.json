@@ -1,0 +1,97 @@
+{
+  "id": "death-stranding-2019",
+  "name": "Death Stranding",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q24666782",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1190460",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Kojima Productions",
+    "Guerrilla Games"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment",
+    "505 Games"
+  ],
+  "releases": [
+    {
+      "date": "2019-11-08",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2020-07-17",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "PC",
+    "PlayStation 5",
+    "macOS",
+    "iOS"
+  ],
+  "genres": [
+    "action game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2019 open world action video game developed by Kojima Productions",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.kojimaproductions.jp",
+  "gamesSeries": [
+    "death-stranding"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

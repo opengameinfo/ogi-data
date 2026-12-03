@@ -1,0 +1,110 @@
+{
+  "id": "dishonored-2012",
+  "name": "Dishonored",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q323264",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "205100",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Arkane Studios"
+  ],
+  "publishers": [
+    "Bethesda Softworks"
+  ],
+  "releases": [
+    {
+      "date": "2012-10-09",
+      "platforms": [
+        "PC",
+        "PlayStation 3",
+        "Xbox 360"
+      ],
+      "regions": [
+        "France",
+        "North America"
+      ]
+    },
+    {
+      "date": "2012-10-11",
+      "platforms": [
+        "PC",
+        "PlayStation 3",
+        "Xbox 360"
+      ],
+      "regions": [
+        "Australasia"
+      ]
+    },
+    {
+      "date": "2012-10-12",
+      "platforms": [
+        "PC",
+        "PlayStation 3",
+        "Xbox 360"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "PC",
+    "PlayStation 3",
+    "Xbox 360",
+    "PlayStation 4",
+    "Xbox One"
+  ],
+  "genres": [
+    "action-adventure game",
+    "stealth game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2012 action-adventure video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://bethesda.net/game/dishonored",
+  "gamesSeries": [
+    "dishonored"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

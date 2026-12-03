@@ -1,0 +1,87 @@
+{
+  "id": "dark-souls-2011",
+  "name": "Dark Souls",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1166232",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "211420",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "FromSoftware"
+  ],
+  "publishers": [
+    "FromSoftware"
+  ],
+  "releases": [
+    {
+      "date": "2011-09-22",
+      "platforms": [],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3",
+    "PC",
+    "PlayStation 4",
+    "Nintendo Switch",
+    "Xbox One"
+  ],
+  "genres": [
+    "action role-playing game",
+    "adventure video game",
+    "soulslike",
+    "dark fantasy video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2011 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.bandainamcoent.com/games/ds-remastered",
+  "gamesSeries": [
+    "dark-souls"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

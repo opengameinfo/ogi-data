@@ -1,0 +1,63 @@
+{
+  "id": "halo-5-guardians-2015",
+  "name": "Halo 5: Guardians",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q16888147",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Halo Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2015-10-27",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox One"
+  ],
+  "genres": [
+    "first-person shooter",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2015 first-person shooter game developed by 343 Industries",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.halowaypoint.com/en-us/games/halo-5-guardians",
+  "gamesSeries": [
+    "halo"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

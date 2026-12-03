@@ -1,0 +1,102 @@
+{
+  "id": "tom-clancy-s-splinter-cell-2002",
+  "name": "Tom Clancy's Splinter Cell",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q377242",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "13560",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Ubisoft Montreal"
+  ],
+  "publishers": [
+    "Ubisoft"
+  ],
+  "releases": [
+    {
+      "date": "2002-11-17",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2003-04-08",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2003-06-06",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "Game Boy Advance",
+    "PC",
+    "Xbox",
+    "PlayStation 2",
+    "N-Gage",
+    "PlayStation 3",
+    "Nintendo GameCube",
+    "macOS"
+  ],
+  "genres": [
+    "stealth game",
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2002 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://splintercell.us.ubi.com/",
+  "gamesSeries": [
+    "tom-clancy-s-splinter-cell"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

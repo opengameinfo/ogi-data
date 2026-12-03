@@ -1,0 +1,80 @@
+{
+  "id": "sea-of-thieves-2018",
+  "name": "Sea of Thieves",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q20113718",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1172620",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Rare Ltd."
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2018-03-20",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Xbox One",
+    "Xbox Series X and Series S",
+    "PlayStation 5"
+  ],
+  "genres": [
+    "action-adventure game",
+    "first-person shooter"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2018 video game developed by Rare",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.seaofthieves.com/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

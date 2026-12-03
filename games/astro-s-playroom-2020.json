@@ -1,0 +1,83 @@
+{
+  "id": "astro-s-playroom-2020",
+  "name": "Astro's Playroom",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q96240949",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Team Asobi"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2020-11-12",
+      "platforms": [],
+      "regions": [
+        "United States",
+        "Japan",
+        "Canada",
+        "Mexico",
+        "Australia",
+        "New Zealand",
+        "South Korea"
+      ]
+    },
+    {
+      "date": "2020-11-19",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 5"
+  ],
+  "genres": [
+    "platform game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2020 platform game developed by Japan Studio's Team Asobi",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.teamasobi.com/games/astros-playroom",
+  "gamesSeries": [
+    "astro-bot"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

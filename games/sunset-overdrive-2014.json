@@ -1,0 +1,62 @@
+{
+  "id": "sunset-overdrive-2014",
+  "name": "Sunset Overdrive",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q13476380",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "847370",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Insomniac Games"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2014-10-28",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox One",
+    "PC"
+  ],
+  "genres": [
+    "third-person shooter",
+    "action-adventure game",
+    "post-apocalyptic video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2014 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://insomniac.games/game/sunset-overdrive/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

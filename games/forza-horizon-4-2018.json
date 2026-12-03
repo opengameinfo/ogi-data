@@ -1,0 +1,84 @@
+{
+  "id": "forza-horizon-4-2018",
+  "name": "Forza Horizon 4",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q54893555",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1293830",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Playground Games",
+    "Turn 10 Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2018-10-02",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox One",
+    "PC",
+    "Xbox Series X and Series S"
+  ],
+  "genres": [
+    "racing video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2018 racing video game developed by Playground Games and Turn 10 Studios",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://forzamotorsport.net/en-US/games/fh4",
+  "gamesSeries": [
+    "forza",
+    "forza-horizon"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

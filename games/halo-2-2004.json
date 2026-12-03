@@ -1,0 +1,84 @@
+{
+  "id": "halo-2-2004",
+  "name": "Halo 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q252804",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Bungie"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2004-11-09",
+      "platforms": [],
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "date": "2004-11-11",
+      "platforms": [],
+      "regions": [
+        "Europe",
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox",
+    "PC",
+    "Xbox One",
+    "Xbox Series X and Series S"
+  ],
+  "genres": [
+    "first-person shooter",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2004 video game for Xbox",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "halo"
+  ],
+  "predecessor": "halo-combat-evolved-2001",
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

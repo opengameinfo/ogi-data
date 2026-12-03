@@ -1,0 +1,105 @@
+{
+  "id": "portal-2-2011",
+  "name": "Portal 2",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q279446",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "620",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Valve Corporation"
+  ],
+  "publishers": [
+    "Valve Corporation"
+  ],
+  "releases": [
+    {
+      "date": "2011-04-19",
+      "platforms": [
+        "PC",
+        "macOS",
+        "Xbox 360",
+        "PlayStation 3"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2014-02-26",
+      "platforms": [
+        "Linux"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2011-04-18",
+      "platforms": [
+        "PC",
+        "Linux"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS",
+    "PlayStation 3",
+    "Xbox 360",
+    "Linux"
+  ],
+  "genres": [
+    "puzzle video game",
+    "first-person shooter",
+    "science fiction video game",
+    "post-apocalyptic video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2011 first-person puzzle-platform video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.thinkwithportals.com",
+  "gamesSeries": [
+    "portal"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

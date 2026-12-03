@@ -1,0 +1,92 @@
+{
+  "id": "starcraft-1998",
+  "name": "StarCraft",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q165929",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Blizzard Entertainment"
+  ],
+  "publishers": [
+    "Nintendo",
+    "Blizzard Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "1998-03-31",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2000-06-12",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2001-05-25",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "Australia"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64",
+    "macOS",
+    "PC",
+    "Classic Mac OS"
+  ],
+  "genres": [
+    "real-time strategy"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1998 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://us.blizzard.com/en-us/games/sc/",
+  "gamesSeries": [
+    "starcraft"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,105 @@
+{
+  "id": "spider-man-miles-morales-2020",
+  "name": "Spider-Man: Miles Morales",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q96216165",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1817190",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Insomniac Games"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment",
+    "PlayStation PC LLC"
+  ],
+  "releases": [
+    {
+      "date": "2020-11-12",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2020-11-12",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": [
+        "North America",
+        "Australasia"
+      ]
+    },
+    {
+      "date": "2020-11-19",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2022-11-18",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "PlayStation 4",
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game",
+    "Christmas video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2020 action-adventure video game developed by Insomniac Games",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://insomniac.games/game/marvels-spider-man-miles-morales",
+  "gamesSeries": [
+    "spider-man"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

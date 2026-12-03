@@ -1,0 +1,90 @@
+{
+  "id": "returnal-2021",
+  "name": "Returnal",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q96240947",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1649240",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Housemarque"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2021-04-30",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2023-02-15",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "PC"
+  ],
+  "genres": [
+    "third-person shooter",
+    "roguelike",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2021 third-person shooter video game developed by Housemarque",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://housemarque.com/games/returnal",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

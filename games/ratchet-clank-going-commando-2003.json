@@ -1,0 +1,80 @@
+{
+  "id": "ratchet-clank-going-commando-2003",
+  "name": "Ratchet & Clank: Going Commando",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q5725706",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Insomniac Games"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2003-11-11",
+      "platforms": [
+        "PlayStation 2"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 2",
+    "PlayStation 3",
+    "PlayStation Vita"
+  ],
+  "genres": [
+    "platform game",
+    "third-person shooter"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2003 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.insomniacgames.com/games/ratchet-clank-going-commando/",
+  "gamesSeries": [
+    "ratchet-clank"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

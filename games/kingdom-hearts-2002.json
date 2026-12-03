@@ -1,0 +1,70 @@
+{
+  "id": "kingdom-hearts-2002",
+  "name": "Kingdom Hearts",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q225912",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Square"
+  ],
+  "publishers": [
+    "Square"
+  ],
+  "releases": [
+    {
+      "date": "2002-03-28",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 2"
+  ],
+  "genres": [
+    "action role-playing game",
+    "crossover fiction",
+    "role-playing video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2002 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.jp.square-enix.com/kingdom/",
+  "gamesSeries": [
+    "kingdom-hearts"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

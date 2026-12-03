@@ -1,0 +1,71 @@
+{
+  "id": "metal-gear-solid-1998",
+  "name": "Metal Gear Solid",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q6582527",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Konami"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": "1998-09-03",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "PlayStation Portable",
+    "PlayStation"
+  ],
+  "genres": [
+    "action-adventure game",
+    "stealth game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1998 adventure video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.konami.com/mg/archive/mgs/",
+  "gamesSeries": [
+    "metal-gear"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

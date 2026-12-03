@@ -1,0 +1,95 @@
+{
+  "id": "ratchet-clank-rift-apart-2021",
+  "name": "Ratchet & Clank: Rift Apart",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q96217480",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1895880",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Insomniac Games"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2021-06-11",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2023-07-26",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "PC"
+  ],
+  "genres": [
+    "platform game",
+    "action game",
+    "adventure video game",
+    "fantasy video game",
+    "third-person shooter",
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2021 platform game developed by Insomniac Games",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://insomniac.games/game/ratchet-clank-rift-apart",
+  "gamesSeries": [
+    "ratchet-clank"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

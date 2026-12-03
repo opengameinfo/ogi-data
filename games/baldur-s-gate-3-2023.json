@@ -1,0 +1,105 @@
+{
+  "id": "baldur-s-gate-3-2023",
+  "name": "Baldur's Gate 3",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q64441774",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1086940",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Larian Studios"
+  ],
+  "publishers": [
+    "Larian Studios"
+  ],
+  "releases": [
+    {
+      "date": "2023-08-03",
+      "platforms": [
+        "PC"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2023-09-06",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2023-09-21",
+      "platforms": [
+        "macOS"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2023-12-08",
+      "platforms": [
+        "Xbox Series X and Series S"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS",
+    "PlayStation 5",
+    "Xbox Series X and Series S",
+    "Linux"
+  ],
+  "genres": [
+    "role-playing video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2023 role-playing video game developed by Larian Studios",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://baldursgate3.game",
+  "gamesSeries": [
+    "baldur-s-gate"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

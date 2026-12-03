@@ -1,0 +1,87 @@
+{
+  "id": "silent-hill-1999",
+  "name": "Silent Hill",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q753164",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Konami",
+    "Team Silent"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": "1999-02-23",
+      "platforms": [],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1999-07-16",
+      "platforms": [],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "1999-03-04",
+      "platforms": [],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation",
+    "PC"
+  ],
+  "genres": [
+    "psychological horror fiction",
+    "survival horror"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1999 horror video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.konami.jp/gs/game/vx131/",
+  "gamesSeries": [
+    "silent-hill"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

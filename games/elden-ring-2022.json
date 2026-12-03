@@ -1,0 +1,103 @@
+{
+  "id": "elden-ring-2022",
+  "name": "Elden Ring",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q64826862",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1245620",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "FromSoftware"
+  ],
+  "publishers": [
+    "Bandai Namco Entertainment",
+    "FromSoftware"
+  ],
+  "releases": [
+    {
+      "date": "2022-02-25",
+      "platforms": [
+        "PlayStation 4",
+        "PlayStation 5",
+        "PC",
+        "Xbox Series X and Series S",
+        "Xbox One"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Xbox One",
+    "PlayStation 4",
+    "PlayStation 5",
+    "Xbox Series X and Series S",
+    "Nintendo Switch 2"
+  ],
+  "genres": [
+    "action role-playing game",
+    "soulslike",
+    "dark fantasy video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer",
+    "co-op mode"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2022 action role-playing video game developed by FromSoftware",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.eldenring.com",
+  "gamesSeries": [
+    "elden-ring"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

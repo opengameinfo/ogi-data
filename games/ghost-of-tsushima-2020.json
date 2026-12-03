@@ -1,0 +1,73 @@
+{
+  "id": "ghost-of-tsushima-2020",
+  "name": "Ghost of Tsushima",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q42564798",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Sucker Punch Productions"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2020-07-17",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "PlayStation 5"
+  ],
+  "genres": [
+    "action-adventure game",
+    "stealth game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2020 action-adventure video game developed by Sucker Punch Productions",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.suckerpunch.com/#games",
+  "gamesSeries": [
+    "ghost-of-tsushima"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

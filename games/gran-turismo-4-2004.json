@@ -1,0 +1,85 @@
+{
+  "id": "gran-turismo-4-2004",
+  "name": "Gran Turismo 4",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q845695",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Polyphony Digital"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2004-12-28",
+      "platforms": [],
+      "regions": [
+        "Asia"
+      ]
+    },
+    {
+      "date": "2005-02-22",
+      "platforms": [],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2005-03-09",
+      "platforms": [],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 2"
+  ],
+  "genres": [
+    "racing video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2004 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://us.gran-turismo.com/us/products/gt4/",
+  "gamesSeries": [
+    "gran-turismo"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

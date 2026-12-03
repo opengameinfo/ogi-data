@@ -1,0 +1,85 @@
+{
+  "id": "horizon-forbidden-west-2022",
+  "name": "Horizon Forbidden West",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q96216443",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "2420110",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Guerrilla Games",
+    "Sony Interactive Entertainment"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2022-02-18",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 5",
+    "PlayStation 4",
+    "PC"
+  ],
+  "genres": [
+    "action role-playing game",
+    "science fiction video game",
+    "post-apocalyptic video game",
+    "action game",
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2022 action role-playing video game developed by Guerrilla Games",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.playstation.com/games/horizon-forbidden-west",
+  "gamesSeries": [
+    "horizon"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

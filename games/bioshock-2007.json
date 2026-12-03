@@ -1,0 +1,108 @@
+{
+  "id": "bioshock-2007",
+  "name": "BioShock",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q57270",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "7670",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Irrational Games"
+  ],
+  "publishers": [
+    "2K"
+  ],
+  "releases": [
+    {
+      "date": "2007-08-21",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2007-08-24",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "Europe",
+        "Australia"
+      ]
+    },
+    {
+      "date": "2008-02-21",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3",
+    "PC",
+    "macOS",
+    "iOS",
+    "Xbox One",
+    "PlayStation 4",
+    "Nintendo Switch"
+  ],
+  "genres": [
+    "first-person shooter",
+    "video game with LGBT character",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2007 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://2k.com/en-US/game/bioshock",
+  "gamesSeries": [
+    "bioshock"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

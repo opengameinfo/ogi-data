@@ -1,0 +1,76 @@
+{
+  "id": "tony-hawk-s-pro-skater-1999",
+  "name": "Tony Hawk's Pro Skater",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q2264782",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Neversoft"
+  ],
+  "publishers": [
+    "Activision"
+  ],
+  "releases": [
+    {
+      "date": "1999-08-31",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2000-03-15",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2000-03-24",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64",
+    "N-Gage",
+    "PlayStation",
+    "Game Boy Color",
+    "Dreamcast"
+  ],
+  "genres": [
+    "sports video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "1999 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "tony-hawk-s"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

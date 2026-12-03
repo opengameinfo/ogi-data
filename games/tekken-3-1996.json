@@ -1,0 +1,92 @@
+{
+  "id": "tekken-3-1996",
+  "name": "Tekken 3",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1062106",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Namco"
+  ],
+  "publishers": [
+    "Namco"
+  ],
+  "releases": [
+    {
+      "date": "1997-03-20",
+      "platforms": [
+        "arcade video game machine"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "1996-11-28",
+      "platforms": [
+        "arcade video game machine"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1998-03-26",
+      "platforms": [
+        "PlayStation"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "arcade video game machine",
+    "PlayStation"
+  ],
+  "genres": [
+    "3D fighting game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1997 fighting video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "tekken"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

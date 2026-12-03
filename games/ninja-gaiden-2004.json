@@ -1,0 +1,69 @@
+{
+  "id": "ninja-gaiden-2004",
+  "name": "Ninja Gaiden",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q976995",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Team Ninja"
+  ],
+  "publishers": [
+    "Tecmo"
+  ],
+  "releases": [
+    {
+      "date": "2004-03-02",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox"
+  ],
+  "genres": [
+    "action-adventure game",
+    "crossover fiction"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2004 video game developed by Team Ninja for the Xbox",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "ninja-gaiden"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

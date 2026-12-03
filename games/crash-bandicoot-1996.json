@@ -1,0 +1,85 @@
+{
+  "id": "crash-bandicoot-1996",
+  "name": "Crash Bandicoot",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q719176",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Naughty Dog"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "1996-09-09",
+      "platforms": [],
+      "regions": [
+        "United States"
+      ]
+    },
+    {
+      "date": "1996-11-01",
+      "platforms": [],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "1996-12-06",
+      "platforms": [],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation",
+    "PC"
+  ],
+  "genres": [
+    "3D platform game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "Kids to Adults",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1996 platform video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.naughtydog.com/crash/",
+  "gamesSeries": [
+    "crash-bandicoot"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

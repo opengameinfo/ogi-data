@@ -1,0 +1,83 @@
+{
+  "id": "sekiro-shadows-die-twice-2019",
+  "name": "Sekiro: Shadows Die Twice",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q54906424",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "814380",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "FromSoftware",
+    "Yoshitaka Suzuki"
+  ],
+  "publishers": [
+    "Activision",
+    "FromSoftware",
+    "Cubejoy"
+  ],
+  "releases": [
+    {
+      "date": "2019-03-22",
+      "platforms": [],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "Xbox One",
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game",
+    "soulslike",
+    "dark fantasy video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "M",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "8",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2019 action-adventure video game developed by FromSoftware",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.sekirothegame.com",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

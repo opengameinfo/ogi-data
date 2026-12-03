@@ -1,0 +1,94 @@
+{
+  "id": "tomb-raider-1996",
+  "name": "Tomb Raider",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q317620",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "224960",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Core Design"
+  ],
+  "publishers": [
+    "Eidos Interactive",
+    "Victor Interactive Software",
+    "Suntendy Interactive Multimedia Co.,Ltd.",
+    "Golden Disc Electronic"
+  ],
+  "releases": [
+    {
+      "date": "1996-10-25",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "MS-DOS",
+    "PlayStation",
+    "Sega Saturn",
+    "N-Gage",
+    "DOS",
+    "macOS",
+    "Android",
+    "iOS",
+    "Pocket PC",
+    "Nintendo Switch",
+    "PlayStation 4",
+    "PlayStation 5",
+    "PC",
+    "Xbox One",
+    "Xbox Series X and Series S"
+  ],
+  "genres": [
+    "action-adventure game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1996 action-adventure video game developed by Core Design",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.tombraider.com",
+  "gamesSeries": [
+    "tomb-raider",
+    "tomb-raider-original-series"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

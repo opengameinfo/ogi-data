@@ -1,0 +1,91 @@
+{
+  "id": "star-wars-knights-of-the-old-republic-2003",
+  "name": "Star Wars: Knights of the Old Republic",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q725902",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "32370",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Bioware"
+  ],
+  "publishers": [
+    "Lucasfilm Games"
+  ],
+  "releases": [
+    {
+      "date": "2003-07-15",
+      "platforms": [
+        "Xbox"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2003-11-19",
+      "platforms": [
+        "PC"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox",
+    "PC",
+    "macOS",
+    "Android",
+    "iOS",
+    "Nintendo Switch"
+  ],
+  "genres": [
+    "role-playing video game",
+    "space opera video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "2",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2003 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.starwars.com/games-apps/knights-of-the-old-republic",
+  "gamesSeries": [
+    "star-wars-knights-of-the-old-republic"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

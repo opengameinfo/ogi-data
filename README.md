@@ -32,6 +32,36 @@ python scripts/validate_data.py
 The `fixtures/` directory documents valid record shapes and focused invalid
 cases before a formal JSON Schema is introduced.
 
+## Importing basic metadata from Wikidata
+
+`scripts/import_wikidata.py` creates metadata-only records from Wikidata. It
+does not import descriptions beyond Wikidata's short CC0 description or any
+artwork. Unknown values remain empty or `null`.
+
+Search for an entity before importing it:
+
+```sh
+python scripts/import_wikidata.py --search "Half-Life 2"
+```
+
+Preview a record by Wikidata Q ID:
+
+```sh
+python scripts/import_wikidata.py Q193581
+```
+
+Write one or more reviewed records:
+
+```sh
+python scripts/import_wikidata.py --write Q193581 Q1168341
+```
+
+The importer does not overwrite existing files unless `--overwrite` is given.
+Wikidata dates with only month or year precision are not emitted as release
+dates because OGI release dates require a complete ISO 8601 date. They may still
+provide the canonical slug's year. Relationships are linked only to existing
+OGI records that already contain the corresponding Wikidata identifier.
+
 ## License
 
 MIT

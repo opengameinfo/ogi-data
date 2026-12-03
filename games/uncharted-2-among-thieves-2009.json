@@ -1,0 +1,95 @@
+{
+  "id": "uncharted-2-among-thieves-2009",
+  "name": "Uncharted 2: Among Thieves",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q17146",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Naughty Dog"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment",
+    "Sony Computer Entertainment America"
+  ],
+  "releases": [
+    {
+      "date": "2009-10-13",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2009-10-15",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "Japan",
+        "Australia"
+      ]
+    },
+    {
+      "date": "2009-10-16",
+      "platforms": [
+        "PlayStation 3"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 3"
+  ],
+  "genres": [
+    "action-adventure game",
+    "3D platform game",
+    "third-person shooter"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2009 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://unchartedthegame.com",
+  "gamesSeries": [
+    "uncharted"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

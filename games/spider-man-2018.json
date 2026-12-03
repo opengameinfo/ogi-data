@@ -1,0 +1,94 @@
+{
+  "id": "spider-man-2018",
+  "name": "Spider-Man",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q25340029",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Insomniac Games"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2018-09-07",
+      "platforms": [
+        "PlayStation 4"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2020-11-12",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2022-08-12",
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "PlayStation 5",
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game",
+    "superhero video game",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2018 video game developed by Insomniac Games",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://insomniac.games/game/spider-man-ps4/",
+  "gamesSeries": [
+    "spider-man"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}
