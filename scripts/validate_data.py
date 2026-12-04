@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import json
+import os
 import re
 import sys
 from datetime import date
@@ -92,6 +93,16 @@ def main() -> int:
         if index % 50 == 0:
             print(f"Checked {index}/{len(game_paths)} game records")
 
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as handle:
+            handle.write(
+                f"| JSON syntax | {len(all_paths)} | PASS |\n"
+                f"| Game records | {len(game_paths)} | PASS |\n"
+                f"| **Total** | **{len(all_paths)} JSON + {len(game_paths)} records** | **PASS** |\n"
+            )
+    print("::endgroup::")
+    print(f"::notice title=Validation complete::Validated {len(all_paths)} JSON files and {len(game_paths)} game records")
     print(f"Validated {len(all_paths)} JSON file(s) and {len(game_paths)} game record(s).")
     return 0
 

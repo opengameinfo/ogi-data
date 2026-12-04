@@ -25,6 +25,11 @@ jobs:
             exit 1
           fi
           echo "Found ${#json_files[@]} JSON files"
+          echo "## Validation results" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Check | Count | Status |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| --- | ---: | --- |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| JSON syntax | ${#json_files[@]} | IN PROGRESS |" >> "$GITHUB_STEP_SUMMARY"
           checked=0
           for file in "${json_files[@]}"; do
             if python -m json.tool "$file" > /dev/null; then
@@ -39,6 +44,7 @@ jobs:
             fi
           done
           echo "Validated JSON syntax for $checked JSON files"
+          echo "::notice title=Validation progress::JSON syntax PASS for $checked JSON files"
           echo "::endgroup::"
           echo "::notice title=JSON syntax validation::Validated $checked JSON files"
       - name: Validate game records
