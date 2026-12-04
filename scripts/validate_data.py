@@ -67,7 +67,7 @@ def main() -> int:
     )
 
     print(f"Checking JSON syntax for {len(all_paths)} file(s):")
-    for path in all_paths:
+    for index, path in enumerate(all_paths, start=1):
         try:
             with path.open(encoding="utf-8") as handle:
                 json.load(handle)
@@ -75,9 +75,11 @@ def main() -> int:
         except (json.JSONDecodeError, OSError) as error:
             print(f"FAIL JSON syntax: {path.relative_to(ROOT)}: {error}", file=sys.stderr)
             return 1
+        if index % 50 == 0:
+            print(f"Checked {index}/{len(all_paths)} JSON syntax files")
 
     print(f"Checking game records for {len(game_paths)} file(s):")
-    for path in game_paths:
+    for index, path in enumerate(game_paths, start=1):
         validate_record(path)
         with path.open(encoding="utf-8") as handle:
             record_id = json.load(handle)["id"]
@@ -85,6 +87,8 @@ def main() -> int:
             fail(path, f"duplicate id {record_id!r}")
         seen_ids.add(record_id)
         print(f"PASS game record: {path.relative_to(ROOT)}")
+        if index % 50 == 0:
+            print(f"Checked {index}/{len(game_paths)} game records")
 
     print(f"Validated {len(all_paths)} JSON file(s) and {len(game_paths)} game record(s).")
     return 0
