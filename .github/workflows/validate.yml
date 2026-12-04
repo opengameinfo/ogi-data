@@ -18,9 +18,3 @@ jobs:
         run: python scripts/validate_data.py
       - name: Check for diff errors
         run: git diff --check
-      - name: Trigger OGI Web deployment
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.OGI_CROSS_REPO_TOKEN }}
-        run: gh api --method POST repos/opengameinfo/ogi-web/dispatches -f event_type=ogi-data-updated
