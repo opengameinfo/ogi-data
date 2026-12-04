@@ -1,0 +1,59 @@
+{
+  "id": "cruis-n-exotica-1999",
+  "name": "Cruis'n Exotica",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Midway Games"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Cruis'n Exotica is a 1999 racing game developed and published by Midway Games for arcades . The game is a sequel to Cruis'n World and is the third entry in Nintendo 's Cruis'n series. A port to the Nintendo 64 developed by Gratuitous Games was released in 2000, along with a Game Boy Color version developed by Crawfish Interactive .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/3/39/Cruis%27n_Exotica_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Cruis'n_Exotica",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

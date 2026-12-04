@@ -1,0 +1,77 @@
+{
+  "id": "super-bowling-1992",
+  "name": "Super Bowling",
+  "identifiers": [],
+  "developers": [
+    "KID"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Bowling"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Super Bowling ( スーパーボウリング ) is a 1992 sports video game for the Super NES and the Nintendo 64 . It was developed by KID and published by Athena, originally only for the SNES. It was later picked up by American Technōs and UFO Interactive and released for the N64 in 1999.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/d/d1/SuperbowlingSNES_boxart.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Super_Bowling",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

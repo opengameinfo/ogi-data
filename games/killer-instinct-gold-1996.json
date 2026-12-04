@@ -1,0 +1,61 @@
+{
+  "id": "killer-instinct-gold-1996",
+  "name": "Killer Instinct Gold",
+  "identifiers": [],
+  "developers": [
+    "Rare"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Killer Instinct Gold is a 1996 fighting game developed by Rare and published by Nintendo for the Nintendo 64 . It is based on the arcade game Killer Instinct 2 . Players control characters who fight on a 2D plane set against a 3D background. Players press buttons to punch and kick their opponent in chains of successive hits, known as combos . Large combo successions lead to stronger attacks and brutal, stylistic finisher moves underscored by an announcer. Characters — including a gargoyle, a ninja, and a femme fatale — fight in settings such as a jungle and a spaceship. Killer Instinct Gold includes the arcade release's characters, combos, and 3D, pre-rendered environments, but excludes its full-motion video sequences and some voice-overs due to restrictions of the cartridge media format . The Gold release adds a training mode, camera views, and improved audiovisuals.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/d/da/Killer_Instinct_Gold_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Killer_Instinct_Gold",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

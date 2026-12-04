@@ -1,0 +1,160 @@
+{
+  "id": "quake-ii-1997",
+  "name": "Quake II",
+  "identifiers": [],
+  "developers": [
+    "id Software"
+  ],
+  "publishers": [
+    "Activision"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "First-person shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Quake II is a 1997 first-person shooter game developed by id Software and published by Activision . It is the second installment of the Quake series , following Quake . Developed over the course of a year, Quake II was released on December 9, 1997. In contrast to the first game, which featured a combination of science fiction and fantasy elements, Quake II entirely drops the latter elements and is set during humankind's war against a rogue alien race known as the Strogg, half-mutant half-machine creatures whose homeplanet, Stroggos, is the target of the humans' invasion force. The player takes the role of a space marine (referred to as Bitterman) as he crash-lands on the planet and, being the last survivor of his squad, is tasked with completing a series of missions to cripple the Strogg and end their plans to conquer Earth. The game's storyline is continued in its expansions, including one tying in Quake II and the first game, and Quake 4 . The game's heavy metal soundtrack was provided by Sascha Dikiciyan .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/b5/Quake2box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Quake_II#Ports",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

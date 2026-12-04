@@ -1,0 +1,57 @@
+{
+  "id": "wwf-no-mercy-video-game-2000",
+  "name": "WWF No Mercy (video game)",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "THQ"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "WWF No Mercy is a professional wrestling video game released in 2000 by THQ for the Nintendo 64 . It is based on the World Wrestling Federation (WWF, now WWE) and is named after the WWF's annual event of the same name . Developed by Asmik Ace Entertainment and AKI Corporation , No Mercy is the last in a series of Nintendo 64 wrestling games from the companies that started with WCW vs. nWo: World Tour .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/9/90/NoMercyGameBox.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/WWF_No_Mercy_(video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

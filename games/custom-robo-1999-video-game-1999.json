@@ -1,0 +1,52 @@
+{
+  "id": "custom-robo-1999-video-game-1999",
+  "name": "Custom Robo (1999 video game)",
+  "identifiers": [],
+  "developers": [
+    "Noise"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Action role-playing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Custom Robo is an action role-playing video game developed by Noise and published by Nintendo for the Nintendo 64 in 1999 in Japan, and in 2006 for the iQue Player in China. It is the first game in the Custom Robo series. The game and its sequel Custom Robo V2 were re-released on the Nintendo Classics service in Japan in July 2022.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/fb/Customrobo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Custom_Robo_(1999_video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

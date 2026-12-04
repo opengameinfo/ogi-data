@@ -1,0 +1,59 @@
+{
+  "id": "milo-s-astro-lanes-1998",
+  "name": "Milo's Astro Lanes",
+  "identifiers": [],
+  "developers": [
+    "Player 1"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Milo's Astro Lanes is a 1998 bowling game for the Nintendo 64 developed by Player 1 and published by Crave Entertainment . The game takes place in a space setting where there are intergalactic bowling alleys. It makes use of the Rumble Pak and the Controller Pak . The latter must be used for the former to be used.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/1/1c/Milosastrolanes.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Milo's_Astro_Lanes",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

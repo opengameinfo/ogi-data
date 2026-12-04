@@ -1,0 +1,59 @@
+{
+  "id": "tom-and-jerry-in-fists-of-furry-2000",
+  "name": "Tom and Jerry in Fists of Furry",
+  "identifiers": [],
+  "developers": [
+    "VIS Interactive"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Tom and Jerry in Fists of Furry is a fighting video game for the Nintendo 64 and Microsoft Windows . It was developed by VIS Interactive and published by NewKidCo and by Ubi Soft in PAL region . It is based on the animated short film series of Tom and Jerry .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/8/8b/Tom_and_Jerry_in_Fists_of_Furry_N64_box_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Tom_and_Jerry_in_Fists_of_Furry",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "all-star-baseball-2001-2000",
+  "name": "All-Star Baseball 2001",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "All-Star Baseball 2001 is a video game developed by High Voltage Software and KnowWonder and published by Acclaim Entertainment for the Game Boy Color and the Nintendo 64 in 2000.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/2/20/All_Star_Baseball_2001.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/All-Star_Baseball_2001",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

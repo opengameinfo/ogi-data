@@ -1,0 +1,54 @@
+{
+  "id": "super-robot-wars-64-1999",
+  "name": "Super Robot Wars 64",
+  "identifiers": [],
+  "developers": [
+    "AI"
+  ],
+  "publishers": [
+    "Banpresto"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Tactical role-playing"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Super Robot Wars 64 is a tactical role-playing game for the Nintendo 64 and part of the Super Robot Wars series. It was released only in Japan in 1999, and features extensive connectivity with Super Robot Wars: Link Battler for Game Boy Color .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/9/99/Super_Robot_Wars_64_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Super_Robot_Wars_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

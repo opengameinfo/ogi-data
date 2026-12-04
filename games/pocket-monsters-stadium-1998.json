@@ -1,0 +1,68 @@
+{
+  "id": "pocket-monsters-stadium-1998",
+  "name": "Pocket Monsters Stadium",
+  "identifiers": [],
+  "developers": [
+    "Nintendo EAD"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "Pocket Monsters Stadium (also known as Pocket Monster Stadium or Pokémon Stadium in English) is a 1998 strategy role-playing video game developed and published by Nintendo and released in Japan for the Nintendo 64 . Its gameplay is based upon the Pokémon battle formula previously introduced in the Game Boy games Pokémon Red and Green , though only 40 of the games' 151 Pokémon are available to use in gameplay. Originally intended for the 64DD , it was later developed into a standard console game. Using the Transfer Pak accessory that was bundled with the game, players are able to view, organize, store, and battle with Pokémon from the Game Boy games.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/7/71/Pocket_Monsters%27_Stadium_cover_art_%28JP%29.webp?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Pocket_Monsters_Stadium",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

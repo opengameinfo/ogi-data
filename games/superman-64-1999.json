@@ -1,0 +1,61 @@
+{
+  "id": "superman-64-1999",
+  "name": "Superman 64",
+  "identifiers": [],
+  "developers": [
+    "Titus Interactive"
+  ],
+  "publishers": [
+    "Titus Interactive"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Action-adventure"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Superman: The New Superman Adventures , commonly referred to as Superman 64 , is a 1999 action-adventure game developed and published by Titus Interactive for the Nintendo 64 . It is based on the animated television series Superman: The Animated Series , and is the first 3D video game featuring Superman .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/3/3b/Superman64box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Superman_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

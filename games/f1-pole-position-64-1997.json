@@ -1,0 +1,70 @@
+{
+  "id": "f1-pole-position-64-1997",
+  "name": "F1 Pole Position 64",
+  "identifiers": [],
+  "developers": [
+    "Human Entertainment"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "F1 Pole Position 64 , released in Japan as Human Grand Prix: The New Generation ( ヒューマングランプリ ザ・ニュージェネレーション , Hyūman Guran Puri Za Nyū Jenerēshon ) , is a racing video game for the Nintendo 64 developed by Human Entertainment and published by Human Entertainment in Japan, and published by Ubi Soft for North American and Europe. It is the fifth and final game in the Human Grand Prix / F1 Pole Position series (with the F1 Pole Position branding skipping over the previous III and IV editions), featuring Formula One branding.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/c/c6/F1poleposition64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/F1_Pole_Position_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

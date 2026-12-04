@@ -1,0 +1,88 @@
+{
+  "id": "monaco-grand-prix-racing-simulation-2-1998",
+  "name": "Monaco Grand Prix: Racing Simulation 2",
+  "identifiers": [],
+  "developers": [
+    "Ubi Soft Paris"
+  ],
+  "publishers": [
+    "Ubi Soft"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Monaco Grand Prix: Racing Simulation 2 , also known simply as Monaco Grand Prix or Racing Simulation: Monaco Grand Prix , is a Formula One racing game developed and published by Ubisoft for Windows , Nintendo 64 , PlayStation , and Dreamcast . It was released between 1998 and 1999. A sequel, Racing Simulation 3 , was released in 2002.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/b8/Monaco_Grand_Prix_Racing_Simulation_2_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Monaco_Grand_Prix_(video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

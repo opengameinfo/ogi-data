@@ -1,0 +1,70 @@
+{
+  "id": "power-league-64-1997",
+  "name": "Power League 64",
+  "identifiers": [],
+  "developers": [
+    "Hudson Soft"
+  ],
+  "publishers": [
+    "Hudson Soft"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Power League 64 ( パワーリーグ64 ) is a baseball game for the Nintendo 64 . It was released in Japan in 1997. The game features licensed teams from Nippon Professional Baseball League",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/0/00/Powerleague64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Power_League_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

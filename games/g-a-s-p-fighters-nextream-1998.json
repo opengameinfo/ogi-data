@@ -1,0 +1,61 @@
+{
+  "id": "g-a-s-p-fighters-nextream-1998",
+  "name": "G.A.S.P!! Fighters' NEXTream",
+  "identifiers": [],
+  "developers": [
+    "Konami Computer Entertainment Osaka"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "G.A.S.P!! Fighters' NEXTream (ガスプ!! ファイターズ ネクストリーム, Generation of Arts, Speed and Power), known in North America as Deadly Arts , is a 1998 fighting game developed by Konami Computer Entertainment Osaka and published by Konami for the Nintendo 64 . The story follows a series of fighters that have each received a mysterious letter to compete in a legendary contest, and about a champion that has disappeared. The story and the player profiles do not appear in the instructions for the North American version; except for the title, it is basically the same as the Japan and Europe versions, with slightly changed voice messages, and different character nameplates.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/1/17/G.A.S.P._Fighters%27_NEXTream_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/G.A.S.P!!_Fighters'_NEXTream",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,86 @@
+{
+  "id": "nba-showtime-nba-on-nbc-1999",
+  "name": "NBA Showtime: NBA on NBC",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Midway Games"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports ( basketball )"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "NBA Showtime is a basketball arcade game released by Midway in 1999, featuring teams and players from the National Basketball Association (NBA). The game is modeled after the NBA presentations on NBC and takes its name from NBC's NBA pregame show . It is the successor to Midway's previous basketball titles NBA Hangtime and NBA Jam . Showtime was also featured in a dual game cabinet along with NFL Blitz 2000 that Midway dubbed the \"SportStation.\" Midway followed up the game with the console exclusive NBA Hoopz .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/5/5c/NBA_Showtime_arcade_flyer.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/NBA_Showtime:_NBA_on_NBC",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

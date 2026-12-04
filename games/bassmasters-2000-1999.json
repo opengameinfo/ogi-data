@@ -1,0 +1,52 @@
+{
+  "id": "bassmasters-2000-1999",
+  "name": "Bassmasters 2000",
+  "identifiers": [],
+  "developers": [
+    "Mass Media"
+  ],
+  "publishers": [
+    "THQ"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fishing game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Bass Masters 2000 is a bass fishing video game released for the Nintendo 64 in 1999. It was developed by Mass Media and published by THQ .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/7/71/Bass_Masters_2000_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Bass_Masters_2000",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

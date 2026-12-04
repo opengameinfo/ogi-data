@@ -1,0 +1,63 @@
+{
+  "id": "itoi-shigesato-no-bass-tsuri-no-1-1997",
+  "name": "Itoi Shigesato no Bass Tsuri No. 1",
+  "identifiers": [],
+  "developers": [
+    "HAL Laboratory"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fishing"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Itoi Shigesato no Bass Tsuri No. 1 ( 糸井重里のバス釣りNo. 1 ; \"Shigesato Itoi's No. 1 Bass Fishing\") is a fishing video game developed and released only in Japan for the Super Famicom on February 21, 1997 and updated for broadcast as eight different episodes on the Satellaview subsystem between April and November 1997. On March 31, 2000, the latest version of the game was released for the Nintendo 64 as the Definitive Edition ( 糸井重里のバス釣りNo. 1決定版! ) . The game allows the player to play as the creator of the game, Shigesato Itoi , and includes a host of animal characters who occasionally appear in the game. The SA-1 was used in the Super Famicom version.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/a/a2/ShigesatoSFC.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Itoi_Shigesato_no_Bass_Tsuri_No._1#Ports_and_related_releases",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

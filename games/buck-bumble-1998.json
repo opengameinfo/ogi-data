@@ -1,0 +1,52 @@
+{
+  "id": "buck-bumble-1998",
+  "name": "Buck Bumble",
+  "identifiers": [],
+  "developers": [
+    "Argonaut Software"
+  ],
+  "publishers": [
+    "Ubi Soft"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Third-person shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Buck Bumble is a 3D third-person shooter video game developed by Argonaut Software , that was published in 1998 by UbiSoft for the Nintendo 64 . The game's premise centers around a war of two factions of anthropomorphic insects, created as a result of a chemical spill in London . The game received lukewarm reviews at release, even positive ones mentioning technical shortcomings. However the soundtrack and its main theme , both composed by Justin Scharvona , were praised after release, and it's enjoyed a modern resurgence of popularity, despite the game's otherwise relative obscurity.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/a/a9/Buck_Bumble_box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Buck_Bumble",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

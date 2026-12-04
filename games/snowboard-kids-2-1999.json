@@ -1,0 +1,70 @@
+{
+  "id": "snowboard-kids-2-1999",
+  "name": "Snowboard Kids 2",
+  "identifiers": [],
+  "developers": [
+    "Racdym"
+  ],
+  "publishers": [
+    "Atlus"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Snowboarding"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Snowboard Kids 2 is a snowboarding video game developed by Racjin and published by Atlus . It serves as the sequel to Snowboard Kids and was later followed by another sequel, SBK: Snowboard Kids .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/2/23/Snowboard_Kids_2_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Snowboard_Kids_2",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

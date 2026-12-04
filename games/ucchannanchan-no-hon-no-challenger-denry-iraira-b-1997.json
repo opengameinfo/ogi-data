@@ -1,0 +1,52 @@
+{
+  "id": "ucchannanchan-no-hon-no-challenger-denry-iraira-b-1997",
+  "name": "Ucchannanchan no Honō no Challenger: Denryū Iraira Bō",
+  "identifiers": [],
+  "developers": [
+    "Yuke's"
+  ],
+  "publishers": [
+    "Hudson"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Puzzle"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Ucchannanchan no Honō no Challenger: Denryū Iraira Bō ( ウッチャンナンチャンの炎のチャレンジャー 電流イライラ棒 ) is a puzzle video game for the Nintendo 64 released only in Japan in December 1997. The title translates to Ucchannanchan's Flaming Challenger: Irritating Electric Stick . The game features six increasingly difficult wire mazes which the player has to guide a stick through without touching the walls. The player is awarded crowns from bronze to platinum depending on how fast they can beat each stage. The game does not feature any ending screen or credits.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/f1/Uchhannanchan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Ucchan_Nanchan_no_Hono_no_Challenge:_Denryu_Ira_Ira_Bo",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

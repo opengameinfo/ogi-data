@@ -1,0 +1,61 @@
+{
+  "id": "in-fisherman-bass-hunter-64-1999",
+  "name": "In-Fisherman Bass Hunter 64",
+  "identifiers": [],
+  "developers": [
+    "GearHead Entertainment"
+  ],
+  "publishers": [
+    "Take-Two Interactive"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "In-Fisherman Bass Hunter 64 (known as Bass Hunter 64 outside North America) is a single-player fishing video game for the Nintendo 64 developed by GearHead Entertainment and published by Take-Two Interactive . It was the first Nintendo 64 fishing game outside Japan, following the region-exclusive Nushi Tsuri 64 . It was released in North America on June 30, 1999, and in Europe on October 22, 1999. A Game Boy adaptation of the game, titled In-Fisherman Bass Hunter , was announced to be in development at Tarantula Studios on June 1, 1998, but ultimately stayed unreleased.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/3/3a/Bass_Hunter_64_by_Take-Two_Interactive_and_Gear_Head.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/In-Fisherman_Bass_Hunter_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

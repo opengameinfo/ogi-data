@@ -1,0 +1,48 @@
+{
+  "id": "ch-k-kan-night-pro-yaky-king-1996",
+  "name": "Chōkūkan Night: Pro Yakyū King",
+  "identifiers": [],
+  "developers": [
+    "Genki"
+  ],
+  "publishers": [
+    "Imagineer"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Chōkūkan Night Pro Yakyū King is a baseball game developed by Genki and published by Imagineer for the Nintendo 64 . It was released only in Japan in 1996 and has a sequel, Chōkūkan Night: Pro Yakyū King 2 .",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,75 @@
+{
+  "id": "star-wars-episode-i-battle-for-naboo-2000",
+  "name": "Star Wars Episode I: Battle for Naboo",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Star Wars Episode I: Battle for Naboo is an arcade-style action game co-developed by Factor 5 and LucasArts . It is a spiritual successor to Star Wars: Rogue Squadron released two years earlier. Despite the similarities between the two games, the development team designed a new game engine for Battle for Naboo and included land- and water-based combat in addition to aerial combat. The player can control various air, land, and water vehicles; each offers a unique armament arrangement, as well as varying degrees of speed and maneuverability. Bonus power-ups that improve these crafts' weapons or durability are hidden in different levels throughout the game. The player's performance is checked against four medal benchmarks after the completion of each level. Acquiring these medals promotes the player's rank and helps unlock hidden content.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/0/0d/Star_Wars_Battle_for_Naboo_Nintendo64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars_Episode_I:_Battle_for_Naboo",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

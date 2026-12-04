@@ -1,0 +1,61 @@
+{
+  "id": "nhl-breakaway-99-1998",
+  "name": "NHL Breakaway 99",
+  "identifiers": [],
+  "developers": [
+    "Iguana West"
+  ],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "NHL Breakaway 99 is an ice hockey game for the Nintendo 64 and is a sequel to NHL Breakaway 98 . It was released in 1998, The cover art features Steve Yzerman of the Detroit Red Wings .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/0/09/Nhlbreakaway99.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/NHL_Breakaway_99",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

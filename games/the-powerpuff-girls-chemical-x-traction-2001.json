@@ -1,0 +1,61 @@
+{
+  "id": "the-powerpuff-girls-chemical-x-traction-2001",
+  "name": "The Powerpuff Girls: Chemical X-Traction",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "BAM! Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [
+    "Single player"
+  ],
+  "ratings": [],
+  "description": "The Powerpuff Girls: Chemical X-Traction is a fighting game published by BAM! Entertainment for the Nintendo 64 and PlayStation in 2001. It was based on the Cartoon Network animated series The Powerpuff Girls . The player controls one of the Powerpuff Girls in a variety of one-on-one melee battles against the computer-controlled villains.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/5/5d/The_Powerpuff_Girls_Chemical_X-traction.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/The_Powerpuff_Girls:_Chemical_X-Traction",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

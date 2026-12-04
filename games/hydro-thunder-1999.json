@@ -1,0 +1,86 @@
+{
+  "id": "hydro-thunder-1999",
+  "name": "Hydro Thunder",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Midway"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Hydro Thunder is an arcade inshore powerboat racing video game originally released by Midway Games in February 1999, then as Dreamcast launch title later that year. Versions for the PlayStation and Nintendo 64 were published in early 2000. This game is part of Midway's Thunder series of racing games, which includes Offroad Thunder , 4 Wheel Thunder , and Arctic Thunder .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/e/e1/Hydro_Thunder_DC_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Hydro_Thunder",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

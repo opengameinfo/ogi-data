@@ -1,0 +1,88 @@
+{
+  "id": "international-superstar-soccer-98-1998",
+  "name": "International Superstar Soccer 98",
+  "identifiers": [],
+  "developers": [
+    "Konami Computer Entertainment Osaka"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "International Superstar Soccer 98 (officially abbreviated as ISS 98 and known as Jikkyō World Soccer: World Cup France '98 ( 実況ワールドサッカー 〜 WORLD CUP FRANCE'98 〜 , Jikkyō Wārudo Sakkā 〜Wārudo Kappu Furansu '98〜 ) in Japan) is a soccer video game developed by Konami Computer Entertainment Osaka which was released exclusively for the Nintendo 64 . It was released at the same time as International Superstar Soccer Pro 98 , developed by Konami Computer Entertainment Tokyo (KCET) for the PlayStation.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/a/a1/ISS_98_N64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/International_Superstar_Soccer_98",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

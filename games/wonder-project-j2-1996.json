@@ -1,0 +1,63 @@
+{
+  "id": "wonder-project-j2-1996",
+  "name": "Wonder Project J2",
+  "identifiers": [],
+  "developers": [
+    "Givro Corporation"
+  ],
+  "publishers": [
+    "Enix"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Life simulation"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Wonder Project J2 is a 1996 life simulation game developed by Givro Corporation and originally published by Enix for the Nintendo 64 . It is the sequel to Wonder Project J , which was released in 1994 for the Super Famicom .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/1/17/Wonder_Project_J2_-_Koruro_no_Mori_no_Josette_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Wonder_Project_J2",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,77 @@
+{
+  "id": "f-1-world-grand-prix-ii-1999",
+  "name": "F-1 World Grand Prix II",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Video System"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sim racing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "F-1 World Grand Prix II is a Formula One racing game for the Nintendo 64 , Sega Dreamcast and Game Boy Color . The Nintendo 64 version was released only in Europe in 1999, with other formats following in 2000. The game is a sequel to F-1 World Grand Prix , and is based on the 1998 Formula One season (Nintendo 64 version) and the 1999 Formula One season (Game Boy Color and Dreamcast versions).",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/9/97/F-1_World_Grand_Prix_II_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/F-1_World_Grand_Prix_II",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

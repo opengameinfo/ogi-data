@@ -1,0 +1,68 @@
+{
+  "id": "ready-2-rumble-boxing-1999",
+  "name": "Ready 2 Rumble Boxing",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Midway"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports ( boxing )"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Ready 2 Rumble Boxing is a boxing video game developed by Midway Studios San Diego and published by Midway in September 1999 for the Dreamcast . Ports for Nintendo 64 and PlayStation were developed by Point of View and released in November 1999 alongside a separate version for Game Boy Color by Crawfish Interactive .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/bc/Ready2rumbleboxing.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Ready_2_Rumble_Boxing",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,79 @@
+{
+  "id": "bottom-of-the-9th-1996",
+  "name": "Bottom of the 9th",
+  "identifiers": [],
+  "developers": [
+    "Konami Computer Entertainment Chicago"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Bottom of the 9th is a baseball video game released by Konami for the PlayStation in 1996. Later the same year it was ported to the Sega Saturn and in 1999 to the Nintendo 64 . The sequels Bottom of the 9th '97 and Bottom of the 9th '99 were released for the PlayStation. The game is part of Konami's XXL Sports brand.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/2/21/Bottom_of_the_9th_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Bottom_of_the_9th",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

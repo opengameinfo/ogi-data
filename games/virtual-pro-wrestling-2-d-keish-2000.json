@@ -1,0 +1,52 @@
+{
+  "id": "virtual-pro-wrestling-2-d-keish-2000",
+  "name": "Virtual Pro Wrestling 2: Ōdō Keishō",
+  "identifiers": [],
+  "developers": [
+    "AKI Corporation"
+  ],
+  "publishers": [
+    "Asmik Ace Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Wrestling"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Virtual Pro Wrestling 2: Ōdō Keishō ( バーチャル・プロレス2 〜王道継承〜 ) is a professional wrestling video game released in 2000 for the Nintendo 64 . The game was only released in Japan and is the sequel to 1997's Virtual Pro Wrestling 64 . The subtitle, Ōdō Keishō , translates to English as Royal Road Succession , which is also the name of the game's single player mode.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/7/75/Virtualprowrestling2.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Virtual_Pro_Wrestling_2:_%C5%8Cd%C5%8D_Keish%C5%8D",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

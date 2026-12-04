@@ -1,0 +1,52 @@
+{
+  "id": "shadowgate-64-trials-of-the-four-towers-1999",
+  "name": "Shadowgate 64: Trials of the Four Towers",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Kemco"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Adventure"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Shadowgate 64: Trials of the Four Towers , also known simply as Shadowgate 64 , is a 1999 adventure game developed by TNS Co., Ltd. and Infinite Ventures and published by Kemco for Nintendo 64 . It is a sequel to the original Shadowgate .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/fa/Shadowgate64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Shadowgate_64:_Trials_of_the_Four_Towers",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

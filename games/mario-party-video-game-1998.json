@@ -1,0 +1,61 @@
+{
+  "id": "mario-party-video-game-1998",
+  "name": "Mario Party (video game)",
+  "identifiers": [],
+  "developers": [
+    "Hudson Soft"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Party"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Mario Party is a 1998 party video game developed by Hudson Soft and published by Nintendo for the Nintendo 64 . The game was targeted at a young audience. Mario creator Shigeru Miyamoto served as development supervisor. The game was released in Japan on December 18, 1998, North America on February 8, 1999, and in PAL regions on March 9, 1999. It received mostly positive critical reviews for its multiplayer mode, concept, and music; disapproval of its slow pacing; and mixed reviews of its graphics. It is the first installment in the Mario Party series and was followed by Mario Party 2 in 1999. The game received its first official re-release on the Nintendo Classics service in 2022. Content from this game was remastered as part of Mario Party: The Top 100 for the Nintendo 3DS , Mario Party Superstars and Super Mario Party Jamboree for the Nintendo Switch .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/c/cd/Marioparty1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Mario_Party_(video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

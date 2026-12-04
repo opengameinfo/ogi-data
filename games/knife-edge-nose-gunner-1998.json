@@ -1,0 +1,70 @@
+{
+  "id": "knife-edge-nose-gunner-1998",
+  "name": "Knife Edge: Nose Gunner",
+  "identifiers": [],
+  "developers": [
+    "Kemco"
+  ],
+  "publishers": [
+    "Kemco"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "3D rail shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Knife Edge: Nose Gunner , known in Europe as Knife Edge , is a 1998 3D rail shooter game developed and published by Kemco for Nintendo 64 .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/b3/Knife_Edge_-_Nose_Gunner.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Knife_Edge:_Nose_Gunner",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

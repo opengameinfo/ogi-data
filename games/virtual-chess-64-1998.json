@@ -1,0 +1,61 @@
+{
+  "id": "virtual-chess-64-1998",
+  "name": "Virtual Chess 64",
+  "identifiers": [],
+  "developers": [
+    "Titus France"
+  ],
+  "publishers": [
+    "Titus France"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Chess"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Virtual Chess 64 is a chess simulation game for the Nintendo 64 . It was released in 1998. It is the third and final game in the Virtual Chess series. The game features no true \"completion\" in the form of a goal or a score, so one could theoretically play an endless number of matches. When a piece is captured, a short animated cutscene plays back depicting the battle, as in 1988's Battle Chess .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/1/13/Virtual_chess64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Virtual_Chess_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

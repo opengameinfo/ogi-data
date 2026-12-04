@@ -1,0 +1,57 @@
+{
+  "id": "wcw-vs-nwo-world-tour-1997",
+  "name": "WCW vs. nWo: World Tour",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "THQ"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "WCW vs. nWo: World Tour is a professional wrestling video game released in 1997 for the Nintendo 64 game console . Released at the peak of World Championship Wrestling 's (WCW) dominance in the Monday Night War , World Tour was THQ 's first foray into the N64 wrestling scene and is a semi- sequel to the lesser known WCW vs. the World for the PlayStation . It is the second best-selling wrestling game for the N64 console.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/c/c4/WCW_vs._nWo_-_World_Tour_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/WCW_vs._nWo:_World_Tour",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "big-mountain-2000-1998",
+  "name": "Big Mountain 2000",
+  "identifiers": [],
+  "developers": [
+    "Imagineer"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Skiing/snowboarding"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Big Mountain 2000 , known in Japan as Snow Speeder ( スノースピーダー , Sunō Supīdā ) , is a skiing / snowboarding video game for the Nintendo 64 .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/5/55/Big_Mountain_2000_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Big_Mountain_2000",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

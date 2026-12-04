@@ -1,0 +1,77 @@
+{
+  "id": "earthworm-jim-3d-1999",
+  "name": "Earthworm Jim 3D",
+  "identifiers": [],
+  "developers": [
+    "VIS Interactive"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Earthworm Jim 3D is a 1999 platform game developed by VIS Interactive and published by Interplay Entertainment for the Nintendo 64 . It is the third game in the Earthworm Jim series and a sequel to Earthworm Jim 2 . It was the first game in the series to not be developed by Shiny Entertainment , which had recently instituted a strict \"no sequels\" policy. Interplay Entertainment , having recently purchased the rights to the Earthworm Jim franchise, handed them off to VIS Interactive .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/6/6f/Earthworm_Jim_3D_N64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Earthworm_Jim_3D",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

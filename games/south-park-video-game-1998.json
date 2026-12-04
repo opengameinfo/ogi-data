@@ -1,0 +1,95 @@
+{
+  "id": "south-park-video-game-1998",
+  "name": "South Park (video game)",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "First-person shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "South Park is a first-person shooter video game based on the American animated sitcom of the same name . The game was developed by Iguana Entertainment with a modified version of the engine used in the Acclaim Entertainment -published Turok 2: Seeds of Evil . Both games shared the same publisher and were released for the Nintendo 64 in December 1998 in North America, and for Microsoft Windows in 1999. South Park was released in Europe and ported to the PlayStation (port developed by Appaloosa Interactive ) in the latter year to coincide with the film South Park: Bigger, Longer & Uncut .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/d/dc/South_Park_N64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/South_Park_(video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

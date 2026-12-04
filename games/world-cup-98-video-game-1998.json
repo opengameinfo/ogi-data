@@ -1,0 +1,48 @@
+{
+  "id": "world-cup-98-video-game-1998",
+  "name": "World Cup 98 (video game)",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Football / Soccer"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "World Cup 98 is a football video game released in 1998 to coincide with that year's FIFA World Cup football tournament , developed by EA Canada and published by Electronic Arts under their EA Sports label. It is the first official FIFA World Cup game developed by EA Sports after obtaining the rights from FIFA in 1997. Unlike the previous World Cup games , which were in 2D and showed a bird's-eye view, World Cup 98 used a 3D engine , utilising DirectX for the PC version.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/1/12/World_Cup_98_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/World_Cup_98_(video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

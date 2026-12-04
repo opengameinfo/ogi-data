@@ -1,0 +1,68 @@
+{
+  "id": "snowboard-kids-1997",
+  "name": "Snowboard Kids",
+  "identifiers": [],
+  "developers": [
+    "Racdym"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Snowboarding"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Snowboard Kids is a snowboarding video game for the Nintendo 64 . It was developed by Racdym and published by Atlus . Many reviewers compared its style to that of the Mario Kart series. An enhanced port, Snobow Kids Plus , was released exclusively in Japan in January 1999 for the PlayStation .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/5/58/Snowboard_Kids_Box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Snowboard_Kids",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

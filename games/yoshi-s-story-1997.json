@@ -1,0 +1,61 @@
+{
+  "id": "yoshi-s-story-1997",
+  "name": "Yoshi's Story",
+  "identifiers": [],
+  "developers": [
+    "Nintendo EAD"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Yoshi's Story is a 1997 platform game published and developed by Nintendo for the Nintendo 64 . Following the Super NES game Yoshi's Island (1995), it is the second main installment in the Yoshi series. It was released in Japan in December 1997, and worldwide the following year. The game has been subsequently re-released on the Wii , Wii U , and Nintendo Switch .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/4/4b/Yoshi%27s_Story.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Yoshi's_Story",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

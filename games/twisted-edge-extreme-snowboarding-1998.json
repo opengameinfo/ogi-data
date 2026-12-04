@@ -1,0 +1,59 @@
+{
+  "id": "twisted-edge-extreme-snowboarding-1998",
+  "name": "Twisted Edge Extreme Snowboarding",
+  "identifiers": [],
+  "developers": [
+    "Boss Game Studio"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports ( Snowboarding )"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Twisted Edge Extreme Snowboarding , released as Twisted Edge Snowboarding in Europe, is an extreme sports video game developed by Boss Game Studio and published by Midway in North America and by Kemco in Japan and Europe for the Nintendo 64 .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/6/61/Twisted_Edge_Extreme_Snowboarding_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Twisted_Edge_Extreme_Snowboarding",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

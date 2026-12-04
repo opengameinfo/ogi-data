@@ -1,0 +1,61 @@
+{
+  "id": "world-driver-championship-1999",
+  "name": "World Driver Championship",
+  "identifiers": [],
+  "developers": [
+    "Boss Game Studios"
+  ],
+  "publishers": [
+    "Midway"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "World Driver Championship is an automobile racing video game . It was developed by Boss Game Studios and published for the Nintendo 64 by Midway . It is notable for having especially high quality graphics.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/8/8a/World_Driver_Championship.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/World_Driver_Championship",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

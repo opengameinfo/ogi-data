@@ -1,0 +1,59 @@
+{
+  "id": "cruis-n-world-1996",
+  "name": "Cruis'n World",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "modes": [
+    "Up to 4 players simultaneously"
+  ],
+  "ratings": [],
+  "description": "Cruis'n World is a 1996 racing game developed by Midway Games and published by Nintendo . It is the sequel to the 1994 arcade racer Cruis'n USA . A port for the Nintendo 64 developed by Eurocom was released in 1998, and was the best received of the Cruis'n ports.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/b8/Cruis%27n_World_Box_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Cruis'n_World",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

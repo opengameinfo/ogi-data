@@ -1,0 +1,81 @@
+{
+  "id": "duck-dodgers-starring-daffy-duck-2000",
+  "name": "Duck Dodgers Starring Daffy Duck",
+  "identifiers": [],
+  "developers": [
+    "Paradigm Entertainment"
+  ],
+  "publishers": [
+    "Infogrames"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Platform"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Duck Dodgers Starring Daffy Duck (known as Daffy Duck Starring As Duck Dodgers in PAL regions) is a platform video game for the Nintendo 64 released in 2000. Based on the 1953 theatrical cartoon , the player takes control of Daffy Duck and explores five fictional planets and saves the Earth. The object is to collect energy atoms to unlock the boss areas and defeat the bosses, whom upon defeating, opens up the next planet. This game has Rumble Pak support and allows the player to save the game directly to the cartridge with the battery back-up, rather than using a Controller Pak , as many other third-party titles on the Nintendo 64 used such to save game data.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/5/50/Duckdodgers.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Duck_Dodgers_Starring_Daffy_Duck",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

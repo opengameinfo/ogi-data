@@ -1,0 +1,52 @@
+{
+  "id": "64-de-hakken-tamagotchi-minna-de-tamagotchi-world-1997",
+  "name": "64 de Hakken!! Tamagotchi: Minna de Tamagotchi World",
+  "identifiers": [],
+  "developers": [
+    "Hudson Soft"
+  ],
+  "publishers": [
+    "Bandai"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Board game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "64 de Hakken!! Tamagotchi: Minna de Tamagotchi World ( Japanese : 64で発見!!たまごっち みんなでたまごっちワールド) is a party video game developed by Bandai and Hudson Soft for the Nintendo 64 . It released in Japan on December 19, 1997.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/9/94/Nintendo_64_64_de_Hakken%21%21_Tamagotchi_-_Minna_de_Tamagotchi_World_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/64_de_Hakken!!_Tamagotchi:_Minna_de_Tamagotchi_World",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "super-robot-spirits-1998",
+  "name": "Super Robot Spirits",
+  "identifiers": [],
+  "developers": [
+    "Banpresto"
+  ],
+  "publishers": [
+    "Banpresto"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Super Robot Spirits is a 3D fighting game for the Nintendo 64 , released only in Japan in 1998. It is a spinoff of the Super Robot Wars line of games, and similarly features combat between mecha from different anime series.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/8/8f/Superrobotspirits.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Super_Robot_Spirits",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

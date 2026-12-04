@@ -1,0 +1,70 @@
+{
+  "id": "star-soldier-vanishing-earth-1998",
+  "name": "Star Soldier: Vanishing Earth",
+  "identifiers": [],
+  "developers": [
+    "Hudson Soft"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Vertically scrolling shooter"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Star Soldier: Vanishing Earth is a 1998 shoot 'em up video game developed and published by Hudson Soft ( Electro Brain for the North American release) for the Nintendo 64 . It serves as a direct sequel to Soldier Blade and is part of the Star Soldier series . An arcade version was also released for Seta 's Aleck 64, an arcade hardware system similar to the Nintendo 64.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/f2/Starsoldier64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Star_Soldier:_Vanishing_Earth",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

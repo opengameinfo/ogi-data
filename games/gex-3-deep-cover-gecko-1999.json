@@ -1,0 +1,79 @@
+{
+  "id": "gex-3-deep-cover-gecko-1999",
+  "name": "Gex 3: Deep Cover Gecko",
+  "identifiers": [],
+  "developers": [
+    "Crystal Dynamics"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Platform"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Gex 3: Deep Cover Gecko is a 1999 platform game developed by Crystal Dynamics and published by Eidos Interactive for the PlayStation . It is part of the Gex video game series, and was released in 1999, followed by ports for the Nintendo 64 . Its protagonist, Gex, is a wisecracking, pop culture enthusiast voiced by Danny John-Jules in the UK and European releases and comedian Dana Gould , reprising his role from former Gex games, for the American release. The gameplay is set in Gex's secret hideout, Mission Control a overworld , which is overseen by Gex's butler, Alfred the Turtle. Playboy model Marliece Andrada plays Gex's kidnapped companion, Agent Xtra, the only live-action character, who is featured in brief full-motion video sequences on the PlayStation version. The plot follows Gex's return to the Media Dimension to rescue Agent Xtra from Rez, Gex's arch-nemesis from the previous games.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/7/79/Gex_3_box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Gex_3:_Deep_Cover_Gecko",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "ogre-battle-64-1999",
+  "name": "Ogre Battle 64",
+  "identifiers": [],
+  "developers": [
+    "Quest Corporation"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Ogre Battle 64: Person of Lordly Caliber is a real-time tactical role-playing game developed by Quest Corporation . The game was published for the Nintendo 64 by Nintendo in Japan and by Atlus USA in North America. Though conceptually similar to Ogre Battle: The March of the Black Queen , significant gameplay tweaks were implemented to change the game's overall flow. Ogre Battle 64 is the third game in the series, the first two being Ogre Battle: The March of the Black Queen , and Tactics Ogre . Gaiden has been released in Japan on Game Boy Advance and Neo Geo Pocket Color. Ogre Battle 64 was released in PAL regions for the first time via the Wii Virtual Console in 2010.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/4/4c/OgreBattle64.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Ogre_Battle_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

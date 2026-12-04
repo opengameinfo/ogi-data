@@ -1,0 +1,54 @@
+{
+  "id": "neon-genesis-evangelion-video-game-1999",
+  "name": "Neon Genesis Evangelion (video game)",
+  "identifiers": [],
+  "developers": [
+    "BEC"
+  ],
+  "publishers": [
+    "Bandai"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Neon Genesis Evangelion , also referred to as Neon Genesis Evangelion 64 , is a 1999 fighting game published by Bandai for the Nintendo 64 exclusively in Japan. It is based on the Gainax anime series Neon Genesis Evangelion and the 1997 film that serves as its conclusion, The End of Evangelion . Players control a mech named Evangelion Unit-01 to destroy a race of aliens known as the Angels before they eradicate the rest of the human race. The game is known for its alterations to the source material in order to make its dystopian and unsettling atmosphere suitable for an action game, and features unique endings and plotlines not present in other Evangelion media.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/c/cf/Neon_Genesis_Evangelion_64_Game_Box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion_(video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

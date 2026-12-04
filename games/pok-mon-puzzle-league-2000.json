@@ -1,0 +1,59 @@
+{
+  "id": "pok-mon-puzzle-league-2000",
+  "name": "Pokémon Puzzle League",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Puzzle"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Pokémon Puzzle League is a puzzle video game in the Puzzle League series developed by Nintendo Software Technology and published by Nintendo for the Nintendo 64 . Released in North America on September 25, 2000, and in Europe on March 2, 2001, its Puzzle League -based gameplay has a focus on puzzle-based strategy in the game's grid-based format. To advance to new levels, players are required to combat the game's trainers and gym leaders, similar to the ones featured in Pokémon Red , Blue , and Yellow . One of several games based on the Pokémon anime , it features lead protagonist Ash Ketchum , his Pikachu , his companions Brock and Misty , the Kanto Gym Leaders , and other characters from the series.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/b6/Pok%C3%A9mon_Puzzle_League_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Puzzle_League",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

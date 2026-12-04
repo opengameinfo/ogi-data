@@ -1,0 +1,77 @@
+{
+  "id": "f1-racing-championship-2000",
+  "name": "F1 Racing Championship",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Video System"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sim racing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "F1 Racing Championship is a racing video game developed and distributed by Ubi Soft , and published by Video System. Starring people and locations from the 1999 Formula One World Championship , it was released for several platforms during 2000 and 2001. At the time, it was facing steep competition by the ever-popular Grand Prix 3 and the rising F1 series by ISI . The sales were behind expectations. Reasons were a poor artificial intelligence and damage model and the bug-prone initial release. A patch to fix the reported issues was announced, but never released.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/b3/F1_Racing_Championship_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/F1_Racing_Championship",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

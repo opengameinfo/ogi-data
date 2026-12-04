@@ -1,0 +1,52 @@
+{
+  "id": "xena-warrior-princess-the-talisman-of-fate-1999",
+  "name": "Xena: Warrior Princess: The Talisman of Fate",
+  "identifiers": [],
+  "developers": [
+    "Saffire"
+  ],
+  "publishers": [
+    "Titus Interactive"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Xena: Warrior Princess: The Talisman of Fate is a 1999 fighting game developed by Saffire and published by Titus Interactive for the Nintendo 64 . It is based on the television series, Xena: Warrior Princess , which aired from 1995 to 2001.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/f7/Xena_-_Warrior_Princess_-_The_Talisman_of_Fate_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Xena:_Warrior_Princess:_The_Talisman_of_Fate",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mike-piazza-s-strikezone-1998",
+  "name": "Mike Piazza's StrikeZone",
+  "identifiers": [],
+  "developers": [
+    "Devil's Thumb Entertainment"
+  ],
+  "publishers": [
+    "GT Interactive"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Mike Piazza's StrikeZone is a baseball game licensed by Major League Baseball and was released for the Nintendo 64 . It was developed by Devil's Thumb Entertainment and released on June 18, 1998, by GT Interactive . While being endorsed by Mike Piazza , Strike Zone represents all of the MLB players in the 1997–98 season including those in the National League and American League.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/2/2a/Mikepiazzasstrikezone.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Mike_Piazza's_Strike_Zone",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

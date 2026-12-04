@@ -1,0 +1,95 @@
+{
+  "id": "the-bombing-islands-1997",
+  "name": "The Bombing Islands",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Kemco"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Puzzle"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "The Bombing Islands is a puzzle video game developed and published by Kemco for the PlayStation . It was later re-released for Nintendo 64 as Charlie Blast's Territory (whose working title was Charlie Blast's Challenge ) in 1999 in North America on April 2, and in Europe on June 18. A cell phone game named \"The Bombing Island\" was also released in 2003 by Kemco, but with graphics from the game Bombuzal with the main character changed to Kid Clown.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/c/cc/The_Bombing_Islands.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/The_Bombing_Islands#Charlie_Blast's_Territory",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

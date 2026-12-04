@@ -1,0 +1,52 @@
+{
+  "id": "custom-robo-v2-2000",
+  "name": "Custom Robo V2",
+  "identifiers": [],
+  "developers": [
+    "Noise"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Action role-playing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Custom Robo V2 is an action role playing video game developed by Noise and published by Nintendo . It was released for the Nintendo 64 in Japan on November 10, 2000. It was later re-released on February 19, 2008, for the Wii Virtual Console in Japan, and June 8, 2016, for the Wii U Virtual Console. It is the second title of the Custom Robo series , as well as the last of the series for the Nintendo 64. It is also the first title of the series to allow up to four players to play, instead of two players. The game was re-released along with its predecessor on the Nintendo Classics service in Japan in July 2022.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/0/06/Customrobov2.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Custom_Robo_V2",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

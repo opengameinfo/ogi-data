@@ -1,0 +1,70 @@
+{
+  "id": "nfl-qb-club-2001-2000",
+  "name": "NFL QB Club 2001",
+  "identifiers": [],
+  "developers": [
+    "High Voltage Software"
+  ],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "NFL QB Club 2001 , also known as NFL Quarterback Club 2001 , is an American football game for the Nintendo 64 and Dreamcast . Part of the NFL Quarterback Club series, it is the last title in the series to be released for the N64 and DC. The game follows in the footsteps of the previous three titles on both consoles, with a full on NFL football simulation with all the teams, players and stats. The game cartridge was red, unlike the usual gray color for N64 cartridges.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/c/c2/Nflqbc2001.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/NFL_QB_Club_2001",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

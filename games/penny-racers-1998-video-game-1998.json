@@ -1,0 +1,61 @@
+{
+  "id": "penny-racers-1998-video-game-1998",
+  "name": "Penny Racers (1998 video game)",
+  "identifiers": [],
+  "developers": [
+    "Locomotive Corporation"
+  ],
+  "publishers": [
+    "THQ JP : Takara"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Penny Racers ( Choro Q 64 in Japan ) is a racing game for the Nintendo 64 . It was released in Japan in 1998 and in North America and Europe in 1999. The game is part of the racing game series Choro Q based on Takara 's toy line of the same name and was the first of this line to be released in North America. It had a Nintendo 64 sequel released only in Japan, Choro Q 64 2: Hachamecha Grand Prix Race . It is a customizable racer game, and has a total of 114 parts, arranged in eight categories.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/a/a8/Penny_Racers_%28Nintendo_64%29_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Penny_Racers_(1998_video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

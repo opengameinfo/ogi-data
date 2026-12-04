@@ -1,0 +1,61 @@
+{
+  "id": "the-world-is-not-enough-nintendo-64-video-game-2000",
+  "name": "The World Is Not Enough (Nintendo 64 video game)",
+  "identifiers": [],
+  "developers": [
+    "Eurocom Entertainment Software"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "First-person shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "The World Is Not Enough is a 2000 first-person shooter video game developed by Eurocom and published by Electronic Arts . It is based on the 1999 film of the same name . It was released for the Nintendo 64 in North America on October 17, 2000 and in Europe on December 8, 2000. The game was also released for the PlayStation in November. The game features a single-player campaign in which players assume the role of secret agent James Bond as he fights to stop a terrorist from triggering a nuclear meltdown in the waters of Istanbul . It includes a split-screen multiplayer mode where up to four players can compete in different types of deathmatch and objective-based games.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/1/12/The_World_Is_Not_Enough_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/The_World_Is_Not_Enough_(Nintendo_64_video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

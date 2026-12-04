@@ -1,0 +1,48 @@
+{
+  "id": "j-league-dynamite-soccer-64-1997",
+  "name": "J-League Dynamite Soccer 64",
+  "identifiers": [],
+  "developers": [
+    "A-Max"
+  ],
+  "publishers": [
+    "Imagineer"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "J-League Dynamite Soccer 64 ( Ｊリーグダイナマイトサッカー64 ) is a soccer game for the Nintendo 64 . It was released in Japan in 1997. The game has officially licensed players from Japan's J-League .",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

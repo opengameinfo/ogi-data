@@ -1,0 +1,52 @@
+{
+  "id": "bomberman-64-2001-video-game-2001",
+  "name": "Bomberman 64 (2001 video game)",
+  "identifiers": [],
+  "developers": [
+    "Racjin"
+  ],
+  "publishers": [
+    "Hudson Soft"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Action"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Bomberman 64 ( ボンバーマン64 , Bonbāman Rokujūyon ) is a Nintendo 64 game released only in Japan in 2001. It was the final Nintendo 64 game to be released in Japan. The game features four distinct gameplay modes, each with unique gameplay, based on different games in the Bomberman franchise.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/a/a7/Bomberman_64_%282001_video_game_-_box_art%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Bomberman_64_(2001_video_game)",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

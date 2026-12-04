@@ -1,0 +1,99 @@
+{
+  "id": "south-park-chef-s-luv-shack-1999",
+  "name": "South Park: Chef's Luv Shack",
+  "identifiers": [],
+  "developers": [
+    "Acclaim Studios Austin"
+  ],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Party"
+  ],
+  "modes": [
+    "Multiplayer"
+  ],
+  "ratings": [],
+  "description": "South Park: Chef's Luv Shack is a 2D game show -style party video game and is a sequel to the 1998 video game South Park , itself based on the American animated sitcom of the same name . Developed by Acclaim Studios Austin and published by Acclaim Entertainment , it was released in 1999 for the Dreamcast , Microsoft Windows , PlayStation and Nintendo 64 . Its gameplay involves minigames and the ability to play against other players in a challenge for the most points. It also involves trivia questions about South Park and other topics.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/1/14/South_Park_Chef%27s_Luv_Shack.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/South_Park:_Chef's_Luv_Shack",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

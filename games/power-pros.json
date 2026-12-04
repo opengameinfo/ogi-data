@@ -1,0 +1,44 @@
+{
+  "id": "power-pros",
+  "name": "Power Pros",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "Powerful Pro Yakyū , previously known as Jikkyō Powerful Pro Yakyū in Japanese , commonly abbreviated as Power Pro and marketed internationally as Power Pros , is a Japanese baseball video game series created by Konami . It is known for its super deformed characters and fast-paced, yet deep, gameplay. Most games in the series are developed under license from Nippon Professional Baseball (NPB) and the Japan Professional Baseball Players Association (JPBPA), allowing the use of team names, stadiums, colors, and players' names and likenesses. Six games in the series also feature licenses from Major League Baseball (MLB) and the Major League Baseball Players Association (MLBPA), two from the Korea Baseball Organization (KBO) and Korea Professional Baseball Players Association (KPBPA), and one from the World Baseball Classic .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/4/48/Pawapuro-kun.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Power_Pros#Consumer_Series",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

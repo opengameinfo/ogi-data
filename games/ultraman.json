@@ -1,0 +1,40 @@
+{
+  "id": "ultraman",
+  "name": "Ultraman",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "Ultraman , also known as the Ultra Series ( ウルトラシリーズ , Urutora Shirīzu ) , is a Japanese science fiction media franchise owned and produced by Tsuburaya Productions , which began with the television series Ultra Q in 1966. The franchise has expanded into many television shows, films, comic books, and other media publications, becoming one of the most prominent productions in the Japanese tokusatsu and kaiju genres and pioneering the Kyodai Hero subgenre. The Ultraman series is centered on a fictional alien race of superheroes who often combat kaiju or other aliens.",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

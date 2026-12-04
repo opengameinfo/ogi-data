@@ -1,0 +1,68 @@
+{
+  "id": "olympic-hockey-98-1998",
+  "name": "Olympic Hockey '98",
+  "identifiers": [],
+  "developers": [
+    "Treyarch Invention"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Olympic Hockey '98 is an ice hockey game for the Nintendo 64 that was released in 1998. It is a re-skin of Wayne Gretzky's 3D Hockey '98 , but this time not endorsed by Wayne Gretzky and featuring the license for the 1998 Winter Olympics that were celebrated in Nagano , Japan . It was the video game developer debut of Treyarch . Besides the box art , in-game titles, and some minor graphic changes (such as team logos and colors), every single aspect of the game is practically identical to Wayne Gretzky's 3D Hockey '98 . Due to this fact, it received highly negative reviews, with IGN rating Olympic Hockey Nagano '98 a zero.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/a/ad/Olympichockeynagano98.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Olympic_Hockey_'98",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

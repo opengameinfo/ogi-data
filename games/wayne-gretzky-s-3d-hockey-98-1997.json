@@ -1,0 +1,61 @@
+{
+  "id": "wayne-gretzky-s-3d-hockey-98-1997",
+  "name": "Wayne Gretzky's 3D Hockey '98",
+  "identifiers": [],
+  "developers": [
+    "Software Creations"
+  ],
+  "publishers": [
+    "Midway"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Wayne Gretzky's 3D Hockey '98 is an ice hockey game for the Nintendo 64 and PlayStation , released in 1997. The game is endorsed by hockey star Wayne Gretzky , and is the sequel to Wayne Gretzky's 3D Hockey . A successor game, Olympic Hockey '98 , was released in 1998.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/4/40/Wghockey98.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey_'98",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,70 @@
+{
+  "id": "derby-stallion-64-2001",
+  "name": "Derby Stallion 64",
+  "identifiers": [],
+  "developers": [
+    "Parity Bit"
+  ],
+  "publishers": [
+    "Media Factory"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Simulation"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Derby Stallion 64 is a 2001 simulation game for the Nintendo 64 . In the game players work in sport of horse racing by owning, breeding, training and betting on race horses.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/7/78/Derby-Stallion-64-box-art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Derby_Stallion_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

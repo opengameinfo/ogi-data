@@ -1,0 +1,52 @@
+{
+  "id": "dezaemon-3d-1998",
+  "name": "Dezaemon 3D",
+  "identifiers": [],
+  "developers": [
+    "Athena"
+  ],
+  "publishers": [
+    "Athena"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Dezaemon 3D is a vertical scrolling shooter video game and game creation system developed and published by Athena for the Nintendo 64 in 1998. It is a spin-off of the Dezaemon series.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/c/c1/Dezaemon_3D_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Dezaemon_3D",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

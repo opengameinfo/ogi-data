@@ -1,0 +1,70 @@
+{
+  "id": "all-star-tennis-99-1998",
+  "name": "All Star Tennis '99",
+  "identifiers": [],
+  "developers": [
+    "Smart Dog"
+  ],
+  "publishers": [
+    "Ubi Soft"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "All Star Tennis '99 is a simulation tennis game for the Nintendo 64 , PlayStation , and Game Boy Color released in 1999, that was developed by Smart Dog and published by Ubi Soft . The featured player on the US and Europe versions is Michael Chang while in the French version the featured player is Yannick Noah who has his name above the title as Yannick Noah All Star Tennis '99 . It was one of the first tennis games for the N64 and the only one for that system in the USA until Mario Tennis . It was preceded by Let's Smash/ Centre Court Tennis in Japan and Europe, for the Nintendo 64 , while being one of many tennis games on PlayStation and Game Boy Color .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/0/0b/All_Star_Tennis_%2799_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/All_Star_Tennis_'99",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

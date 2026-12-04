@@ -1,0 +1,50 @@
+{
+  "id": "morita-shogi-64-1998",
+  "name": "Morita Shogi 64",
+  "identifiers": [],
+  "developers": [
+    "Seta"
+  ],
+  "publishers": [
+    "Seta"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Board game"
+  ],
+  "modes": [
+    "Single player"
+  ],
+  "ratings": [],
+  "description": "Morita Shogi 64 ( 森田将棋64 ) is a Japanese virtual board game for the Nintendo 64 . It was released only in Japan in 1998.",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

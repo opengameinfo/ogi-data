@@ -1,0 +1,59 @@
+{
+  "id": "brunswick-circuit-pro-bowling-1998",
+  "name": "Brunswick Circuit Pro Bowling",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "THQ"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Ten pin bowling"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Brunswick Circuit Pro Bowling is a sports video game released for Microsoft Windows and PlayStation in 1998 and the Nintendo 64 in 1999.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/4/4b/Brunswick_Circuit_Pro_Bowling_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Brunswick_Circuit_Pro_Bowling",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

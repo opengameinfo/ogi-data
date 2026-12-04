@@ -1,0 +1,61 @@
+{
+  "id": "rakugakids-1998",
+  "name": "Rakugakids",
+  "identifiers": [],
+  "developers": [
+    "Konami Computer Entertainment Kobe"
+  ],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Rakugakids ( らくがきっず , Rakugakizzu ) is a 2D fighting video game developed by Konami and released for the Nintendo 64 in 1998. The name Rakugakids is a portmanteau of the Japanese word rakugaki (meaning \" doodle \") and the English word \"kids\", a reflection of the visual style of the game, which resembled children's drawings.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/9/9c/Rakugakids_box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Rakugakids",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

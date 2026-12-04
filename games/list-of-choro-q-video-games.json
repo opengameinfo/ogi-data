@@ -1,0 +1,44 @@
+{
+  "id": "list-of-choro-q-video-games",
+  "name": "List of Choro Q video games",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "This is a list of video games based on Choro-Q , a line of toy cars produced by Japanese toy company Takara (later Takara Tomy ). The series is primarily made up of racing video games , many of which feature customization and role-playing video game elements. Several developers have produced games for the series, the majority of which are published by Takara. Some of these games have been localised for Western release under different names, including Penny Racers , Gadget Racers , and Road Trip , by publishers such as Atlus , Conspiracy Entertainment , and Midas Interactive Entertainment.",
+  "assets": {
+    "icon": {
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Choro-Q_logo_JP.svg/1280px-Choro-Q_logo_JP.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "https://en.wikipedia.org/wiki/Choro_Q_64_2:_Hachamecha_Grand_Prix_Race",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,77 @@
+{
+  "id": "wayne-gretzky-s-3d-hockey-1996",
+  "name": "Wayne Gretzky's 3D Hockey",
+  "identifiers": [],
+  "developers": [
+    "Atari Games"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Wayne Gretzky's 3D Hockey is a 1996 ice hockey video game developed and published by Atari Games for arcades . A port for the Nintendo 64 was released a month after the arcade version, making it the first-ever four-player game for the Nintendo 64. The game was followed by Wayne Gretzky's 3D Hockey '98 in 1997.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/2/2d/Wayne_Gretzky%27s_3D_Hockey_Arcade_Flyer.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

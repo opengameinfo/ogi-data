@@ -1,0 +1,70 @@
+{
+  "id": "top-gear-hyper-bike-2000",
+  "name": "Top Gear Hyper Bike",
+  "identifiers": [],
+  "developers": [
+    "Snowblind Studios"
+  ],
+  "publishers": [
+    "Kemco"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Top Gear Hyper Bike (also spelled Hyper-Bike or Hyperbike ) is a 2000 racing video game developed by Snowblind Studios and published by Kemco for the Nintendo 64 . It features three gameplay modes : the Championship mode which has dirt and street tracks, the Time Attack mode where the player races against the clock, and a Trick Attack mode where the player can learn racing tricks that are present in the game. Hyper Bike also features a level editor where the player can modify dirt tracks. The game can be played alone or with a partner.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/e/e0/Top_Gear_Hyper_Bike_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Top_Gear_Hyper_Bike",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

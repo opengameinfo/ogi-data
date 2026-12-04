@@ -1,0 +1,61 @@
+{
+  "id": "turok-rage-wars-1999",
+  "name": "Turok: Rage Wars",
+  "identifiers": [],
+  "developers": [
+    "Acclaim Studios Austin"
+  ],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "First-person shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Turok: Rage Wars is a first-person shooter video game developed by Acclaim Studios Austin and published by Acclaim Entertainment . It was released for the Nintendo 64 video game console in 1999 as part of the Turok series. It is one of the first modern arena shooters , with a heavy emphasis on multiplayer gameplay. It supports a maximum of four players simultaneously via split-screen . The game also supports the Nintendo 64 Expansion Pak for high-resolution graphics, but does not require it. A separate game, also titled Turok: Rage Wars , which is set in the same universe but features a different gameplay and storyline, was released for the Game Boy Color in 1999.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/f1/Ragewarsbox.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Turok:_Rage_Wars",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

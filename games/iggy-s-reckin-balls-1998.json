@@ -1,0 +1,86 @@
+{
+  "id": "iggy-s-reckin-balls-1998",
+  "name": "Iggy's Reckin' Balls",
+  "identifiers": [],
+  "developers": [
+    "Iguana Entertainment"
+  ],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "Iggy's Reckin' Balls (stylized as IGGY's reckin' balls ) is a racing video game developed by Iguana Entertainment and published by Acclaim Entertainment for the Nintendo 64 . It was originally released in August 1998. It involves a set of ball characters with faces and unique personalities that race around a series of vertical obstacle courses in order to win medals. The characters use grappling hooks to climb to other platforms and attack other players. The game is named after Iggy, who is the main character. Iggy represents the developer's mascot, an iguana .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/2/25/Iggy%27s_Reckin_Balls_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Iggy's_Reckin'_Balls",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "battletanx-1998",
+  "name": "BattleTanx",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "The 3DO Company"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Action"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "BattleTanx is a 1998 vehicular combat game released for the Nintendo 64 , produced by The 3DO Company . Set in a post-apocalyptic world where a virus has wiped out nearly all women , the player controls a tank and must fight across the former United States against other tank-armed gangs. The game was followed by a 1999 sequel, titled BattleTanx: Global Assault .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/6/67/BattleTanx.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/BattleTanx",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

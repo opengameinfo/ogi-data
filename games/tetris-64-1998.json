@@ -1,0 +1,52 @@
+{
+  "id": "tetris-64-1998",
+  "name": "Tetris 64",
+  "identifiers": [],
+  "developers": [
+    "Amtex"
+  ],
+  "publishers": [
+    "SETA"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Puzzle"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Tetris 64 is a 1998 puzzle video game developed by Amtex and published by SETA for the Nintendo 64 . Released exclusively in Japan, it came packaged with the \"Bio Sensor\", a unique accessory which alters the gameplay based on the player's heart rate .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/f2/Tetris64.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Tetris_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

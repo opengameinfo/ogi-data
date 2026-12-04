@@ -1,0 +1,97 @@
+{
+  "id": "army-men-air-attack-1999",
+  "name": "Army Men: Air Attack",
+  "identifiers": [],
+  "developers": [
+    "The 3DO Company"
+  ],
+  "publishers": [
+    "The 3DO Company"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Third-person shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Army Men: Air Attack ( Army Men: Air Combat for the Nintendo 64 and Game Boy Color versions) is a 1999 third-person shooter video game developed and published by The 3DO Company for PlayStation , Nintendo 64 , Game Boy Color and Microsoft Windows . The game focuses on aerial combat and features the protagonist, Cpt. William Blade. It is one of the first Army Men games to be powered by a 3D engine where terrain and units are rendered in real-time.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/2/29/Army_Men_Air_Attack_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Army_Men:_Air_Attack",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

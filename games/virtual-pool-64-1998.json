@@ -1,0 +1,61 @@
+{
+  "id": "virtual-pool-64-1998",
+  "name": "Virtual Pool 64",
+  "identifiers": [],
+  "developers": [
+    "Celeris"
+  ],
+  "publishers": [
+    "Crave Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports ( pool )"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Virtual Pool 64 is a 3D first-person sports simulation video game that was developed by American studio Celeris and released for the Nintendo 64 by Crave Entertainment on December 17, 1998, in North America, and in Europe on February 26, 1999. The game features simulations of 11 forms of pool (pocket billiards). It is part of the \" Virtual Pool \" game franchise, which also includes the PC games Virtual Pool , Virtual Pool 2 , Virtual Pool Hall and Virtual Pool 3 . The game has been simultaneously lauded as \"a top-notch simulation\" and criticized as dull, lacking both player incentive and engaging characters.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/d/de/Virtual_Pool_64_for_N64%2C_Front_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Virtual_Pool_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

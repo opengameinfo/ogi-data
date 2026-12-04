@@ -1,0 +1,61 @@
+{
+  "id": "hey-you-pikachu-1998",
+  "name": "Hey You, Pikachu!",
+  "identifiers": [],
+  "developers": [
+    "Ambrella"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Hey You, Pikachu! is a virtual pet video game developed by Ambrella and published by Nintendo for the Nintendo 64 . A spin-off in the Pokémon franchise, it was released in Japan on December 12, 1998, and in North America on November 6, 2000. The player is asked to help Professor Oak test the PokéHelper, a device that lets humans communicate with Pokémon. The game is set in the Kanto region between Pewter City and Viridian City, where the player is introduced to a wild Pikachu . The player is able to communicate with a 256-word database through the Voice Recognition Unit (VRU), a Nintendo 64 hardware accessory that, when paired with a microphone, can comprehend and analyze human speech. Along with speaking with Pikachu, the VRU allows the player to move around and gather items.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/b/b3/Hey_You%2C_Pikachu%21_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Hey_You,_Pikachu!",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

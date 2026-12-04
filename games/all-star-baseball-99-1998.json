@@ -1,0 +1,79 @@
+{
+  "id": "all-star-baseball-99-1998",
+  "name": "All-Star Baseball 99",
+  "identifiers": [],
+  "developers": [
+    "Iguana Entertainment (N64) Realtime Associates Seattle Division (GB)"
+  ],
+  "publishers": [
+    "Acclaim Entertainment"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "AU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "All-Star Baseball 99 is a video game developed by Iguana Entertainment and Realtime Associates Seattle Division and published by Acclaim Entertainment for the Game Boy and the Nintendo 64 in 1998. The game's cover features Colorado Rockies outfielder Larry Walker .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/0/0c/All-Star_Baseball_99_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/All-Star_Baseball_99",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

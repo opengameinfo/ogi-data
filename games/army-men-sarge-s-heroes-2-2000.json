@@ -1,0 +1,106 @@
+{
+  "id": "army-men-sarge-s-heroes-2-2000",
+  "name": "Army Men: Sarge's Heroes 2",
+  "identifiers": [],
+  "developers": [
+    "The 3DO Company"
+  ],
+  "publishers": [
+    "The 3DO Company"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Third-person shooter"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Army Men: Sarge's Heroes 2 is the name of two video games published by The 3DO Company in 2000: a third-person shooter video game developed by The 3DO Company for the Nintendo 64 , PlayStation , and PlayStation 2 , and a Game Boy Color (GBC) product developed by Game Brains. Both are direct sequels to Army Men: Sarge's Heroes (1999), the GBC release moreso than the 3D home console game, and entries in the Army Men video game franchise (1998–2017).",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/f/f9/AM-SargesHeroes2.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Army_Men:_Sarge's_Heroes_2",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

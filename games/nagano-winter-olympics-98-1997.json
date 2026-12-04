@@ -1,0 +1,68 @@
+{
+  "id": "nagano-winter-olympics-98-1997",
+  "name": "Nagano Winter Olympics '98",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Nagano Winter Olympics '98 , known in Japan as Hyper Olympics in Nagano ( ハイパーオリンピック イン ナガノ , Haipā Orinpikku in Nagano ) , is a multi-event sports game from Konami . It is based on the 1998 Winter Olympics and features 10 Olympic events including skating, skiing, luge, bobsleigh, slalom, curling, halfpipe and snowboarding. The game is part of the Track & Field/Hyper Sports series and would be the last licensed Olympic video game released on a Nintendo home console until Mario & Sonic at the Olympic Games about nine years later.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/e/ea/Nagano_Winter_Olympics_%2798.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Nagano_Winter_Olympics_'98",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "nhl-blades-of-steel-99-1999",
+  "name": "NHL Blades of Steel '99",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [
+    "Konami"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "NHL Blades of Steel '99 , known as NHL Pro 99 in Europe, is an ice hockey game for Nintendo 64 and Game Boy Color (as NHL Blades of Steel ). The N64 version has Controller Pak and Rumble Pak support. NHL Blades of Steel '99 is the second game in the Blades of Steel series following Blades of Steel for the NES and the first to be officially licensed by the National Hockey League . The third and last game in the series, NHL Blades of Steel 2000 , was released for the PlayStation .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/d/d9/Nhlbladesofsteel99.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/NHL_Blades_of_Steel_'99",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

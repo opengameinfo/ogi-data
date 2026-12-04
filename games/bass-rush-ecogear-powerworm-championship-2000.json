@@ -1,0 +1,59 @@
+{
+  "id": "bass-rush-ecogear-powerworm-championship-2000",
+  "name": "Bass Rush: ECOGEAR PowerWorm Championship",
+  "identifiers": [],
+  "developers": [
+    "Visco Corporation"
+  ],
+  "publishers": [
+    "Visco Corporation"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    },
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Fishing"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "Bass Rush: ECOGEAR PowerWorm Championship is a fishing video game by Visco Corporation for the Dreamcast and Nintendo 64 , released in 2000 in Japan.",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

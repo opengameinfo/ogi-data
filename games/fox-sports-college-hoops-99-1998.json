@@ -1,0 +1,52 @@
+{
+  "id": "fox-sports-college-hoops-99-1998",
+  "name": "Fox Sports College Hoops '99",
+  "identifiers": [],
+  "developers": [
+    "Z-Axis"
+  ],
+  "publishers": [
+    "Fox Sports Interactive"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "NA"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Fox Sports College Hoops '99 is a college basketball sports video game developed by Z-Axis , published by Fox Interactive under the brand name Fox Sports Interactive, and distributed by 20th Century Fox Home Entertainment for the Nintendo 64 . Jeff Sheppard of the University of Kentucky is featured on the cover.",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/3/31/Fox_Sports_College_Hoops_99_coverart.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Fox_Sports_College_Hoops_'99",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

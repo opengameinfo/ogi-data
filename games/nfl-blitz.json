@@ -1,0 +1,46 @@
+{
+  "id": "nfl-blitz",
+  "name": "NFL Blitz",
+  "identifiers": [],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "NFL Blitz (also known as Blitz ) is a series of American football themed video game originally released by Midway featuring National Football League (NFL) teams. It began as a 1997 arcade game NFL Blitz that was ported to home consoles and spawned a series of sequels. Rather than being designed as a realistic interpretation of the sport of football, like Madden NFL or NFL 2K , the Blitz series was created as an over-the-top, exaggerated version of the sport, inspired by Midway's own NBA Jam basketball game.",
+  "assets": {
+    "icon": {
+      "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mus%C3%A9e_M%C3%A9canique_217.JPG/960px-Mus%C3%A9e_M%C3%A9canique_217.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "source": "https://en.wikipedia.org/wiki/NFL_Blitz#Installments",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

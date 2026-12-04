@@ -1,0 +1,52 @@
+{
+  "id": "famista-64-1997",
+  "name": "Famista 64",
+  "identifiers": [],
+  "developers": [
+    "Namco"
+  ],
+  "publishers": [
+    "Namco"
+  ],
+  "releases": [
+    {
+      "date": null,
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "JP"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64"
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "Famista 64 , also known as Family Stadium 64 , is a 1997 baseball video game developed and published in Japan by Namco for the Nintendo 64 . Controlling one of fourteen selectable teams, both real-world and fictional, the player must score more runs than the opposing team by pitching, batting and catching the ball, as in real baseball. It is the twelfth entry in the Family Stadium series, serving as a 3D remake of the original Pro Baseball: Family Stadium .",
+  "assets": {
+    "icon": {
+      "uri": "https://upload.wikimedia.org/wikipedia/en/8/84/Famista_64_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "source": "https://en.wikipedia.org/wiki/Famista_64",
+      "license": null
+    },
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [
+    "Nintendo 64"
+  ],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}
