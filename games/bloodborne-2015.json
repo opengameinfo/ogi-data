@@ -70,19 +70,11 @@
     }
   ],
   "description": "2015 action role-playing video game developed by FromSoftware",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.playstation.com/en-us/games/bloodborne/",
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

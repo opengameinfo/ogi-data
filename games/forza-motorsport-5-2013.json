@@ -49,13 +49,7 @@
     }
   ],
   "description": "2013 racing video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://forzamotorsport.net/en-us/games/fm5",
   "gamesSeries": [
     "forza",
@@ -63,8 +57,6 @@
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

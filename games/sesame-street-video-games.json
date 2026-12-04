@@ -12,21 +12,11 @@
   "modes": [],
   "ratings": [],
   "description": "There have been a variety of Sesame Street video games released for video game platforms. Most of the Sesame Street video games were published and developed by NewKidCo .",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

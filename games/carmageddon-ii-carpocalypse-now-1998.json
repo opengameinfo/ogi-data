@@ -19,20 +19,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/b/bc/Carmageddon2Box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Carmageddon_II:_Carpocalypse_Now",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

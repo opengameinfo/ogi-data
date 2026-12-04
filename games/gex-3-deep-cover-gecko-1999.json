@@ -23,20 +23,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/7/79/Gex_3_box.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Gex_3:_Deep_Cover_Gecko",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

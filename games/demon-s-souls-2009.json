@@ -57,19 +57,11 @@
     }
   ],
   "description": "2009 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.jp.playstation.com/scej/title/demons-souls/",
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

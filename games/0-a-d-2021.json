@@ -39,19 +39,11 @@
   ],
   "ratings": [],
   "description": "free and open-source real-time strategy video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://play0ad.com",
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

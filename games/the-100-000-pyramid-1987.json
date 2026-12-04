@@ -27,19 +27,11 @@
   "modes": [],
   "ratings": [],
   "description": "1987 video game based on quiz show",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

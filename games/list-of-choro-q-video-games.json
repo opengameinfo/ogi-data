@@ -17,20 +17,12 @@
       "uri": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Choro-Q_logo_JP.svg/1280px-Choro-Q_logo_JP.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "source": "https://en.wikipedia.org/wiki/Choro_Q_64_2:_Hachamecha_Grand_Prix_Race",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

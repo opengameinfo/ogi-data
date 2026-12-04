@@ -75,21 +75,13 @@
     }
   ],
   "description": "2021 platform game developed by Insomniac Games",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://insomniac.games/game/ratchet-clank-rift-apart",
   "gamesSeries": [
     "ratchet-clank"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

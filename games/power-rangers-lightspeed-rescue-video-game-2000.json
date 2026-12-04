@@ -17,20 +17,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/e/e9/Power_Rangers_-_Lightspeed_Rescue_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Power_Rangers_Lightspeed_Rescue_(video_game)",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

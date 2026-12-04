@@ -65,19 +65,11 @@
     }
   ],
   "description": "2019 action-adventure video game developed by FromSoftware",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.sekirothegame.com",
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

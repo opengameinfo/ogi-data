@@ -57,13 +57,7 @@
     }
   ],
   "description": "2001 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.konami.jp/gs/game/mgs2/",
   "gamesSeries": [
     "metal-gear",
@@ -71,8 +65,6 @@
   ],
   "predecessor": "metal-gear-solid-1998",
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

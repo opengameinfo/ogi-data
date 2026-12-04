@@ -49,21 +49,13 @@
     }
   ],
   "description": "1998 video game developed by Insomniac Games",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.spyro1.com/",
   "gamesSeries": [
     "spyro"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

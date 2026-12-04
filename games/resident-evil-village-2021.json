@@ -75,21 +75,13 @@
     }
   ],
   "description": "2021 survival horror video game developed by Capcom",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.residentevil.com/village",
   "gamesSeries": [
     "resident-evil"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

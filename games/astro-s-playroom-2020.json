@@ -63,21 +63,13 @@
     }
   ],
   "description": "2020 platform game developed by Japan Studio's Team Asobi",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.teamasobi.com/games/astros-playroom",
   "gamesSeries": [
     "astro-bot"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

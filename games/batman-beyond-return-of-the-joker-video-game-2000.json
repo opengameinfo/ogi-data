@@ -25,20 +25,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/c/c0/Batman_Beyond_-_Return_of_the_Joker_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Batman_Beyond:_Return_of_the_Joker_(video_game)",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

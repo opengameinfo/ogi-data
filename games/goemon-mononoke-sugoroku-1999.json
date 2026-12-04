@@ -18,21 +18,11 @@
   "modes": [],
   "ratings": [],
   "description": "Goemon: Mononoke Sugoroku ( ゴエモンもののけ 双六 , lit. \"Goemon Sugoroku of Mononoke\" ) is a video game for the Nintendo 64 , released by Konami in 1999. It is the third Ganbare Goemon game released for the Nintendo 64, and the only one of the three to not be released outside of Japan .",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

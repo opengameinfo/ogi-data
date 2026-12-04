@@ -84,21 +84,13 @@
     }
   ],
   "description": "2013 action-adventure video game developed by Naughty Dog",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://thelastofus.com",
   "gamesSeries": [
     "the-last-of-us"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

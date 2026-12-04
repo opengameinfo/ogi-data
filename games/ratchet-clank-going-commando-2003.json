@@ -60,21 +60,13 @@
     }
   ],
   "description": "2003 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.insomniacgames.com/games/ratchet-clank-going-commando/",
   "gamesSeries": [
     "ratchet-clank"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

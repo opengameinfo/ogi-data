@@ -43,21 +43,13 @@
     }
   ],
   "description": "2015 first-person shooter game developed by 343 Industries",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.halowaypoint.com/en-us/games/halo-5-guardians",
   "gamesSeries": [
     "halo"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

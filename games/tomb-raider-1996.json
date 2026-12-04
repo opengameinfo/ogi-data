@@ -73,13 +73,7 @@
     }
   ],
   "description": "1996 action-adventure video game developed by Core Design",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.tombraider.com",
   "gamesSeries": [
     "tomb-raider",
@@ -87,8 +81,6 @@
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

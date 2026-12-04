@@ -63,13 +63,7 @@
     }
   ],
   "description": "2018 racing video game developed by Playground Games and Turn 10 Studios",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://forzamotorsport.net/en-US/games/fh4",
   "gamesSeries": [
     "forza",
@@ -77,8 +71,6 @@
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

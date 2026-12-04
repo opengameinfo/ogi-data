@@ -88,21 +88,13 @@
     }
   ],
   "description": "2007 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://2k.com/en-US/game/bioshock",
   "gamesSeries": [
     "bioshock"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

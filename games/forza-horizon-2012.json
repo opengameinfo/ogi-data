@@ -50,13 +50,7 @@
     }
   ],
   "description": "2012 open world racing video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://forzamotorsport.net/en-US/games/fh",
   "gamesSeries": [
     "forza",
@@ -64,8 +58,6 @@
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

@@ -82,21 +82,13 @@
     }
   ],
   "description": "2002 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://splintercell.us.ubi.com/",
   "gamesSeries": [
     "tom-clancy-s-splinter-cell"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

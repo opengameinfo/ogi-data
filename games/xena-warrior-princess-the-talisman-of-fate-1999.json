@@ -23,20 +23,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/f/f7/Xena_-_Warrior_Princess_-_The_Talisman_of_Fate_Coverart.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Xena:_Warrior_Princess:_The_Talisman_of_Fate",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

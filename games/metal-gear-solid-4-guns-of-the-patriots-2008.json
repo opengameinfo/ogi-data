@@ -51,21 +51,13 @@
     }
   ],
   "description": "2008 action-adventure stealth video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.konami.jp/mgs4/global/index.html",
   "gamesSeries": [
     "metal-gear"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

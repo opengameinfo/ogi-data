@@ -14,21 +14,11 @@
   "modes": [],
   "ratings": [],
   "description": "Namco Museum is a series of video game compilations developed and published by Bandai Namco Entertainment for home video game consoles. The first title in the series, Namco Museum Vol. 1 , was released for the PlayStation in 1995. Entries in the series have been released for multiple platforms, including the Game Boy Advance , PlayStation 2 , PlayStation Portable , Nintendo DS , and Xbox 360 . The latest title so far, Namco Museum Archives Vol. 2 , was released in 2020.",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

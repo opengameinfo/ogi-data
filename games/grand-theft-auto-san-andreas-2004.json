@@ -98,21 +98,13 @@
     }
   ],
   "description": "2004 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.rockstargames.com/games/sanandreas",
   "gamesSeries": [
     "grand-theft-auto"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

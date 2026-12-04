@@ -23,20 +23,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/3/3a/Bass_Hunter_64_by_Take-Two_Interactive_and_Gear_Head.JPG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/In-Fisherman_Bass_Hunter_64",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

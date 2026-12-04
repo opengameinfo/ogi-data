@@ -67,21 +67,13 @@
     }
   ],
   "description": "2011 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.bandainamcoent.com/games/ds-remastered",
   "gamesSeries": [
     "dark-souls"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

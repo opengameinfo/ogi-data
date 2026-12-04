@@ -23,20 +23,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/f/f1/Uchhannanchan.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Ucchan_Nanchan_no_Hono_no_Challenge:_Denryu_Ira_Ira_Bo",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

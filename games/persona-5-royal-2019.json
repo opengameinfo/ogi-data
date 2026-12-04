@@ -92,13 +92,7 @@
     }
   ],
   "description": "2020 video game, enhanced version of Persona 5",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://p-ch.jp/remaster/p5r/",
   "gamesSeries": [
     "persona",
@@ -106,8 +100,6 @@
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

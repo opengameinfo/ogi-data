@@ -37,19 +37,11 @@
   ],
   "ratings": [],
   "description": "2024 video game developed by Duonix Studios, Mark Byram II and Sean-Michael Millard",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

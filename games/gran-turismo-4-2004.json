@@ -65,21 +65,13 @@
     }
   ],
   "description": "2004 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://us.gran-turismo.com/us/products/gt4/",
   "gamesSeries": [
     "gran-turismo"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

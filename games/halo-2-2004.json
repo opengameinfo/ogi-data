@@ -64,21 +64,13 @@
     }
   ],
   "description": "2004 video game for Xbox",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [
     "halo"
   ],
   "predecessor": "halo-combat-evolved-2001",
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

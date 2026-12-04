@@ -116,21 +116,13 @@
     }
   ],
   "description": "2006 action-adventure video game published by Capcom",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.okami-game.com/",
   "gamesSeries": [
     "okami"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

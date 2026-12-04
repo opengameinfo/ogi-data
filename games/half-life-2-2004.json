@@ -94,21 +94,13 @@
     }
   ],
   "description": "2004 first-person shooter video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.half-life.com/en/halflife2",
   "gamesSeries": [
     "half-life"
   ],
   "predecessor": "half-life-1998",
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

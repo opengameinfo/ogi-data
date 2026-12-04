@@ -77,21 +77,13 @@
     }
   ],
   "description": "2007 video game for Xbox 360",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://halo.bungie.net/projects/halo3/default.aspx",
   "gamesSeries": [
     "halo"
   ],
   "predecessor": "halo-2-2004",
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

@@ -92,21 +92,13 @@
     }
   ],
   "description": "2004 video game by Blizzard Entertainment",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://worldofwarcraft.com/",
   "gamesSeries": [
     "warcraft"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

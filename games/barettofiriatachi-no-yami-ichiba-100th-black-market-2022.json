@@ -39,21 +39,13 @@
   ],
   "ratings": [],
   "description": "2022 video game developed by Team Shanghai Alice",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www16.big.or.jp/~zun/",
   "gamesSeries": [
     "touhou-project"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

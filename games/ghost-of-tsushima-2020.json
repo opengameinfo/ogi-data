@@ -53,21 +53,13 @@
     }
   ],
   "description": "2020 action-adventure video game developed by Sucker Punch Productions",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.suckerpunch.com/#games",
   "gamesSeries": [
     "ghost-of-tsushima"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

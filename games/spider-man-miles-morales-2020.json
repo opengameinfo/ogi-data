@@ -85,21 +85,13 @@
     }
   ],
   "description": "2020 action-adventure video game developed by Insomniac Games",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://insomniac.games/game/marvels-spider-man-miles-morales",
   "gamesSeries": [
     "spider-man"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

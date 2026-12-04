@@ -6,24 +6,26 @@
       "system": "exampleStore",
       "type": "productCode",
       "value": "EXAMPLE-002",
-      "platforms": ["Dreamcast"]
+      "platforms": [
+        "Dreamcast"
+      ]
     }
   ],
   "developers": [],
   "publishers": [],
   "releases": [],
-  "platforms": ["PC"],
+  "platforms": [
+    "PC"
+  ],
   "genres": [],
   "modes": [],
   "ratings": [],
   "description": null,
-  "assets": null,
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

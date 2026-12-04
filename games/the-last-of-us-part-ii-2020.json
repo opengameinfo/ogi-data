@@ -54,21 +54,13 @@
     }
   ],
   "description": "2020 action-adventure video game developed by Naughty Dog",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.thelastofus.playstation.com",
   "gamesSeries": [
     "the-last-of-us"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

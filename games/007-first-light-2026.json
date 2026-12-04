@@ -67,21 +67,13 @@
     }
   ],
   "description": "2026 video game developed by IO Interactive",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://ioi.dk/007firstlightgame",
   "gamesSeries": [
     "james-bond"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

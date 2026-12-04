@@ -21,8 +21,11 @@ records. Keep the core dependency-free and suitable for direct static use.
 - Use camelCase field names and plural arrays for multiple credits, releases,
   ratings, and relationships.
 - Keep release and identifier platforms within top-level `platforms`.
-- Represent artwork with `uri`, `source`, and `license`; use `null` when
-  unavailable.
+- Represent available artwork as `icon` or `splash` objects with non-empty
+  `uri` and `source`, plus a `license` string or `null`; omit unavailable assets
+  and use an empty `assets` object when none are known.
+- Do not add `tags` or `languages` to records; they are not part of the current
+  format.
 - Store remakes and rereleases as separate records with independent platform
   subsets and identifiers.
 - Use canonical IDs for game relationships and series slugs for `gamesSeries`.

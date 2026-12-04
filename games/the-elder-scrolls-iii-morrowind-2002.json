@@ -108,21 +108,13 @@
     }
   ],
   "description": "2002 fantasy action role-playing video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://elderscrolls.bethesda.net/morrowind/",
   "gamesSeries": [
     "the-elder-scrolls"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

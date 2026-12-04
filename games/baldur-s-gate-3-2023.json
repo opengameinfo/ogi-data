@@ -85,21 +85,13 @@
     }
   ],
   "description": "2023 role-playing video game developed by Larian Studios",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://baldursgate3.game",
   "gamesSeries": [
     "baldur-s-gate"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

@@ -12,6 +12,28 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GAMES = ROOT / "games"
 ID_PATTERN = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+ASSET_KEYS = {"icon", "splash"}
+FORBIDDEN_RECORD_KEYS = {"tags", "languages"}
+REQUIRED_RECORD_KEYS = {
+    "id",
+    "name",
+    "identifiers",
+    "developers",
+    "publishers",
+    "releases",
+    "platforms",
+    "genres",
+    "modes",
+    "ratings",
+    "description",
+    "assets",
+    "website",
+    "gamesSeries",
+    "predecessor",
+    "successor",
+    "remakes",
+    "rereleases",
+}
 
 
 def fail(path: Path, message: str) -> None:
@@ -29,6 +51,31 @@ def validate_record(path: Path) -> None:
         fail(path, "id must match the filename")
     if not isinstance(record.get("name"), str) or not record["name"].strip():
         fail(path, "name must be a non-empty string")
+
+    unsupported = FORBIDDEN_RECORD_KEYS.intersection(record)
+    if unsupported:
+        fail(path, f"unsupported field(s): {', '.join(sorted(unsupported))}")
+    missing = REQUIRED_RECORD_KEYS.difference(record)
+    if missing:
+        fail(path, f"missing field(s): {', '.join(sorted(missing))}")
+
+    assets = record.get("assets")
+    if not isinstance(assets, dict):
+        fail(path, "assets must be an object")
+    unsupported_assets = set(assets).difference(ASSET_KEYS)
+    if unsupported_assets:
+        fail(path, f"unsupported asset field(s): {', '.join(sorted(unsupported_assets))}")
+    for asset_name, asset in assets.items():
+        if not isinstance(asset, dict):
+            fail(path, f"assets.{asset_name} must be an object")
+        for field in ("uri", "source"):
+            if not isinstance(asset.get(field), str) or not asset[field].strip():
+                fail(path, f"assets.{asset_name}.{field} must be a non-empty string")
+        license_name = asset.get("license")
+        if license_name is not None and (
+            not isinstance(license_name, str) or not license_name.strip()
+        ):
+            fail(path, f"assets.{asset_name}.license must be a string or null")
 
     platforms = record.get("platforms")
     if not isinstance(platforms, list):

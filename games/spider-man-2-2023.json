@@ -57,21 +57,13 @@
   ],
   "ratings": [],
   "description": "2023 video game developed by Insomniac Games",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://insomniac.games/game/marvels-spider-man-2",
   "gamesSeries": [
     "spider-man"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

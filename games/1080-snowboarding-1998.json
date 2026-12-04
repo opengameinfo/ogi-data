@@ -100,21 +100,13 @@
     }
   ],
   "description": "1998 snowboard racing video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.nintendo.co.jp/n01/n64/software/nus_p_ntej/",
   "gamesSeries": [
     "1080"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

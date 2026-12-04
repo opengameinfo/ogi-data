@@ -51,21 +51,13 @@
     }
   ],
   "description": "1998 adventure video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.konami.com/mg/archive/mgs/",
   "gamesSeries": [
     "metal-gear"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

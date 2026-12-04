@@ -46,17 +46,16 @@
       "source": "https://example.invalid/assets",
       "license": "CC0-1.0"
     },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    "splash": {
+      "uri": "https://example.invalid/icon.jpg",
+      "source": "https://example.invalid/assets",
+      "license": "CC0-1.0"
+    }
   },
   "website": "https://example.invalid",
   "gamesSeries": ["example-series"],
   "predecessor": null,
   "successor": null,
-  "tags": ["Example"],
-  "languages": ["English"],
   "remakes": [],
   "rereleases": []
 }

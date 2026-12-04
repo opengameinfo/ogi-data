@@ -50,21 +50,13 @@
     }
   ],
   "description": "2017 party video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://1-2-switch.nintendo.com/",
   "gamesSeries": [
     "1-2-switch"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

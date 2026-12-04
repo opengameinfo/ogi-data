@@ -20,21 +20,11 @@
   ],
   "ratings": [],
   "description": "Saikyō Habu Shōgi is a Japanese virtual board game for the Nintendo 64 developed and published by Seta . It was released exclusively in Japan on June 23, 1996, as one of the Nintendo 64 's three Japanese launch games alongside Super Mario 64 and Pilotwings 64 . It was the only launch game to use the Controller Pak and to be published by a third-party. The game's \"special guest\" is the shogi player Yoshiharu Habu , who won all seven major shogi championships the year of the game's release.",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

@@ -144,21 +144,13 @@
     }
   ],
   "description": "1997 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://finalfantasyviipc.square-enix-games.com/en",
   "gamesSeries": [
     "final-fantasy"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

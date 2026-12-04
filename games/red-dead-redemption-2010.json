@@ -113,21 +113,13 @@
     }
   ],
   "description": "2010 action-adventure video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.rockstargames.com/reddeadredemption",
   "gamesSeries": [
     "red-dead"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

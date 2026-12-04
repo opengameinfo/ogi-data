@@ -65,21 +65,13 @@
     }
   ],
   "description": "2022 action role-playing video game developed by Guerrilla Games",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.playstation.com/games/horizon-forbidden-west",
   "gamesSeries": [
     "horizon"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

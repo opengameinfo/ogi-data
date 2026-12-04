@@ -81,21 +81,13 @@
     }
   ],
   "description": "2010 action-adventure game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.godofwar.com/fr_FR/index.htm#Home",
   "gamesSeries": [
     "god-of-war"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

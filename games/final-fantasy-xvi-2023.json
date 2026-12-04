@@ -59,21 +59,13 @@
     }
   ],
   "description": "2023 action role-playing game developed and published by Square Enix",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://na.finalfantasyxvi.com",
   "gamesSeries": [
     "final-fantasy"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

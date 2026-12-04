@@ -89,21 +89,13 @@
     }
   ],
   "description": "2018 western-themed action-adventure video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.rockstargames.com/reddeadredemption2/",
   "gamesSeries": [
     "red-dead"
   ],
   "predecessor": "red-dead-redemption-2010",
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

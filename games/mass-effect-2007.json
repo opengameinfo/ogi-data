@@ -71,21 +71,13 @@
     }
   ],
   "description": "2007 sci-fi role-playing video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://masseffect.bioware.com/me1",
   "gamesSeries": [
     "mass-effect"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

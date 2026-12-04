@@ -53,21 +53,13 @@
     }
   ],
   "description": "2016 video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.ea.com/games/titanfall/titanfall-2",
   "gamesSeries": [
     "titanfall"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

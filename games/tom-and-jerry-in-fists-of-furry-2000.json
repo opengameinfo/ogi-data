@@ -21,20 +21,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/8/8b/Tom_and_Jerry_in_Fists_of_Furry_N64_box_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Tom_and_Jerry_in_Fists_of_Furry",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

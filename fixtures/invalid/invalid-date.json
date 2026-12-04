@@ -7,22 +7,26 @@
   "releases": [
     {
       "date": "2000-02-30",
-      "platforms": ["PC"],
-      "regions": ["US"]
+      "platforms": [
+        "PC"
+      ],
+      "regions": [
+        "US"
+      ]
     }
   ],
-  "platforms": ["PC"],
+  "platforms": [
+    "PC"
+  ],
   "genres": [],
   "modes": [],
   "ratings": [],
   "description": null,
-  "assets": null,
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

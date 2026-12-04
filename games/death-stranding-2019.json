@@ -77,21 +77,13 @@
     }
   ],
   "description": "2019 open world action video game developed by Kojima Productions",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.kojimaproductions.jp",
   "gamesSeries": [
     "death-stranding"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

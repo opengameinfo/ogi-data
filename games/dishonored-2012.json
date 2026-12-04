@@ -90,21 +90,13 @@
     }
   ],
   "description": "2012 action-adventure video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://bethesda.net/game/dishonored",
   "gamesSeries": [
     "dishonored"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

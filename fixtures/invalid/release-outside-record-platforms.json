@@ -7,22 +7,26 @@
   "releases": [
     {
       "date": "2000-01-01",
-      "platforms": ["Dreamcast"],
-      "regions": ["US"]
+      "platforms": [
+        "Dreamcast"
+      ],
+      "regions": [
+        "US"
+      ]
     }
   ],
-  "platforms": ["PC"],
+  "platforms": [
+    "PC"
+  ],
   "genres": [],
   "modes": [],
   "ratings": [],
   "description": null,
-  "assets": null,
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

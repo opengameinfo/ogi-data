@@ -65,21 +65,13 @@
     }
   ],
   "description": "1996 platform video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.naughtydog.com/crash/",
   "gamesSeries": [
     "crash-bandicoot"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

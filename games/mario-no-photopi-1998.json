@@ -16,21 +16,11 @@
   ],
   "ratings": [],
   "description": "Mario no Photopi is an image editing video game developed by Nintendo , Tokyo Electron , Fuji Photo Film , Datt Japan, and Hagiwara Syscom for the Nintendo 64 . It was published by Tokyo Electron Device and distributed by Hagiwara Syscom exclusively in Japan on December 2, 1998. The cartridge uniquely features two SmartMedia memory card slots, to import digital camera photos.",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

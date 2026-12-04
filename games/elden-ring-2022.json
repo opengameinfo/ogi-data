@@ -83,21 +83,13 @@
     }
   ],
   "description": "2022 action role-playing video game developed by FromSoftware",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.eldenring.com",
   "gamesSeries": [
     "elden-ring"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

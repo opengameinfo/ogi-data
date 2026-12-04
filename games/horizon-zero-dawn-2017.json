@@ -77,21 +77,13 @@
     }
   ],
   "description": "2017 action role-playing video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "https://www.guerrilla-games.com/play/horizon",
   "gamesSeries": [
     "horizon"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

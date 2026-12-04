@@ -67,21 +67,13 @@
     }
   ],
   "description": "1999 horror video game",
-  "assets": {
-    "icon": null,
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
-  },
+  "assets": {},
   "website": "http://www.konami.jp/gs/game/vx131/",
   "gamesSeries": [
     "silent-hill"
   ],
   "predecessor": null,
   "successor": null,
-  "tags": [],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }

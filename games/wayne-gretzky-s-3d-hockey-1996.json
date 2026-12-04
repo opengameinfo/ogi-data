@@ -21,20 +21,12 @@
       "uri": "https://upload.wikimedia.org/wikipedia/en/2/2d/Wayne_Gretzky%27s_3D_Hockey_Arcade_Flyer.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
       "source": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
       "license": null
-    },
-    "splash": null,
-    "communityIcon": null,
-    "communitySplash": null,
-    "screenshots": []
+    }
   },
   "website": null,
   "gamesSeries": [],
   "predecessor": null,
   "successor": null,
-  "tags": [
-    "Nintendo 64"
-  ],
-  "languages": [],
   "remakes": [],
   "rereleases": []
 }
