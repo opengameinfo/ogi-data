@@ -68,9 +68,13 @@ def main() -> int:
 
     print(f"Checking JSON syntax for {len(all_paths)} file(s):")
     for path in all_paths:
-        with path.open(encoding="utf-8") as handle:
-            json.load(handle)
-        print(f"PASS JSON syntax: {path.relative_to(ROOT)}")
+        try:
+            with path.open(encoding="utf-8") as handle:
+                json.load(handle)
+            print(f"PASS JSON syntax: {path.relative_to(ROOT)}")
+        except (json.JSONDecodeError, OSError) as error:
+            print(f"FAIL JSON syntax: {path.relative_to(ROOT)}: {error}", file=sys.stderr)
+            return 1
 
     print(f"Checking game records for {len(game_paths)} file(s):")
     for path in game_paths:

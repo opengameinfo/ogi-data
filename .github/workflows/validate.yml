@@ -14,12 +14,20 @@ jobs:
           node-version: 24
       - name: Validate JSON syntax
         run: |
-          find games fixtures -type f -name '*.json' -print0 |
-            sort -z |
-            while IFS= read -r -d '' file; do
-              python -m json.tool "$file" > /dev/null
+          mapfile -d '' -t json_files < <(
+            find games fixtures -type f -name '*.json' -print0 |
+              sort -z
+          )
+          echo "Found ${#json_files[@]} JSON files"
+          for file in "${json_files[@]}"; do
+            if python -m json.tool "$file" > /dev/null; then
               echo "PASS JSON syntax: $file"
-            done
+            else
+              echo "FAIL JSON syntax: $file"
+              exit 1
+            fi
+          done
+          echo "Validated JSON syntax for ${#json_files[@]} JSON files"
       - name: Validate game records
         run: python scripts/validate_data.py
       - name: Check for diff errors
