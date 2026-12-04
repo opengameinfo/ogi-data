@@ -1,15 +1,13 @@
 name: Validate OGI data
 on: [push, pull_request]
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 jobs:
   validate:
     runs-on: ubuntu-latest
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
       - name: Validate JSON syntax
@@ -18,7 +16,7 @@ jobs:
         run: python scripts/validate_data.py --quiet --report "$RUNNER_TEMP/validation-report.md"
       - name: Upload validation report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: validation-report
           path: ${{ runner.temp }}/validation-report.md
