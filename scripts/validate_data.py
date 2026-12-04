@@ -66,6 +66,8 @@ def main() -> int:
         for path in directory.rglob("*.json")
     )
 
+    print("::group::JSON and game record validation")
+    print(f"Found {len(all_paths)} JSON files")
     print(f"Checking JSON syntax for {len(all_paths)} file(s):")
     for index, path in enumerate(all_paths, start=1):
         try:

@@ -19,25 +19,18 @@ jobs:
             find games fixtures -type f -name '*.json' -print0 |
               sort -z
           )
+          echo "::group::JSON syntax validation"
           if (( ${#json_files[@]} == 0)); then
             echo "No JSON files found"
             exit 1
           fi
           echo "Found ${#json_files[@]} JSON files"
-          echo "## JSON syntax validation" >> "$GITHUB_STEP_SUMMARY"
-          echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "Checking ${#json_files[@]} files." >> "$GITHUB_STEP_SUMMARY"
-          echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "| Result | File |" >> "$GITHUB_STEP_SUMMARY"
-          echo "| --- | --- |" >> "$GITHUB_STEP_SUMMARY"
           checked=0
           for file in "${json_files[@]}"; do
             if python -m json.tool "$file" > /dev/null; then
-              echo "PASS JSON syntax: $file"
-              echo "| PASS | \`$file\` |" >> "$GITHUB_STEP_SUMMARY"
+              :
             else
               echo "FAIL JSON syntax: $file"
-              echo "| FAIL | \`$file\` |" >> "$GITHUB_STEP_SUMMARY"
               exit 1
             fi
             checked=$((checked + 1))
@@ -46,6 +39,8 @@ jobs:
             fi
           done
           echo "Validated JSON syntax for $checked JSON files"
+          echo "::endgroup::"
+          echo "::notice title=JSON syntax validation::Validated $checked JSON files"
       - name: Validate game records
         run: python scripts/validate_data.py
       - name: Check for diff errors
