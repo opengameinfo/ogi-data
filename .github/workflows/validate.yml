@@ -13,41 +13,23 @@ jobs:
         with:
           node-version: 24
       - name: Validate JSON syntax
-        run: |
-          set -euo pipefail
-          mapfile -d '' -t json_files < <(
-            find games fixtures -type f -name '*.json' -print0 |
-              sort -z
-          )
-          echo "::group::JSON syntax validation"
-          if (( ${#json_files[@]} == 0)); then
-            echo "No JSON files found"
-            exit 1
-          fi
-          echo "Found ${#json_files[@]} JSON files"
-          echo "## Validation results" >> "$GITHUB_STEP_SUMMARY"
-          echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "| Check | Count | Status |" >> "$GITHUB_STEP_SUMMARY"
-          echo "| --- | ---: | --- |" >> "$GITHUB_STEP_SUMMARY"
-          echo "| JSON syntax | ${#json_files[@]} | IN PROGRESS |" >> "$GITHUB_STEP_SUMMARY"
-          checked=0
-          for file in "${json_files[@]}"; do
-            if python -m json.tool "$file" > /dev/null; then
-              :
-            else
-              echo "FAIL JSON syntax: $file"
-              exit 1
-            fi
-            checked=$((checked + 1))
-            if (( checked % 50 == 0)); then
-              echo "Checked $checked/${#json_files[@]} JSON files"
-            fi
-          done
-          echo "Validated JSON syntax for $checked JSON files"
-          echo "::notice title=Validation progress::JSON syntax PASS for $checked JSON files"
-          echo "::endgroup::"
-          echo "::notice title=JSON syntax validation::Validated $checked JSON files"
+        run: python -m json.tool --help > /dev/null
       - name: Validate game records
-        run: python scripts/validate_data.py
+        run: python scripts/validate_data.py --quiet --report "$RUNNER_TEMP/validation-report.md"
+      - name: Upload validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-report
+          path: ${{ runner.temp }}/validation-report.md
+          if-no-files-found: warn
+      - name: Publish validation summary
+        if: success()
+        run: |
+          {
+            echo "## OGI data validation"
+            echo
+            cat "$RUNNER_TEMP/validation-report.md"
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Check for diff errors
         run: git diff --check

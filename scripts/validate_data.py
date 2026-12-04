@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 
+import argparse
 import json
 import os
 import re
@@ -58,7 +59,15 @@ def validate_record(path: Path) -> None:
             fail(path, f"releases[{index}].date must be a valid ISO 8601 date")
 
 
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Validate OGI game data.")
+    parser.add_argument("--report", type=Path)
+    parser.add_argument("--quiet", action="store_true")
+    return parser.parse_args()
+
+
 def main() -> int:
+    args = parse_args()
     seen_ids = set()
     game_paths = sorted(GAMES.glob("*.json"))
     all_paths = sorted(
@@ -67,29 +76,42 @@ def main() -> int:
         for path in directory.rglob("*.json")
     )
 
-    print("::group::JSON and game record validation")
     print(f"Found {len(all_paths)} JSON files")
-    print(f"Checking JSON syntax for {len(all_paths)} file(s):")
+    report_lines = ["# OGI data validation report", ""]
+    report_lines.extend(
+        [
+            "| Check | File | Status |",
+            "| --- | --- | --- |",
+        ]
+    )
     for index, path in enumerate(all_paths, start=1):
+        relative = path.relative_to(ROOT)
         try:
             with path.open(encoding="utf-8") as handle:
                 json.load(handle)
-            print(f"PASS JSON syntax: {path.relative_to(ROOT)}")
+            report_lines.append(f"| JSON syntax | `{relative}` | PASS |")
+            if not args.quiet:
+                print(f"PASS JSON syntax: {relative}")
         except (json.JSONDecodeError, OSError) as error:
-            print(f"FAIL JSON syntax: {path.relative_to(ROOT)}: {error}", file=sys.stderr)
+            report_lines.append(f"| JSON syntax | `{relative}` | FAIL: {error} |")
+            if args.report:
+                args.report.write_text("\n".join(report_lines) + "\n", encoding="utf-8")
+            print(f"FAIL JSON syntax: {relative}: {error}", file=sys.stderr)
             return 1
         if index % 50 == 0:
             print(f"Checked {index}/{len(all_paths)} JSON syntax files")
 
-    print(f"Checking game records for {len(game_paths)} file(s):")
     for index, path in enumerate(game_paths, start=1):
+        relative = path.relative_to(ROOT)
         validate_record(path)
         with path.open(encoding="utf-8") as handle:
             record_id = json.load(handle)["id"]
         if record_id in seen_ids:
             fail(path, f"duplicate id {record_id!r}")
         seen_ids.add(record_id)
-        print(f"PASS game record: {path.relative_to(ROOT)}")
+        report_lines.append(f"| Game record | `{relative}` | PASS |")
+        if not args.quiet:
+            print(f"PASS game record: {relative}")
         if index % 50 == 0:
             print(f"Checked {index}/{len(game_paths)} game records")
 
@@ -101,9 +123,10 @@ def main() -> int:
                 f"| Game records | {len(game_paths)} | PASS |\n"
                 f"| **Total** | **{len(all_paths)} JSON + {len(game_paths)} records** | **PASS** |\n"
             )
-    print("::endgroup::")
     print(f"::notice title=Validation complete::Validated {len(all_paths)} JSON files and {len(game_paths)} game records")
-    print(f"Validated {len(all_paths)} JSON file(s) and {len(game_paths)} game record(s).")
+    if args.report:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
+        args.report.write_text("\n".join(report_lines) + "\n", encoding="utf-8")
     return 0
 
 
