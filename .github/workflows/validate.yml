@@ -19,9 +19,7 @@ jobs:
       - name: Check for diff errors
         run: git diff --check
       - name: Trigger OGI Web deployment
-        if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && secrets.OGI_CROSS_REPO_TOKEN != '' }}
-        uses: peter-evans/repository-dispatch@v4
-        with:
-          token: ${{ secrets.OGI_CROSS_REPO_TOKEN }}
-          repository: opengameinfo/ogi-web
-          event-type: ogi-data-updated
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ secrets.OGI_CROSS_REPO_TOKEN }}
+        run: gh api --method POST repos/opengameinfo/ogi-web/dispatches -f event_type=ogi-data-updated
