@@ -6,44 +6,7 @@
     "Compile"
   ],
   "publishers": [],
-  "releases": [
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    }
-  ],
+  "releases": [],
   "platforms": [
     "Nintendo 64"
   ],

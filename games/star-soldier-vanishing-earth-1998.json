@@ -6,35 +6,7 @@
     "Hudson Soft"
   ],
   "publishers": [],
-  "releases": [
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "NA"
-      ]
-    }
-  ],
+  "releases": [],
   "platforms": [
     "Nintendo 64"
   ],

@@ -6,44 +6,7 @@
   "publishers": [
     "LucasArts"
   ],
-  "releases": [
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "NA"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "NA"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "EU"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "EU"
-      ]
-    }
-  ],
+  "releases": [],
   "platforms": [
     "Nintendo 64"
   ],

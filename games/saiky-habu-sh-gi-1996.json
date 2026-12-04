@@ -8,17 +8,7 @@
   "publishers": [
     "Seta"
   ],
-  "releases": [
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    }
-  ],
+  "releases": [],
   "platforms": [
     "Nintendo 64"
   ],

@@ -8,53 +8,7 @@
   "publishers": [
     "Konami"
   ],
-  "releases": [
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "JP"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "NA"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "US"
-      ]
-    },
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": [
-        "AU"
-      ]
-    }
-  ],
+  "releases": [],
   "platforms": [
     "Nintendo 64"
   ],

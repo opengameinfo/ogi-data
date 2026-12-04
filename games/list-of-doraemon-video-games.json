@@ -4,15 +4,7 @@
   "identifiers": [],
   "developers": [],
   "publishers": [],
-  "releases": [
-    {
-      "date": null,
-      "platforms": [
-        "Nintendo 64"
-      ],
-      "regions": []
-    }
-  ],
+  "releases": [],
   "platforms": [
     "Nintendo 64"
   ],
