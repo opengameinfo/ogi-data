@@ -59,17 +59,30 @@ def validate_record(path: Path) -> None:
 
 def main() -> int:
     seen_ids = set()
-    paths = sorted(GAMES.glob("*.json"))
+    game_paths = sorted(GAMES.glob("*.json"))
+    all_paths = sorted(
+        path
+        for directory in (GAMES, ROOT / "fixtures")
+        for path in directory.rglob("*.json")
+    )
 
-    for path in paths:
+    print(f"Checking JSON syntax for {len(all_paths)} file(s):")
+    for path in all_paths:
+        with path.open(encoding="utf-8") as handle:
+            json.load(handle)
+        print(f"PASS JSON syntax: {path.relative_to(ROOT)}")
+
+    print(f"Checking game records for {len(game_paths)} file(s):")
+    for path in game_paths:
         validate_record(path)
         with path.open(encoding="utf-8") as handle:
             record_id = json.load(handle)["id"]
         if record_id in seen_ids:
             fail(path, f"duplicate id {record_id!r}")
         seen_ids.add(record_id)
+        print(f"PASS game record: {path.relative_to(ROOT)}")
 
-    print(f"Validated {len(paths)} game record(s).")
+    print(f"Validated {len(all_paths)} JSON file(s) and {len(game_paths)} game record(s).")
     return 0
 
 
