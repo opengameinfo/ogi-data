@@ -1,0 +1,42 @@
+{
+  "id": "10-pin-bowling-1999",
+  "name": "10 Pin Bowling",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4546897",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [],
+  "platforms": [
+    "Game Boy Color"
+  ],
+  "genres": [
+    "bowling video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "1999 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

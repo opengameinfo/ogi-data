@@ -1,0 +1,46 @@
+{
+  "id": "101-dalmatians-escape-from-devil-manor-1997",
+  "name": "101 Dalmatians: Escape from DeVil Manor",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q2474011",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "DreamForge Intertainment"
+  ],
+  "publishers": [
+    "Disney Interactive Studios"
+  ],
+  "releases": [],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "action-adventure game",
+    "adventure video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "1997 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

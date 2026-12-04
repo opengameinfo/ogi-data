@@ -1,0 +1,48 @@
+{
+  "id": "kkrieger-2004",
+  "name": ".kkrieger",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q160083",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    ".theprodukkt",
+    "Farbrausch"
+  ],
+  "publishers": [
+    "Farbrausch"
+  ],
+  "releases": [],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "first-person shooter",
+    "action game",
+    "science fiction video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "demo and video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

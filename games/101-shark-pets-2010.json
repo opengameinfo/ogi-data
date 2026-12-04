@@ -1,0 +1,57 @@
+{
+  "id": "101-shark-pets-2010",
+  "name": "101 Shark Pets",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4546324",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Teyon"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2010-07-05",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo DSi"
+  ],
+  "genres": [
+    "virtual pet video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2010 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "flow-2009",
+  "name": ".flow",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q100741858",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2009-02-15",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "horror video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2009 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://lolrust.site/game/dotflow/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,85 @@
+{
+  "id": "007-legends-2012",
+  "name": "007 Legends",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q161192",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Eurocom"
+  ],
+  "publishers": [
+    "Activision"
+  ],
+  "releases": [
+    {
+      "date": "2012-10-16",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2012-10-19",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3",
+    "PC",
+    "Wii U"
+  ],
+  "genres": [
+    "first-person shooter"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2012 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.007legends.com",
+  "gamesSeries": [
+    "james-bond"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

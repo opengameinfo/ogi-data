@@ -1,0 +1,37 @@
+{
+  "id": "90s-super-gp",
+  "name": "'90s Super GP",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q131913977",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [],
+  "platforms": [],
+  "genres": [
+    "racing video game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "video game project",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "championship-manager-season-01-02-2001",
+  "name": "Championship Manager: Season 01/02",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1037535",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Sports Interactive"
+  ],
+  "publishers": [
+    "Eidos Interactive"
+  ],
+  "releases": [
+    {
+      "date": "2001-10-12",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox",
+    "PC",
+    "Classic Mac OS"
+  ],
+  "genres": [
+    "management",
+    "association football video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2001 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "championship-manager"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "miku-flick-02-2012",
+  "name": "Miku Flick/02",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q6850237",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Sega"
+  ],
+  "publishers": [
+    "Sega"
+  ],
+  "releases": [
+    {
+      "date": "2012-08-10",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "iOS"
+  ],
+  "genres": [
+    "music video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2012 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "hatsune-miku-project-diva"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

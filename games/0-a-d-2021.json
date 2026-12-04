@@ -1,0 +1,57 @@
+{
+  "id": "0-a-d-2021",
+  "name": "0 A.D.",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q161234",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Wildfire Games",
+    "Stanislas Dolcini"
+  ],
+  "publishers": [
+    "Wildfire Games"
+  ],
+  "releases": [
+    {
+      "date": "2021-02-21",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "macOS",
+    "Linux",
+    "PC",
+    "Berkeley Software Distribution"
+  ],
+  "genres": [
+    "real-time strategy",
+    "historical video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "free and open-source real-time strategy video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://play0ad.com",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

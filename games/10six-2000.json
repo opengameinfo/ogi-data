@@ -1,0 +1,49 @@
+{
+  "id": "10six-2000",
+  "name": "10Six",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q2806788",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "SegaSoft"
+  ],
+  "publishers": [
+    "SegaSoft"
+  ],
+  "releases": [
+    {
+      "date": "2000-02-27",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "massively multiplayer online real-time strategy game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "2000 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

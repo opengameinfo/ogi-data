@@ -1,0 +1,47 @@
+{
+  "id": "1-bit-ninja-2011",
+  "name": "1-bit Ninja",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q125910093",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2011-06-23",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "iOS"
+  ],
+  "genres": [
+    "platform game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2011 video game developed by kode80",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

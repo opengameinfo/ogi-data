@@ -1,0 +1,46 @@
+{
+  "id": "short-order-eggsplode-1989",
+  "name": "Short Order / Eggsplode!",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q7501866",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Tose Co."
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [],
+  "platforms": [
+    "Nintendo Entertainment System"
+  ],
+  "genres": [
+    "puzzle video game",
+    "action game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "0-day-attack-on-earth-2009",
+  "name": "0 Day Attack on Earth",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q5949313",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [
+    "Square Enix"
+  ],
+  "releases": [
+    {
+      "date": "2009-12-23",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [],
+  "genres": [
+    "action game"
+  ],
+  "modes": [],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2009 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

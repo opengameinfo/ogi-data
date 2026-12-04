@@ -1,0 +1,52 @@
+{
+  "id": "10-000-bullets-2005",
+  "name": "10,000 Bullets",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4545875",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Yoshitaka Murayama"
+  ],
+  "publishers": [
+    "Taito"
+  ],
+  "releases": [
+    {
+      "date": "2005-02-24",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 2"
+  ],
+  "genres": [
+    "action game",
+    "third-person shooter"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2005 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

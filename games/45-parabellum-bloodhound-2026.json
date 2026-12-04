@@ -1,0 +1,54 @@
+{
+  "id": "45-parabellum-bloodhound-2026",
+  "name": ".45 Parabellum Bloodhound",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q127018470",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "3014650",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Sukeban Games"
+  ],
+  "publishers": [
+    "Sukeban Games"
+  ],
+  "releases": [],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "cyberpunk video game",
+    "action role-playing game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2026 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

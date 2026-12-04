@@ -1,0 +1,53 @@
+{
+  "id": "1-vs-100-2008",
+  "name": "1 vs. 100",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4596044",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Cypronia",
+    "Stefan Pavelka"
+  ],
+  "publishers": [
+    "Destination Software Inc."
+  ],
+  "releases": [
+    {
+      "date": "2008-07-03",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo DS"
+  ],
+  "genres": [
+    "game show"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2008 video game for Nintendo DS",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

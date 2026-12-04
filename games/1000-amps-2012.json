@@ -1,0 +1,56 @@
+{
+  "id": "1000-amps-2012",
+  "name": "1000 Amps",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q28127195",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "205690",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2012-02-22",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS"
+  ],
+  "genres": [
+    "Metroidvania"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2012 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.theoddmanout.net/1000amps",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

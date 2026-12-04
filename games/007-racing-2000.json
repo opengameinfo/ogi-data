@@ -1,0 +1,60 @@
+{
+  "id": "007-racing-2000",
+  "name": "007 Racing",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q576673",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Eutechnyx"
+  ],
+  "publishers": [
+    "Electronic Arts"
+  ],
+  "releases": [
+    {
+      "date": "2000-11-20",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation"
+  ],
+  "genres": [
+    "racing video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2000 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

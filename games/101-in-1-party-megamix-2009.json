@@ -1,0 +1,71 @@
+{
+  "id": "101-in-1-party-megamix-2009",
+  "name": "101-in-1 Party Megamix",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4546251",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Nordcurrent"
+  ],
+  "publishers": [
+    "Atlus"
+  ],
+  "releases": [
+    {
+      "date": "2009-10-27",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2009-10-30",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Europe",
+        "Australia"
+      ]
+    },
+    {
+      "date": "2009-10-27",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "North America"
+      ]
+    }
+  ],
+  "platforms": [
+    "Wii"
+  ],
+  "genres": [
+    "party video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2009 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

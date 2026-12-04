@@ -1,0 +1,58 @@
+{
+  "id": "1000-tiny-claws-2011",
+  "name": "1000 Tiny Claws",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q115617688",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Mediatonic"
+  ],
+  "publishers": [
+    "Mediatonic"
+  ],
+  "releases": [
+    {
+      "date": "2011-10-04",
+      "platforms": [],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2011-10-05",
+      "platforms": [],
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "platforms": [
+    "PlayStation Portable"
+  ],
+  "genres": [
+    "action game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "2011 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

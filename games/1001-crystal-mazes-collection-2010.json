@@ -1,0 +1,59 @@
+{
+  "id": "1001-crystal-mazes-collection-2010",
+  "name": "1001 Crystal Mazes Collection",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4546071",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Teyon"
+  ],
+  "publishers": [
+    "Teyon"
+  ],
+  "releases": [
+    {
+      "date": "2010-05-03",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo DSi"
+  ],
+  "genres": [
+    "puzzle video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2010 video game developed by Teyon",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

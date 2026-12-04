@@ -1,0 +1,51 @@
+{
+  "id": "championship-manager-season-02-03-2002",
+  "name": "Championship Manager: Season 02/03",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q5070124",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Eidos Interactive"
+  ],
+  "publishers": [
+    "Sports Interactive"
+  ],
+  "releases": [
+    {
+      "date": "2002-12-06",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox"
+  ],
+  "genres": [
+    "association football video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2002 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

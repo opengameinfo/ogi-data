@@ -1,0 +1,45 @@
+{
+  "id": "1000-days-of-syria-2014",
+  "name": "1000 Days of Syria",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q16970443",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2014-05-22",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "web browser"
+  ],
+  "genres": [],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "hypertext-based historical fiction game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.1000daysofsyria.com/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

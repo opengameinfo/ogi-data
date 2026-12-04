@@ -1,0 +1,35 @@
+{
+  "id": "lil-green-patch",
+  "name": "(lil) Green Patch",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q13422962",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [],
+  "platforms": [],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "Facebook application",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

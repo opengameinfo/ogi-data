@@ -1,0 +1,50 @@
+{
+  "id": "1000-heroz-2011",
+  "name": "1000 Heroz",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4546016",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "RedLynx"
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2011-06-08",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "iOS"
+  ],
+  "genres": [
+    "puzzle video game",
+    "platform game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2011 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://redlynx.com/games/ios/1000heroz",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

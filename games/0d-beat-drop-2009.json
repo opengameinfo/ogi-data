@@ -1,0 +1,65 @@
+{
+  "id": "0d-beat-drop-2009",
+  "name": "0D Beat Drop",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q16148505",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [
+    "Aksys Games",
+    "Arc System Works"
+  ],
+  "releases": [
+    {
+      "date": "2009-11-11",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America",
+        "Europe",
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox 360"
+  ],
+  "genres": [
+    "puzzle video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2009 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

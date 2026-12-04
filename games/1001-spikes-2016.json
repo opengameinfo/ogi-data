@@ -1,0 +1,74 @@
+{
+  "id": "1001-spikes-2016",
+  "name": "1001 Spikes",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q17505226",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "260790",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Nicalis"
+  ],
+  "publishers": [
+    "Nicalis"
+  ],
+  "releases": [
+    {
+      "date": "2016-11-27",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox One",
+    "PlayStation 4",
+    "PlayStation Vita",
+    "PC",
+    "Wii U",
+    "macOS",
+    "Linux"
+  ],
+  "genres": [
+    "platform game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2016 platform video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.nicalis.com",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

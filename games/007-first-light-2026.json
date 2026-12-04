@@ -1,0 +1,87 @@
+{
+  "id": "007-first-light-2026",
+  "name": "007 First Light",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q102290641",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "3768760",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "IO Interactive"
+  ],
+  "publishers": [
+    "IO Interactive"
+  ],
+  "releases": [
+    {
+      "date": "2026-05-27",
+      "platforms": [
+        "PlayStation 5",
+        "PC",
+        "Xbox Series X and Series S"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2027-03-18",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo Switch 2",
+    "PlayStation 5",
+    "PC",
+    "Xbox Series X and Series S"
+  ],
+  "genres": [
+    "stealth game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2026 video game developed by IO Interactive",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://ioi.dk/007firstlightgame",
+  "gamesSeries": [
+    "james-bond"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

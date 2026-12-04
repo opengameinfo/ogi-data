@@ -1,0 +1,52 @@
+{
+  "id": "championship-manager-season-99-00-1999",
+  "name": "Championship Manager: Season 99/00",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q96374740",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Sports Interactive"
+  ],
+  "publishers": [
+    "Eidos Interactive"
+  ],
+  "releases": [
+    {
+      "date": "1999-12-03",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Classic Mac OS",
+    "PC"
+  ],
+  "genres": [
+    "association football video game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "1999 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "championship-manager"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

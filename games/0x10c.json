@@ -1,0 +1,51 @@
+{
+  "id": "0x10c",
+  "name": "0x10c",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q128794",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Mojang Studios",
+    "Markus Persson"
+  ],
+  "publishers": [
+    "Mojang Studios"
+  ],
+  "releases": [],
+  "platforms": [
+    "Java virtual machine",
+    "PC",
+    "macOS",
+    "Linux"
+  ],
+  "genres": [
+    "science fiction video game",
+    "space flight simulation game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "sandbox science fiction video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.0x10c.com",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "championship-manager-season-03-04-2003",
+  "name": "Championship Manager: Season 03/04",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q3203161",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Sports Interactive"
+  ],
+  "publishers": [
+    "Eidos Interactive"
+  ],
+  "releases": [
+    {
+      "date": "2003-11-21",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "macOS",
+    "Classic Mac OS"
+  ],
+  "genres": [
+    "association football video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2003 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "championship-manager"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

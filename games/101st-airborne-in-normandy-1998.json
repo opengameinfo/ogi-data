@@ -1,0 +1,43 @@
+{
+  "id": "101st-airborne-in-normandy-1998",
+  "name": "101st Airborne In Normandy",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q2828259",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [
+    "Empire Interactive"
+  ],
+  "releases": [],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "turn-based strategy video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "1998 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

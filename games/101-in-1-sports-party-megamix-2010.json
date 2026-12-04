@@ -1,0 +1,73 @@
+{
+  "id": "101-in-1-sports-party-megamix-2010",
+  "name": "101-in-1 Sports Party Megamix",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4546254",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Nordcurrent"
+  ],
+  "publishers": [
+    "Atlus",
+    "STARFISH-SD"
+  ],
+  "releases": [
+    {
+      "date": "2010-11-19",
+      "platforms": [],
+      "regions": []
+    },
+    {
+      "date": "2011-01-13",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2010-11-19",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Europe",
+        "Australia"
+      ]
+    }
+  ],
+  "platforms": [
+    "Wii",
+    "Nintendo DS"
+  ],
+  "genres": [
+    "sports video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2010 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.atlus.com/101sportswii/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

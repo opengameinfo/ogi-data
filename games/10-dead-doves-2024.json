@@ -1,0 +1,55 @@
+{
+  "id": "10-dead-doves-2024",
+  "name": "10 Dead Doves",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q134991579",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1564540",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2024-12-13",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "adventure video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2024 video game developed by Duonix Studios, Mark Byram II and Sean-Michael Millard",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

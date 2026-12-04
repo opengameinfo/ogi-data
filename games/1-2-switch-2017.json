@@ -1,0 +1,70 @@
+{
+  "id": "1-2-switch-2017",
+  "name": "1-2-Switch",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q28308644",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Nintendo Entertainment Planning & Development"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": "2017-03-03",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo Switch"
+  ],
+  "genres": [
+    "party video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "shared/splitscreen multiplayer",
+    "player versus player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "7",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2017 party video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://1-2-switch.nintendo.com/",
+  "gamesSeries": [
+    "1-2-switch"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

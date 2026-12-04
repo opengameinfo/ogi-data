@@ -1,0 +1,67 @@
+{
+  "id": "splosion-man-2009",
+  "name": "'Splosion Man",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q2804858",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Twisted Pixel Games"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2009-07-22",
+      "platforms": [
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America",
+        "Europe",
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Xbox 360"
+  ],
+  "genres": [
+    "action game",
+    "platform game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2009 2.5D action platform video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.splosionman.com/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

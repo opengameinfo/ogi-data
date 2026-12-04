@@ -1,0 +1,76 @@
+{
+  "id": "10-second-ninja-x-2016",
+  "name": "10 Second Ninja X",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q42266754",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "435790",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "Four Circle Interactive"
+  ],
+  "publishers": [
+    "Curve Games"
+  ],
+  "releases": [
+    {
+      "date": "2016-07-19",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC",
+    "PlayStation 4",
+    "PlayStation Vita",
+    "Xbox One",
+    "macOS",
+    "Nintendo Switch"
+  ],
+  "genres": [
+    "action game",
+    "platform game",
+    "puzzle video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "T",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2016 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.10second.ninja/",
+  "gamesSeries": [
+    "10-second-ninja"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

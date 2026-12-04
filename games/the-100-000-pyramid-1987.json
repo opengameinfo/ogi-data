@@ -1,0 +1,45 @@
+{
+  "id": "the-100-000-pyramid-1987",
+  "name": "The $100,000 Pyramid",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q28452840",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Hypnotix"
+  ],
+  "publishers": [
+    "Sierra Attractions"
+  ],
+  "releases": [],
+  "platforms": [
+    "Apple II series",
+    "DOS",
+    "Commodore 64"
+  ],
+  "genres": [
+    "game show video game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "1987 video game based on quiz show",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

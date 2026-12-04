@@ -1,0 +1,61 @@
+{
+  "id": "motogp-09-10-2010",
+  "name": "MotoGP 09/10",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q6917947",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [
+    "Capcom"
+  ],
+  "releases": [
+    {
+      "date": "2010-03-16",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360",
+    "PlayStation 3"
+  ],
+  "genres": [
+    "racing video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2010 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "motogp"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

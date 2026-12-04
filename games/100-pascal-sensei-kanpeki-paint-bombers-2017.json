@@ -1,0 +1,47 @@
+{
+  "id": "100-pascal-sensei-kanpeki-paint-bombers-2017",
+  "name": "100% Pascal Sensei: Kanpeki Paint Bombers",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q125918461",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Konami Digital Entertainment"
+  ],
+  "publishers": [
+    "Konami Digital Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2017-07-13",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Nintendo 3DS"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "2017 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

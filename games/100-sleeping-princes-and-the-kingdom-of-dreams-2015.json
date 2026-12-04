@@ -1,0 +1,48 @@
+{
+  "id": "100-sleeping-princes-and-the-kingdom-of-dreams-2015",
+  "name": "100 Sleeping Princes and the Kingdom of Dreams",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q24863502",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "GCREST, Inc."
+  ],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2015-03-09",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "genres": [
+    "puzzle video game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "2015 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://www.yume-100.com/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cribbage-king-gin-king-1989",
+  "name": "Cribbage King / Gin King",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q107980129",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [],
+  "platforms": [
+    "Commodore Amiga",
+    "Apple IIGS",
+    "DOS",
+    "Mac"
+  ],
+  "genres": [],
+  "modes": [],
+  "ratings": [],
+  "description": "1989 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

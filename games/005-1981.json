@@ -1,0 +1,47 @@
+{
+  "id": "005-1981",
+  "name": "005",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4545526",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Sega"
+  ],
+  "publishers": [
+    "Sega"
+  ],
+  "releases": [],
+  "platforms": [
+    "arcade video game machine"
+  ],
+  "genres": [
+    "stealth game",
+    "maze video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [],
+  "description": "1981 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

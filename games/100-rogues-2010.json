@@ -1,0 +1,67 @@
+{
+  "id": "100-rogues-2010",
+  "name": "100 Rogues",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q16267405",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "3763720",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2013-08-14",
+      "platforms": [
+        "Ouya"
+      ],
+      "regions": []
+    },
+    {
+      "date": "2010-05-04",
+      "platforms": [
+        "iOS"
+      ],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Ouya",
+    "iOS",
+    "PC",
+    "Linux"
+  ],
+  "genres": [
+    "roguelike"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2013 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

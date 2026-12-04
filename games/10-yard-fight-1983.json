@@ -1,0 +1,80 @@
+{
+  "id": "10-yard-fight-1983",
+  "name": "10-Yard Fight",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q2669580",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Irem"
+  ],
+  "publishers": [
+    "Taito"
+  ],
+  "releases": [
+    {
+      "date": "1986-12-06",
+      "platforms": [
+        "Nintendo Entertainment System"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "1985-10-18",
+      "platforms": [
+        "Nintendo Entertainment System"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1985-08-30",
+      "platforms": [
+        "Nintendo Entertainment System"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo Entertainment System",
+    "MSX",
+    "Sega Saturn",
+    "PlayStation",
+    "arcade video game machine",
+    "Nintendo Switch",
+    "PlayStation 4"
+  ],
+  "genres": [
+    "American football video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "1983 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

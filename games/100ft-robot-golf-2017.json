@@ -1,0 +1,69 @@
+{
+  "id": "100ft-robot-golf-2017",
+  "name": "100ft Robot Golf",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q29564205",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "368000",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [
+    "No Goblin"
+  ],
+  "publishers": [
+    "No Goblin"
+  ],
+  "releases": [
+    {
+      "date": "2017-03-16",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 4",
+    "PC"
+  ],
+  "genres": [
+    "golf video game"
+  ],
+  "modes": [
+    "Single-player",
+    "Multiplayer"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E10+",
+      "regions": [
+        "US"
+      ]
+    }
+  ],
+  "description": "2016 mecha golf video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://100ftrobot.golf",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

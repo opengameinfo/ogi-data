@@ -1,0 +1,43 @@
+{
+  "id": "1-in-8-billion-2026",
+  "name": "1 in 8 Billion",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q141775994",
+      "platforms": []
+    }
+  ],
+  "developers": [],
+  "publishers": [],
+  "releases": [
+    {
+      "date": "2026-10-05",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [],
+  "genres": [
+    "life simulation game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "simulation game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "https://1in8b.life/en/",
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

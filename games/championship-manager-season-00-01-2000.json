@@ -1,0 +1,51 @@
+{
+  "id": "championship-manager-season-00-01-2000",
+  "name": "Championship Manager: Season 00/01",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q5070120",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Sports Interactive"
+  ],
+  "publishers": [
+    "Eidos Interactive"
+  ],
+  "releases": [
+    {
+      "date": "2000-10-27",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PC"
+  ],
+  "genres": [
+    "association football video game"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "football management video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "championship-manager"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

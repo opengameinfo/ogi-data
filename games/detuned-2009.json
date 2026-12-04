@@ -1,0 +1,49 @@
+{
+  "id": "detuned-2009",
+  "name": ".detuned",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q4545435",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Farbrausch"
+  ],
+  "publishers": [
+    "Sony Interactive Entertainment"
+  ],
+  "releases": [
+    {
+      "date": "2009-09-17",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "PlayStation 3"
+  ],
+  "genres": [
+    "interactive art"
+  ],
+  "modes": [],
+  "ratings": [],
+  "description": "demoscene project",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

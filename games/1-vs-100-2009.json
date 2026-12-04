@@ -1,0 +1,51 @@
+{
+  "id": "1-vs-100-2009",
+  "name": "1 vs. 100",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q2813524",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Xbox Game Studios"
+  ],
+  "publishers": [
+    "Xbox Game Studios"
+  ],
+  "releases": [
+    {
+      "date": "2009-11-19",
+      "platforms": [],
+      "regions": []
+    }
+  ],
+  "platforms": [
+    "Xbox 360"
+  ],
+  "genres": [
+    "game show"
+  ],
+  "modes": [
+    "Multiplayer"
+  ],
+  "ratings": [],
+  "description": "online Xbox game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

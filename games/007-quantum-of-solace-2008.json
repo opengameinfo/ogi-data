@@ -1,0 +1,102 @@
+{
+  "id": "007-quantum-of-solace-2008",
+  "name": "007: Quantum of Solace",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q1070821",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Treyarch"
+  ],
+  "publishers": [
+    "Activision"
+  ],
+  "releases": [
+    {
+      "date": "2008-10-31",
+      "platforms": [
+        "Wii",
+        "Xbox 360"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2008-11-04",
+      "platforms": [
+        "Wii",
+        "Xbox 360"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2009-03-26",
+      "platforms": [
+        "Wii",
+        "Xbox 360"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2008-11-19",
+      "platforms": [
+        "Wii"
+      ],
+      "regions": [
+        "Australia"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo DS",
+    "Wii",
+    "Xbox 360",
+    "PlayStation 2",
+    "PlayStation 3",
+    "PC"
+  ],
+  "genres": [
+    "first-person shooter",
+    "third-person shooter"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "PEGI",
+      "value": "6",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2008 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [
+    "james-bond"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

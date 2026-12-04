@@ -1,0 +1,120 @@
+{
+  "id": "1080-snowboarding-1998",
+  "name": "1080° Snowboarding",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q168615",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Nintendo Entertainment Analysis & Development"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": "1998-02-28",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "1998-03-31",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "1998-10-09",
+      "platforms": [
+        "Nintendo 64"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    },
+    {
+      "date": "2008-01-15",
+      "platforms": [
+        "Virtual Console"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "date": "2008-01-18",
+      "platforms": [
+        "Virtual Console"
+      ],
+      "regions": [
+        "PAL region"
+      ]
+    },
+    {
+      "date": "2008-01-28",
+      "platforms": [
+        "Virtual Console"
+      ],
+      "regions": [
+        "North America"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo 64",
+    "Wii U",
+    "Virtual Console"
+  ],
+  "genres": [
+    "snowboarding video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "1998 snowboard racing video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.nintendo.co.jp/n01/n64/software/nus_p_ntej/",
+  "gamesSeries": [
+    "1080"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

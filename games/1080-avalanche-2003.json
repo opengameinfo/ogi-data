@@ -1,0 +1,92 @@
+{
+  "id": "1080-avalanche-2003",
+  "name": "1080° Avalanche",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q596340",
+      "platforms": []
+    }
+  ],
+  "developers": [
+    "Nintendo Software Technology"
+  ],
+  "publishers": [
+    "Nintendo"
+  ],
+  "releases": [
+    {
+      "date": "2003-11-28",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "Europe"
+      ]
+    },
+    {
+      "date": "2003-12-01",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "North America"
+      ]
+    },
+    {
+      "date": "2004-01-22",
+      "platforms": [
+        "Nintendo GameCube"
+      ],
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "platforms": [
+    "Nintendo GameCube"
+  ],
+  "genres": [
+    "racing video game",
+    "snowboarding video game"
+  ],
+  "modes": [
+    "Multiplayer",
+    "Single-player"
+  ],
+  "ratings": [
+    {
+      "system": "ESRB",
+      "value": "E",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "system": "PEGI",
+      "value": "3",
+      "regions": [
+        "EU"
+      ]
+    }
+  ],
+  "description": "2003 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": "http://www.nintendo.co.jp/ngc/gtej",
+  "gamesSeries": [
+    "1080"
+  ],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}

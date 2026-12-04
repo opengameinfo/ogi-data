@@ -1,0 +1,85 @@
+{
+  "id": "1000xresist-2024",
+  "name": "1000xResist",
+  "identifiers": [
+    {
+      "system": "wikidata",
+      "type": "entityId",
+      "value": "Q125500612",
+      "platforms": []
+    },
+    {
+      "system": "steam",
+      "type": "appId",
+      "value": "1675830",
+      "platforms": [
+        "PC"
+      ]
+    }
+  ],
+  "developers": [],
+  "publishers": [
+    "Fellow Traveller"
+  ],
+  "releases": [
+    {
+      "date": "2024-05-09",
+      "platforms": [
+        "Nintendo Switch",
+        "PC"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2025-11-04",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X and Series S"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "platforms": [
+        "Nintendo Switch 2"
+      ],
+      "regions": [
+        "worldwide"
+      ]
+    }
+  ],
+  "platforms": [
+    "PC",
+    "Nintendo Switch",
+    "PlayStation 5",
+    "Xbox Series X and Series S",
+    "Nintendo Switch 2"
+  ],
+  "genres": [
+    "adventure video game"
+  ],
+  "modes": [
+    "Single-player"
+  ],
+  "ratings": [],
+  "description": "2024 video game",
+  "assets": {
+    "icon": null,
+    "splash": null,
+    "communityIcon": null,
+    "communitySplash": null,
+    "screenshots": []
+  },
+  "website": null,
+  "gamesSeries": [],
+  "predecessor": null,
+  "successor": null,
+  "tags": [],
+  "languages": [],
+  "remakes": [],
+  "rereleases": []
+}
